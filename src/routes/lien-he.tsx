@@ -45,9 +45,9 @@ function Contact() {
           <address className="mt-10 not-italic">
             <dl>
               {[
-                ["Đơn vị", SITE.name],
-                ["Địa chỉ", SITE.addressNote],
-                ["Email", SITE.emailNote],
+                ["Đơn vị", SITE.businessName],
+                ...(SITE.address ? [["Địa chỉ", SITE.address]] : []),
+                ...(SITE.email ? [["Email", SITE.email]] : []),
                 ["Giờ làm việc", SITE.hoursNote],
                 ["Khu vực", SITE.area],
               ].map(([k, v]) => (

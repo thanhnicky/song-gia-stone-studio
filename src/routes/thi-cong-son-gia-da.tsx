@@ -28,8 +28,9 @@ export const Route = createFileRoute("/thi-cong-son-gia-da")({
   head: () =>
     pageHead({
       path: PATH,
-      title: "Thi công sơn giả đá tại TP.HCM, báo giá theo m² | songiada.com",
+      title: "Đơn vị thầu thi công sơn giả đá tại TP.HCM | songiada.com",
       description: DESCRIPTION,
+      image: IMG.bietThu.src,
       jsonLd: [
         localBusinessLd(),
         serviceLd("Thi công sơn giả đá", DESCRIPTION, PATH),
@@ -179,16 +180,26 @@ function MoneyPage() {
       <H2Block
         id="loai"
         title="Các loại sơn giả đá"
-        answer="Bốn nhóm hay dùng là đá hạt, đá cẩm thạch, giả granite và terrazzo. Đá hạt và granite hợp ngoại thất nhờ bề mặt sần, bền. Cẩm thạch và terrazzo hợp trong nhà, sảnh, quầy, nơi cần vân đẹp nhìn gần."
+        answer="Ba nhóm chính là sơn giả đá hạt, hoa cương (Granite) và cẩm thạch (Marble). Đá hạt và hoa cương hợp mặt tiền, cột và tường rào. Cẩm thạch hợp sảnh, quầy lễ tân và vách điểm nhấn trong nhà."
       >
         <ul className="grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-12">
           {STONE_SAMPLES.map((s, i) => (
             <li
               key={s.name}
-              className={["lg:col-span-4", "lg:col-span-2 lg:mt-20", "lg:col-span-3", "lg:col-span-3 lg:mt-12"][i]}
+              className={
+                [
+                  "lg:col-span-4",
+                  "lg:col-span-2 lg:mt-20",
+                  "lg:col-span-3",
+                  "lg:col-span-3 lg:mt-12",
+                ][i]
+              }
             >
               <Link to={s.to} className="group block">
-                <Frame img={s.img} className={i === 0 ? "aspect-4/5" : "aspect-square lg:aspect-3/4"} />
+                <Frame
+                  img={s.img}
+                  className={i === 0 ? "aspect-4/5" : "aspect-square lg:aspect-3/4"}
+                />
                 <h3 className="mt-4 text-xl">{s.name}</h3>
                 <p className="mt-1.5 text-base text-muted-foreground">{s.text}</p>
               </Link>
@@ -238,8 +249,8 @@ function MoneyPage() {
 
       <H2Block
         id="cong-trinh"
-        title="Công trình đã thi công"
-        answer="songiada.com đã bàn giao hơn 150 công trình với hơn 10.000 m² bề mặt trong 5 năm làm nghề, từ biệt thự, nhà phố tới quán cafe và showroom. Một số dạng công trình tiêu biểu kèm khu vực ở bên dưới."
+        title="Ứng dụng sơn giả đá theo công trình"
+        answer="songiada.com đã bàn giao hơn 150 công trình với hơn 10.000 m² bề mặt trong 5 năm làm nghề, từ biệt thự, nhà phố tới quán cafe và showroom. Các hình bên dưới giúp chọn kiểu hoàn thiện theo từng dạng công trình."
       >
         <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {PROJECTS.slice(0, 6).map((p, i) => (
@@ -252,9 +263,7 @@ function MoneyPage() {
             </li>
           ))}
         </ul>
-        <p className="mt-6 text-sm text-muted-foreground">
-          Ảnh và địa điểm từng dự án đang là minh họa, chờ thay bằng công trình thật.
-        </p>
+        <p className="mt-6 text-sm text-muted-foreground">Ảnh minh họa các phương án sơn giả đá.</p>
       </H2Block>
 
       <section id="hoi-dap" className="border-b">

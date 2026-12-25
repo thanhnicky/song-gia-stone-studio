@@ -21,6 +21,137 @@ export type SubPage = {
 };
 
 export const SUB_PAGES: Record<SiloPath, SubPage> = {
+  "/son-gia-da-hoa-cuong": {
+    path: "/son-gia-da-hoa-cuong",
+    crumb: "Hoa cương (Granite)",
+    title: "Thi công sơn giả đá hoa cương (Granite) tại TP.HCM | songiada.com",
+    description:
+      "Sơn giả đá hoa cương cho nhà phố, biệt thự và cột. Giá tham khảo 450.000 đến 550.000 đ/m², duyệt mẫu tại công trình, bảo hành 3 năm.",
+    h1: "Sơn giả đá hoa cương (Granite)",
+    answer:
+      "Sơn giả đá hoa cương mô phỏng đốm hạt granite trên bề mặt liền mảng. songiada.com thi công trực tiếp tại TP.HCM cho nhà phố, biệt thự và cột, giá tham khảo 450.000 đến 550.000 đ/m². Chốt màu hạt, độ lì và cỡ joint trên mẫu thật trước khi phun.",
+    hero: IMG.nhaPho,
+    gallery: [IMG.mauGranite, IMG.nhaPho, IMG.bietThu],
+    traits: [
+      {
+        name: "Đốm hạt sắc nét",
+        text: "Phối hạt theo mẫu granite, giữ mật độ đều trên cả mảng tường.",
+      },
+      {
+        name: "Bề mặt lì, dễ chăm sóc",
+        text: "Lớp phủ bảo vệ hạn chế bám bẩn; vệ sinh bằng nước và chổi mềm.",
+      },
+      {
+        name: "Joint đá khối",
+        text: "Chia ô theo nhịp kiến trúc, giữ mép joint thẳng ở góc và quanh cửa.",
+      },
+    ],
+    steps: [
+      {
+        name: "Khảo sát nền",
+        text: "Kiểm tra ẩm, nứt, độ phẳng và các điểm thấm trước khi chọn hệ lót.",
+      },
+      {
+        name: "Duyệt mẫu granite",
+        text: "Phun mẫu tại công trình để chốt tông, mật độ hạt và độ lì.",
+      },
+      {
+        name: "Lót và chia joint",
+        text: "Lót kháng kiềm, sơn nền cùng tông rồi đặt băng joint theo cỡ ô đã chốt.",
+      },
+      {
+        name: "Phun và phủ bảo vệ",
+        text: "Phun đều từng mảng, bóc joint đúng lúc, phủ khi lớp đá đã khô.",
+      },
+    ],
+    priceNote:
+      "Giá tham khảo 450.000 đến 550.000 đ/m². Báo giá chính thức tách rõ xử lý nền, các lớp vật tư và giàn giáo sau khảo sát.",
+    priceFactors: [
+      "Tình trạng tường và chống thấm",
+      "Mật độ joint, chiều cao thi công",
+      "Cỡ hạt, số màu và diện tích",
+    ],
+    notes: [
+      "Không phun lên nền còn ẩm.",
+      "Dùng lớp phủ ngoại thất phù hợp cho mảng hướng nắng.",
+      "Phun trọn mảng với cùng lô vật liệu để hạn chế lệch màu.",
+    ],
+    faqs: [
+      {
+        q: "Sơn giả đá hoa cương hợp vị trí nào?",
+        a: "Mặt tiền nhà phố, biệt thự, mảng tường lớn và cột vuông hoặc tròn. Mẫu và hệ phủ được chọn theo vị trí trong nhà hay ngoài trời.",
+      },
+      {
+        q: "Giá thi công granite là bao nhiêu?",
+        a: "Giá tham khảo 450.000 đến 550.000 đ/m². Giá cuối cùng phụ thuộc hiện trạng nền, giàn giáo và chi tiết joint, chốt sau khảo sát.",
+      },
+    ],
+    related: ["/son-gia-da-hat", "/son-gia-da-mat-tien", "/son-cot-gia-da"],
+  },
+  "/son-cot-gia-da": {
+    path: "/son-cot-gia-da",
+    crumb: "Sơn cột giả đá",
+    title: "Sơn cột giả đá tròn, vuông và trụ cổng tại TP.HCM | songiada.com",
+    description:
+      "Thi công sơn cột giả đá cho cột tròn, cột vuông, đầu cột và trụ cổng. Báo theo mét dài hoặc trọn gói đầu cột, bảo hành 3 năm bằng hợp đồng.",
+    h1: "Sơn cột giả đá",
+    answer:
+      "Sơn cột giả đá tạo bề mặt đá liền trên cột tròn, cột vuông, đầu cột và trụ cổng mà không phải cắt ghép đá tấm. songiada.com đo chiều cao, chu vi và chi tiết đầu cột để báo theo mét dài hoặc trọn gói đầu cột. Mẫu được duyệt tại công trình, bảo hành 3 năm bằng hợp đồng.",
+    hero: IMG.cong,
+    gallery: [IMG.cong, IMG.bietThu, IMG.sanh],
+    traits: [
+      {
+        name: "Ôm được cột tròn",
+        text: "Lớp sơn theo đường cong, không cần chia thành nhiều miếng đá nhỏ.",
+      },
+      {
+        name: "Gọn mép cột vuông",
+        text: "Cạnh cột và joint được lấy dấu trước để đường nét không lệch.",
+      },
+      {
+        name: "Đầu cột, trụ cổng",
+        text: "Tách riêng chi tiết phào và chân cột để chốt khối lượng rõ ràng.",
+      },
+    ],
+    steps: [
+      {
+        name: "Đo cột và chi tiết",
+        text: "Ghi chiều cao, chu vi, số lượng cột và hình dáng đầu cột.",
+      },
+      { name: "Xử lý chân cột", text: "Kiểm tra thấm và lớp nền, xử lý trước khi lót." },
+      {
+        name: "Duyệt màu và vân",
+        text: "Chọn granite, đá hạt hay cẩm thạch theo kiến trúc và vị trí.",
+      },
+      {
+        name: "Thi công, nghiệm thu",
+        text: "Hoàn thiện quanh cột, kiểm tra các mặt và đối chiếu mẫu đã duyệt.",
+      },
+    ],
+    priceNote:
+      "Cột tính theo mét dài hoặc trọn gói đầu cột sau khảo sát. Không áp trực tiếp giá tường theo m² cho mọi hình dáng cột.",
+    priceFactors: [
+      "Chiều cao và chu vi cột",
+      "Cột tròn, vuông và số lượng",
+      "Độ phức tạp đầu cột, chân cột và giàn giáo",
+    ],
+    notes: [
+      "Chân cột ngoài trời cần xử lý nguồn thấm trước.",
+      "Chốt màu cột cùng mặt tiền hoặc tường rào.",
+      "Che kỹ cửa, nền và đồ kim loại gần vị trí phun.",
+    ],
+    faqs: [
+      {
+        q: "Sơn cột giả đá tính giá thế nào?",
+        a: "Báo theo mét dài hoặc trọn gói đầu cột. Cần chiều cao, chu vi, số lượng và ảnh hiện trạng để chốt khối lượng, không có một mức cố định cho mọi cột.",
+      },
+      {
+        q: "Cột tròn có tạo vân cẩm thạch được không?",
+        a: "Được. Thợ chốt hướng vân và độ bóng trên mẫu trước, rồi nối nhịp vân quanh cột để bề mặt liền mạch.",
+      },
+    ],
+    related: ["/son-gia-da-hoa-cuong", "/son-gia-da-cam-thach", "/son-gia-da-biet-thu"],
+  },
   "/son-gia-da-mat-tien": {
     path: "/son-gia-da-mat-tien",
     crumb: "Mặt tiền",
@@ -33,26 +164,57 @@ export const SUB_PAGES: Record<SiloPath, SubPage> = {
     hero: IMG.nhaPho,
     gallery: [IMG.nhaPho, IMG.cong, IMG.bietThu],
     traits: [
-      { name: "Chịu nắng Tây", text: "Hệ phủ ngoại thất chống tia UV, chọn hạt màu tự nhiên để mảng hướng nắng không loang." },
-      { name: "Không sợ rơi đá", text: "Lớp đá chỉ vài milimet, không có viên ốp bong ra từ tầng cao." },
-      { name: "Chỉ joint theo kiến trúc", text: "Chia ô đá theo nhịp cửa và ban công, mặt tiền cân mà không rối." },
+      {
+        name: "Chịu nắng Tây",
+        text: "Hệ phủ ngoại thất chống tia UV, chọn hạt màu tự nhiên để mảng hướng nắng không loang.",
+      },
+      {
+        name: "Không sợ rơi đá",
+        text: "Lớp đá chỉ vài milimet, không có viên ốp bong ra từ tầng cao.",
+      },
+      {
+        name: "Chỉ joint theo kiến trúc",
+        text: "Chia ô đá theo nhịp cửa và ban công, mặt tiền cân mà không rối.",
+      },
     ],
     steps: [
-      { name: "Đo mặt đứng", text: "Đo từng mảng, chụp hiện trạng, đánh dấu vết nứt chân chim và điểm thấm." },
-      { name: "Chia joint trên bản vẽ", text: "Vẽ cỡ ô đá lên ảnh mặt tiền để chủ nhà hình dung trước." },
-      { name: "Che chắn, dựng giáo", text: "Bọc cửa kính, lan can, xe cộ. Giàn giáo có lưới chắn bụi sơn." },
-      { name: "Lót, phun đá, phủ", text: "Lót kháng kiềm, sơn nền, dán joint, phun hạt, bóc băng và phủ bảo vệ." },
+      {
+        name: "Đo mặt đứng",
+        text: "Đo từng mảng, chụp hiện trạng, đánh dấu vết nứt chân chim và điểm thấm.",
+      },
+      {
+        name: "Chia joint trên bản vẽ",
+        text: "Vẽ cỡ ô đá lên ảnh mặt tiền để chủ nhà hình dung trước.",
+      },
+      {
+        name: "Che chắn, dựng giáo",
+        text: "Bọc cửa kính, lan can, xe cộ. Giàn giáo có lưới chắn bụi sơn.",
+      },
+      {
+        name: "Lót, phun đá, phủ",
+        text: "Lót kháng kiềm, sơn nền, dán joint, phun hạt, bóc băng và phủ bảo vệ.",
+      },
     ],
     priceNote: "Mặt tiền thường nằm ở khoảng giữa đến cao do cần giàn giáo và kẻ joint.",
-    priceFactors: ["Số tầng và cách dựng giáo", "Mật độ chỉ joint, gờ phào", "Tường mới hay tường cũ cần cạo"],
+    priceFactors: [
+      "Số tầng và cách dựng giáo",
+      "Mật độ chỉ joint, gờ phào",
+      "Tường mới hay tường cũ cần cạo",
+    ],
     notes: [
       "Không phun khi tường còn ẩm hoặc dự báo mưa trong ngày.",
       "Chân tường sát nền cần chống thấm ngược trước, nếu không nước sẽ đẩy lớp sơn.",
       "Máng xối và gờ cửa sổ phải thoát nước ra ngoài, tránh vệt ố chảy dọc mặt đá.",
     ],
     faqs: [
-      { q: "Mặt tiền hướng Tây có dùng sơn giả đá được không?", a: "Được, nếu dùng phủ ngoại thất chống UV và để tường khô đúng ngày trước khi phủ. Tông xám, be trung tính ít lộ phai hơn tông đỏ, nâu đậm." },
-      { q: "Đang ở có thi công mặt tiền được không?", a: "Được. Công việc chủ yếu ngoài nhà. Chúng tôi che kín cửa, hẹn giờ phun, dùng sơn gốc nước nên mùi nhẹ." },
+      {
+        q: "Mặt tiền hướng Tây có dùng sơn giả đá được không?",
+        a: "Được, nếu dùng phủ ngoại thất chống UV và để tường khô đúng ngày trước khi phủ. Tông xám, be trung tính ít lộ phai hơn tông đỏ, nâu đậm.",
+      },
+      {
+        q: "Đang ở có thi công mặt tiền được không?",
+        a: "Được. Công việc chủ yếu ngoài nhà. Chúng tôi che kín cửa, hẹn giờ phun, dùng sơn gốc nước nên mùi nhẹ.",
+      },
     ],
     related: ["/son-gia-da-biet-thu", "/son-gia-da-hat"],
   },
@@ -64,30 +226,58 @@ export const SUB_PAGES: Record<SiloPath, SubPage> = {
       "Sơn giả đá biệt thự: chia joint theo kiến trúc, duyệt mẫu thật, bảo hành 3 năm. Báo giá 400.000 đến 600.000 đ/m².",
     h1: "Sơn giả đá biệt thự",
     answer:
-      "Sơn giả đá biệt thự dùng cho tường bao, cột, phào chỉ, sảnh và cổng để toàn bộ ngôi nhà có chung một chất đá. Giá thi công 400.000 đến 600.000 đ/m², mẫu được duyệt ngoài nắng trước khi làm đại trà, bảo hành 3 năm.",
+      "songiada.com nhận thầu trọn gói sơn giả đá biệt thự, có hợp đồng và bảo hành 3 năm. Sơn dùng cho tường bao, cột, phào chỉ, sảnh và cổng để toàn bộ ngôi nhà có chung một chất đá. Giá thi công 400.000 đến 600.000 đ/m², mẫu được duyệt ngoài nắng trước khi làm đại trà, bảo hành 3 năm.",
     hero: IMG.bietThu,
     gallery: [IMG.bietThu, IMG.sanh, IMG.cong],
     traits: [
-      { name: "Liền chất từ cổng vào nhà", text: "Một mã đá cho tường rào, trụ cổng, mặt tiền giúp tổng thể đằm." },
-      { name: "Phào chỉ không lộ ghép", text: "Sơn ôm được đường cong, gờ phào tân cổ điển mà đá tấm khó cắt." },
-      { name: "Sảnh vân đá vẽ tay", text: "Mảng điểm trong nhà làm vân đối xứng, không bị chia tấm." },
+      {
+        name: "Liền chất từ cổng vào nhà",
+        text: "Một mã đá cho tường rào, trụ cổng, mặt tiền giúp tổng thể đằm.",
+      },
+      {
+        name: "Phào chỉ không lộ ghép",
+        text: "Sơn ôm được đường cong, gờ phào tân cổ điển mà đá tấm khó cắt.",
+      },
+      {
+        name: "Sảnh vân đá vẽ tay",
+        text: "Mảng điểm trong nhà làm vân đối xứng, không bị chia tấm.",
+      },
     ],
     steps: [
-      { name: "Đọc hồ sơ kiến trúc", text: "Làm việc với kiến trúc sư về cỡ ô đá, vị trí chuyển vật liệu." },
+      {
+        name: "Đọc hồ sơ kiến trúc",
+        text: "Làm việc với kiến trúc sư về cỡ ô đá, vị trí chuyển vật liệu.",
+      },
       { name: "Phun mẫu khổ lớn", text: "Tấm mẫu đủ to để nhìn đúng cỡ hạt từ ngoài cổng." },
-      { name: "Thi công theo mảng", text: "Hoàn thiện từng mặt đứng, tránh nối ca giữa mảng gây lệch màu." },
-      { name: "Nghiệm thu dưới nắng", text: "Đối chiếu với mẫu đã duyệt, dặm lỗi trước khi tháo giáo." },
+      {
+        name: "Thi công theo mảng",
+        text: "Hoàn thiện từng mặt đứng, tránh nối ca giữa mảng gây lệch màu.",
+      },
+      {
+        name: "Nghiệm thu dưới nắng",
+        text: "Đối chiếu với mẫu đã duyệt, dặm lỗi trước khi tháo giáo.",
+      },
     ],
     priceNote: "Biệt thự nhiều phào chỉ, vân vẽ tay sảnh thường ở khoảng trên.",
-    priceFactors: ["Số lượng phào, cột, chi tiết cong", "Phối nhiều màu đá", "Chiều cao thông tầng"],
+    priceFactors: [
+      "Số lượng phào, cột, chi tiết cong",
+      "Phối nhiều màu đá",
+      "Chiều cao thông tầng",
+    ],
     notes: [
       "Chốt vị trí đèn hắt, bảng số nhà trước khi phun để không khoan vá sau.",
       "Sân vườn phải che kỹ, hạt đá bám lá rất khó vệ sinh.",
       "Giữ lại một ít vật liệu cùng lô để dặm vá sau này.",
     ],
     faqs: [
-      { q: "Biệt thự tân cổ điển nên chọn loại nào?", a: "Đá hạt hoặc giả granite tông kem, be kèm joint ngang sâu cho phần đế. Phần trên làm mịn hơn để nhìn nhẹ, giữ được tỷ lệ cổ điển." },
-      { q: "Có phối được sơn giả đá với gỗ, lam nhôm không?", a: "Được. Sơn giả đá làm nền trung tính, gỗ và lam tạo điểm ấm. Nên chốt ranh vật liệu bằng rãnh bóng để mép gọn." },
+      {
+        q: "Biệt thự tân cổ điển nên chọn loại nào?",
+        a: "Đá hạt hoặc giả granite tông kem, be kèm joint ngang sâu cho phần đế. Phần trên làm mịn hơn để nhìn nhẹ, giữ được tỷ lệ cổ điển.",
+      },
+      {
+        q: "Có phối được sơn giả đá với gỗ, lam nhôm không?",
+        a: "Được. Sơn giả đá làm nền trung tính, gỗ và lam tạo điểm ấm. Nên chốt ranh vật liệu bằng rãnh bóng để mép gọn.",
+      },
     ],
     related: ["/son-gia-da-mat-tien", "/son-gia-da-cam-thach"],
   },
@@ -96,22 +286,34 @@ export const SUB_PAGES: Record<SiloPath, SubPage> = {
     crumb: "Cẩm thạch",
     title: "Sơn giả đá cẩm thạch vẽ vân tay | songiada.com",
     description:
-      "Sơn giả đá cẩm thạch: vân vẽ tay theo mẫu, đối xứng được, liền mảng lớn. Thi công tại TP.HCM, 400.000 đến 600.000 đ/m².",
+      "Sơn giả đá cẩm thạch: vân vẽ tay theo mẫu, đối xứng được, liền mảng lớn. Thi công tại TP.HCM, 500.000 đến 600.000 đ/m².",
     h1: "Sơn giả đá cẩm thạch",
     answer:
-      "Sơn giả đá cẩm thạch là kỹ thuật vẽ vân tay nhiều lớp rồi phủ bóng, tái hiện đá marble trên tường, cột, quầy lễ tân. Mảng lớn liền mạch, không chia tấm, giá 400.000 đến 600.000 đ/m² tùy độ phức tạp của vân.",
+      "Sơn giả đá cẩm thạch là kỹ thuật vẽ vân tay nhiều lớp rồi phủ bóng, tái hiện đá marble trên tường, cột, quầy lễ tân. Mảng lớn liền mạch, không chia tấm, giá 500.000 đến 600.000 đ/m² tùy độ phức tạp của vân.",
     hero: IMG.sanh,
     gallery: [IMG.sanh, IMG.showroom, IMG.mauCamThach],
     traits: [
       { name: "Vân theo ý", text: "Hướng vân, độ đậm, sắc đồng hay xám được vẽ theo phối cảnh." },
-      { name: "Đối xứng bookmatch", text: "Vẽ đối xứng qua trục mà đá thật phải xẻ cặp từ một khối." },
+      {
+        name: "Đối xứng bookmatch",
+        text: "Vẽ đối xứng qua trục mà đá thật phải xẻ cặp từ một khối.",
+      },
       { name: "Bóng hoặc mờ", text: "Phủ bóng gương cho sảnh, phủ lụa cho phòng ngủ đỡ chói." },
     ],
     steps: [
-      { name: "Chọn ảnh đá tham chiếu", text: "Gửi ảnh phiến đá bạn thích, thợ tách màu nền và lớp vân." },
+      {
+        name: "Chọn ảnh đá tham chiếu",
+        text: "Gửi ảnh phiến đá bạn thích, thợ tách màu nền và lớp vân.",
+      },
       { name: "Vẽ mẫu tay", text: "Mẫu nhỏ để chốt màu, nét vân, độ bóng." },
-      { name: "Làm nền thật phẳng", text: "Vân marble lộ mọi gợn tường, nên bả và chà kỹ hơn các loại khác." },
-      { name: "Vẽ vân, phủ, đánh bóng", text: "Một thợ chính giữ tay vẽ suốt mảng để nét đồng nhất." },
+      {
+        name: "Làm nền thật phẳng",
+        text: "Vân marble lộ mọi gợn tường, nên bả và chà kỹ hơn các loại khác.",
+      },
+      {
+        name: "Vẽ vân, phủ, đánh bóng",
+        text: "Một thợ chính giữ tay vẽ suốt mảng để nét đồng nhất.",
+      },
     ],
     priceNote: "Vân vẽ tay, bóng gương nằm ở khoảng cao.",
     priceFactors: ["Độ dày và số màu vân", "Yêu cầu đối xứng", "Độ bóng hoàn thiện"],
@@ -121,8 +323,14 @@ export const SUB_PAGES: Record<SiloPath, SubPage> = {
       "Không lau bằng chất tẩy axit.",
     ],
     faqs: [
-      { q: "Vân vẽ tay có giống nhau giữa các mảng không?", a: "Cùng tông, cùng nhịp nhưng không lặp y hệt, giống đá thật. Nếu cần hai mảng đối xứng, thợ vẽ theo đường trục đã chốt." },
-      { q: "Có làm được trên tủ, tấm MDF không?", a: "Được với tấm chống ẩm đã xử lý mối nối. Tấm co ngót dễ nứt chân chim tại khe, nên cần băng lưới và bả nối trước." },
+      {
+        q: "Vân vẽ tay có giống nhau giữa các mảng không?",
+        a: "Cùng tông, cùng nhịp nhưng không lặp y hệt, giống đá thật. Nếu cần hai mảng đối xứng, thợ vẽ theo đường trục đã chốt.",
+      },
+      {
+        q: "Có làm được trên tủ, tấm MDF không?",
+        a: "Được với tấm chống ẩm đã xử lý mối nối. Tấm co ngót dễ nứt chân chim tại khe, nên cần băng lưới và bả nối trước.",
+      },
     ],
     related: ["/son-gia-da-quan-cafe-showroom", "/son-gia-da-biet-thu"],
   },
@@ -131,10 +339,10 @@ export const SUB_PAGES: Record<SiloPath, SubPage> = {
     crumb: "Đá hạt",
     title: "Sơn giả đá hạt ngoại thất và nội thất | songiada.com",
     description:
-      "Sơn đá hạt phun cho tường, cột, cổng: bền màu, che khuyết điểm tốt. Thi công 400.000 đến 600.000 đ/m², bảo hành 3 năm.",
+      "Sơn đá hạt phun cho tường, cột, cổng: bền màu, che khuyết điểm tốt. Thi công 400.000 đến 480.000 đ/m², bảo hành 3 năm.",
     h1: "Sơn giả đá hạt",
     answer:
-      "Sơn giả đá hạt là hỗn hợp hạt đá tự nhiên hoặc hạt màu trong nhựa acrylic, phun thành lớp sần nhìn như đá granite, sa thạch. Loại này che khuyết điểm tốt, bền ngoài trời, giá thi công 400.000 đến 600.000 đ/m².",
+      "Sơn giả đá hạt là hỗn hợp hạt đá tự nhiên hoặc hạt màu trong nhựa acrylic, phun thành lớp sần nhìn như đá granite, sa thạch. Loại này che khuyết điểm tốt, bền ngoài trời, giá thi công 400.000 đến 480.000 đ/m².",
     hero: IMG.cong,
     gallery: [IMG.cong, IMG.mauDaHat, IMG.mauGranite],
     traits: [
@@ -145,7 +353,10 @@ export const SUB_PAGES: Record<SiloPath, SubPage> = {
     steps: [
       { name: "Chọn mã hạt", text: "Xem bảng mẫu thật dưới ánh sáng công trình." },
       { name: "Lót và sơn nền cùng tông", text: "Nền cùng màu hạt để không lộ trắng ở khe." },
-      { name: "Phun hạt hai lượt", text: "Súng phễu, giữ khoảng cách đều để mật độ hạt không loang." },
+      {
+        name: "Phun hạt hai lượt",
+        text: "Súng phễu, giữ khoảng cách đều để mật độ hạt không loang.",
+      },
       { name: "Phủ khóa hạt", text: "Phủ sau khi lớp hạt khô hẳn, chống bám bẩn." },
     ],
     priceNote: "Đá hạt phẳng, ít joint thường ở khoảng thấp.",
@@ -156,8 +367,14 @@ export const SUB_PAGES: Record<SiloPath, SubPage> = {
       "Khu vực tay người chạm thường xuyên nên chọn hạt mịn.",
     ],
     faqs: [
-      { q: "Đá hạt có bám bụi không?", a: "Bề mặt sần giữ bụi nhiều hơn mặt bóng. Lớp phủ giúp nước mưa rửa trôi phần lớn, tường sát đường nên xịt rửa mỗi năm." },
-      { q: "Đá hạt khác giả granite ở đâu?", a: "Giả granite là một kiểu đá hạt dùng hạt nhiều màu có đốm đen, trắng mô phỏng mica và thạch anh, thường kẻ joint khổ lớn." },
+      {
+        q: "Đá hạt có bám bụi không?",
+        a: "Bề mặt sần giữ bụi nhiều hơn mặt bóng. Lớp phủ giúp nước mưa rửa trôi phần lớn, tường sát đường nên xịt rửa mỗi năm.",
+      },
+      {
+        q: "Đá hạt khác giả granite ở đâu?",
+        a: "Giả granite là một kiểu đá hạt dùng hạt nhiều màu có đốm đen, trắng mô phỏng mica và thạch anh, thường kẻ joint khổ lớn.",
+      },
     ],
     related: ["/son-gia-da-mat-tien", "/son-gia-da-va-op-da-tu-nhien"],
   },
@@ -171,28 +388,47 @@ export const SUB_PAGES: Record<SiloPath, SubPage> = {
     answer:
       "Sơn giả đá cho quán cafe, showroom tạo mảng nền có chất liệu cho quầy, tường trưng bày và mặt tiền mà không tốn tải ốp đá. Giá 400.000 đến 600.000 đ/m², có thể thi công theo ca đêm để kịp ngày khai trương.",
     hero: IMG.cafe,
-    gallery: [IMG.cafe, IMG.showroom, IMG.beTong],
+    gallery: [IMG.cafe, IMG.showroom, IMG.sanh],
     traits: [
-      { name: "Nền cho sản phẩm", text: "Tông đá ấm, ít bóng giúp hàng hóa nổi và ảnh chụp không lóa." },
+      {
+        name: "Nền cho sản phẩm",
+        text: "Tông đá ấm, ít bóng giúp hàng hóa nổi và ảnh chụp không lóa.",
+      },
       { name: "Nhẹ cho nhà thuê", text: "Không khoan neo đá tấm, trả mặt bằng đỡ tốn." },
       { name: "Kịp tiến độ", text: "Sơn gốc nước mùi nhẹ, sắp lịch theo giờ đóng cửa." },
     ],
     steps: [
       { name: "Xem concept", text: "Làm theo moodboard của thiết kế, đề xuất mã đá gần nhất." },
-      { name: "Mẫu dưới đèn thật", text: "Đèn vàng làm đổi màu đá, nên duyệt mẫu ngay tại mặt bằng." },
-      { name: "Thi công theo ca", text: "Che sàn, đồ nội thất, chia khu để không chặn các tổ khác." },
+      {
+        name: "Mẫu dưới đèn thật",
+        text: "Đèn vàng làm đổi màu đá, nên duyệt mẫu ngay tại mặt bằng.",
+      },
+      {
+        name: "Thi công theo ca",
+        text: "Che sàn, đồ nội thất, chia khu để không chặn các tổ khác.",
+      },
       { name: "Bàn giao kèm hướng dẫn", text: "Cách lau, cách dặm khi xe đẩy, ghế va vào tường." },
     ],
     priceNote: "Diện tích nhỏ, thi công đêm thường ở khoảng trên.",
-    priceFactors: ["Giờ thi công cho phép", "Kết hợp logo, chữ nổi", "Tường thạch cao hay tường xây"],
+    priceFactors: [
+      "Giờ thi công cho phép",
+      "Kết hợp logo, chữ nổi",
+      "Tường thạch cao hay tường xây",
+    ],
     notes: [
       "Quầy bar chỉ nên làm mặt đứng, mặt bàn chịu nước và cà phê nên dùng đá thật hoặc vật liệu chuyên dụng.",
       "Tường thạch cao cần xử lý mối nối trước để tránh nứt.",
       "Chừa thời gian khô hẳn trước khi kê đồ sát tường.",
     ],
     faqs: [
-      { q: "Quán đang mở cửa thi công được không?", a: "Được nếu chia khu và làm ngoài giờ. Sơn gốc nước ít mùi, nhưng công đoạn chà nhám nên làm khi không có khách." },
-      { q: "Cần đặt lịch trước bao lâu?", a: "Nên liên hệ sớm để kịp khảo sát và duyệt mẫu. Mẫu chốt xong thì lịch thi công mới chính xác." },
+      {
+        q: "Quán đang mở cửa thi công được không?",
+        a: "Được nếu chia khu và làm ngoài giờ. Sơn gốc nước ít mùi, nhưng công đoạn chà nhám nên làm khi không có khách.",
+      },
+      {
+        q: "Cần đặt lịch trước bao lâu?",
+        a: "Nên liên hệ sớm để kịp khảo sát và duyệt mẫu. Mẫu chốt xong thì lịch thi công mới chính xác.",
+      },
     ],
     related: ["/son-gia-da-cam-thach", "/son-gia-da-hat"],
   },
@@ -208,17 +444,30 @@ export const SUB_PAGES: Record<SiloPath, SubPage> = {
     hero: IMG.soSanh,
     gallery: [IMG.soSanh, IMG.bietThu, IMG.mauDaHat],
     traits: [
-      { name: "Trọng lượng", text: "Lớp sơn đá chỉ vài kg mỗi m². Đá ốp dày 2 cm nặng khoảng 50 đến 60 kg/m²." },
-      { name: "Mối nối", text: "Sơn chia joint tùy ý. Đá tấm có mối nối thật, dễ thấm và ố nếu chít kém." },
-      { name: "Va đập", text: "Đá thật chịu va đập tốt hơn hẳn. Sơn giả đá trầy thì dặm lại được tại chỗ." },
+      {
+        name: "Trọng lượng",
+        text: "Lớp sơn đá chỉ vài kg mỗi m². Đá ốp dày 2 cm nặng khoảng 50 đến 60 kg/m².",
+      },
+      {
+        name: "Mối nối",
+        text: "Sơn chia joint tùy ý. Đá tấm có mối nối thật, dễ thấm và ố nếu chít kém.",
+      },
+      {
+        name: "Va đập",
+        text: "Đá thật chịu va đập tốt hơn hẳn. Sơn giả đá trầy thì dặm lại được tại chỗ.",
+      },
     ],
     steps: [
       { name: "Liệt kê vị trí", text: "Tách mảng chịu va chạm và mảng chỉ để ngắm." },
-      { name: "Phối vật liệu", text: "Đá thật cho bậc tam cấp, sơn giả đá cùng tông cho tường phía trên." },
+      {
+        name: "Phối vật liệu",
+        text: "Đá thật cho bậc tam cấp, sơn giả đá cùng tông cho tường phía trên.",
+      },
       { name: "So mẫu cạnh nhau", text: "Đặt tấm sơn sát viên đá thật để khớp màu." },
       { name: "Chốt ngân sách", text: "Tính riêng từng vật liệu, tránh đội giá vì ốp toàn bộ." },
     ],
-    priceNote: "Sơn giả đá 400.000 đến 600.000 đ/m². Đá ốp tự nhiên thường cao hơn nhiều, tùy loại đá và công ốp.",
+    priceNote:
+      "Sơn giả đá 400.000 đến 600.000 đ/m². Đá ốp tự nhiên thường cao hơn nhiều, tùy loại đá và công ốp.",
     priceFactors: ["Loại đá đem so sánh", "Chi phí gia cố kết cấu", "Công cắt ghép góc cạnh"],
     notes: [
       "Ốp đá mặt tiền cao tầng cần neo cơ khí, không chỉ dán vữa.",
@@ -226,12 +475,57 @@ export const SUB_PAGES: Record<SiloPath, SubPage> = {
       "Phối hai vật liệu nên có rãnh phân cách để không so lệch màu.",
     ],
     faqs: [
-      { q: "Nhìn gần có phân biệt được không?", a: "Chạm tay và soi mối nối thì người trong nghề nhận ra. Ở khoảng cách từ sân, vỉa hè, bề mặt làm đúng rất khó phân biệt." },
-      { q: "Có phối đá thật và sơn giả đá trên cùng mặt tiền được không?", a: "Được và nên làm: đá thật ở chân tường, sơn giả đá cùng tông ở trên. Vừa bền chỗ va chạm vừa đỡ chi phí." },
+      {
+        q: "Nhìn gần có phân biệt được không?",
+        a: "Chạm tay và soi mối nối thì người trong nghề nhận ra. Ở khoảng cách từ sân, vỉa hè, bề mặt làm đúng rất khó phân biệt.",
+      },
+      {
+        q: "Có phối đá thật và sơn giả đá trên cùng mặt tiền được không?",
+        a: "Được và nên làm: đá thật ở chân tường, sơn giả đá cùng tông ở trên. Vừa bền chỗ va chạm vừa đỡ chi phí.",
+      },
     ],
     related: ["/son-gia-da-hat", "/son-gia-da-mat-tien"],
   },
 };
+
+export const SERVICE_ITEMS = [
+  {
+    to: "/son-gia-da-hoa-cuong",
+    title: "Sơn giả đá hoa cương (Granite)",
+    line: "Bề mặt hạt sắc nét, lì, chống bám bẩn cho nhà phố, biệt thự và mảng tường lớn.",
+    img: IMG.mauGranite,
+  },
+  {
+    to: "/son-gia-da-hat",
+    title: "Sơn giả đá hạt",
+    line: "Kết hợp xử lý chống thấm, chịu nắng mưa ngoài trời, thay đá ốp tự nhiên với chi phí dễ kiểm soát.",
+    img: IMG.cong,
+  },
+  {
+    to: "/son-gia-da-cam-thach",
+    title: "Sơn giả đá cẩm thạch (Marble)",
+    line: "Vân đá tự nhiên, liền mạch cho sảnh, quầy lễ tân và vách điểm nhấn trong nhà.",
+    img: IMG.sanh,
+  },
+  {
+    to: "/son-gia-da-mat-tien",
+    title: "Sơn giả đá mặt tiền",
+    line: "Xử lý nền kỹ, kẻ joint đá khối thẳng nét, phủ bảo vệ cho mặt tiền hướng nắng.",
+    img: IMG.nhaPho,
+  },
+  {
+    to: "/son-cot-gia-da",
+    title: "Sơn cột giả đá",
+    line: "Cột tròn, cột vuông, đầu cột và trụ cổng. Báo theo mét dài hoặc trọn gói đầu cột.",
+    img: IMG.cong,
+  },
+  {
+    to: "/son-gia-da-biet-thu",
+    title: "Sơn giả đá biệt thự",
+    line: "Thầu trọn gói cho công trình giá trị lớn, tải trọng nhẹ, có hợp đồng và bảo hành 3 năm.",
+    img: IMG.bietThu,
+  },
+] as const;
 
 export const STONE_SAMPLES = [
   {
@@ -247,23 +541,23 @@ export const STONE_SAMPLES = [
     to: "/son-gia-da-cam-thach" as const,
   },
   {
-    name: "Giả granite",
+    name: "Hoa cương (Granite)",
     img: IMG.mauGranite,
     text: "Đốm mica nhiều màu, kẻ joint khổ lớn. Hợp chân đế biệt thự, nhà phố.",
-    to: "/son-gia-da-mat-tien" as const,
-  },
-  {
-    name: "Terrazzo",
-    img: IMG.mauTerrazzo,
-    text: "Mảnh đá lớn nhỏ trên nền sáng. Hợp quán cafe, showroom, tường trang trí.",
-    to: "/son-gia-da-quan-cafe-showroom" as const,
+    to: "/son-gia-da-hoa-cuong" as const,
   },
 ];
 
 export const PROCESS_STEPS = [
   { name: "Khảo sát", text: "Đo mảng tường, kiểm tra ẩm, nứt, hướng nắng ngay tại công trình." },
-  { name: "Tư vấn và duyệt mẫu", text: "Phun tấm mẫu theo màu, cỡ hạt. Bạn chốt mẫu ngoài ánh sáng thật." },
+  {
+    name: "Tư vấn và duyệt mẫu",
+    text: "Phun tấm mẫu theo màu, cỡ hạt. Bạn chốt mẫu ngoài ánh sáng thật.",
+  },
   { name: "Báo giá", text: "Tách từng lớp vật tư, nhân công, giàn giáo và lịch thi công." },
   { name: "Thi công", text: "Che chắn, xử lý nền, lót, tạo đá, phủ. Ảnh tiến độ gửi qua Zalo." },
-  { name: "Nghiệm thu, bảo hành", text: "Đối chiếu mẫu đã duyệt, dặm lỗi, bàn giao và bảo hành 3 năm." },
+  {
+    name: "Nghiệm thu, bảo hành",
+    text: "Đối chiếu mẫu đã duyệt, dặm lỗi, bàn giao và bảo hành 3 năm.",
+  },
 ];

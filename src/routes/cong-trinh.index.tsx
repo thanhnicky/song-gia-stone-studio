@@ -73,15 +73,13 @@ function Projects() {
               <Link to="/cong-trinh/$slug" params={{ slug: p.slug }} className="group block">
                 <Frame img={p.image} className="aspect-4/3" priority={i < 2} />
                 <h2 className="mt-4 text-2xl">{p.name}</h2>
-                <p className="text-muted-foreground">
-                  {p.place} · {p.stone}
-                </p>
+                <p className="text-muted-foreground">{p.stone}</p>
               </Link>
             </li>
           ))}
         </ul>
         <p className="mt-10 text-sm text-muted-foreground">
-          Ảnh và thông tin từng dự án trên trang đang là minh họa, chờ thay bằng công trình thật.
+          Ảnh minh họa các phương án hoàn thiện.
         </p>
       </div>
       <CtaBand />

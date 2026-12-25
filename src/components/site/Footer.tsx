@@ -15,16 +15,23 @@ export function Footer() {
         <div>
           <Logo />
           <p className="mt-4 max-w-xs text-ink-foreground/70">
-            Nhà thầu thi công sơn giả đá cho biệt thự, nhà phố và công trình thương mại.
+            Đơn vị thi công sơn giả đá songiada.com. Nhận thầu trực tiếp cho biệt thự, nhà phố và
+            công trình thương mại.
           </p>
           <address className="mt-5 space-y-1 not-italic">
-            <p>{SITE.addressNote}</p>
+            {SITE.address ? <p>{SITE.address}</p> : <p>Khu vực thi công: {SITE.area}</p>}
             <p>
               <a href={SITE.phoneHref} className="text-bronze-light">
                 {SITE.phoneDisplay}
               </a>
             </p>
-            <p className="text-ink-foreground/60">{SITE.emailNote}</p>
+            {SITE.email ? (
+              <p>
+                <a href={`mailto:${SITE.email}`} className={linkClass}>
+                  {SITE.email}
+                </a>
+              </p>
+            ) : null}
           </address>
         </div>
         <nav aria-label="Dịch vụ sơn giả đá">

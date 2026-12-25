@@ -2,8 +2,8 @@ import { Link } from "@tanstack/react-router";
 
 import { PROJECTS } from "@/lib/content/projects";
 import { SUB_PAGES } from "@/lib/content/services";
-import { PRICE_RANGE_LABEL } from "@/lib/pricing";
-import { breadcrumbLd, faqLd, pageHead, serviceLd } from "@/lib/seo";
+import { servicePriceLabel } from "@/lib/pricing";
+import { breadcrumbLd, faqLd, localBusinessLd, pageHead, serviceLd } from "@/lib/seo";
 import type { SiloPath } from "@/lib/site";
 
 import { ArrowLink, FaqList, Frame, PageHero, QuoteButtons } from "./blocks";
@@ -20,7 +20,13 @@ export function subPageHead(path: SiloPath) {
     path,
     title: p.title,
     description: p.description,
-    jsonLd: [serviceLd(p.h1, p.description, path), faqLd(p.faqs), breadcrumbLd(crumbsFor(path))],
+    image: p.hero.src,
+    jsonLd: [
+      localBusinessLd(),
+      serviceLd(p.h1, p.description, path),
+      faqLd(p.faqs),
+      breadcrumbLd(crumbsFor(path)),
+    ],
   });
 }
 
@@ -70,7 +76,7 @@ export function SubServicePage({ path }: { path: SiloPath }) {
       <section className="container-site section-space grid gap-12 lg:grid-cols-2 lg:gap-20">
         <div>
           <h2>Báo giá</h2>
-          <p className="mt-6 font-serif text-4xl text-bronze-deep">{PRICE_RANGE_LABEL}</p>
+          <p className="mt-6 font-serif text-3xl text-bronze-deep">{servicePriceLabel(path)}</p>
           <p className="mt-4">{p.priceNote}</p>
           <ul className="mt-6 border-t">
             {p.priceFactors.map((f) => (
@@ -80,7 +86,7 @@ export function SubServicePage({ path }: { path: SiloPath }) {
             ))}
           </ul>
           <ArrowLink to="/bao-gia" className="mt-8">
-            Tính chi phí theo m²
+            Xem bảng giá và cách tính
           </ArrowLink>
         </div>
         <div>
@@ -107,7 +113,9 @@ export function SubServicePage({ path }: { path: SiloPath }) {
               return (
                 <li
                   key={img.src}
-                  className={["lg:col-span-5", "lg:col-span-4 lg:mt-24", "lg:col-span-3 lg:mt-8"][i]}
+                  className={
+                    ["lg:col-span-5", "lg:col-span-4 lg:mt-24", "lg:col-span-3 lg:mt-8"][i]
+                  }
                 >
                   {project ? (
                     <Link
@@ -125,9 +133,7 @@ export function SubServicePage({ path }: { path: SiloPath }) {
               );
             })}
           </ul>
-          <p className="mt-6 text-sm text-muted-foreground">
-            Ảnh minh họa, sẽ thay bằng ảnh công trình thật.
-          </p>
+          <p className="mt-6 text-sm text-muted-foreground">Ảnh minh họa phương án hoàn thiện.</p>
         </div>
       </section>
 

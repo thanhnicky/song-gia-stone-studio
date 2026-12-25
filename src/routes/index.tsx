@@ -8,20 +8,14 @@ import {
   ProcessTimeline,
   SectionHeading,
 } from "@/components/site/blocks";
+import { StoneEvidence } from "@/components/site/StoneEvidence";
 import { CtaBand } from "@/components/site/CtaBand";
 import { Button } from "@/components/ui/button";
-import {
-  Carousel,
-  CarouselContent,
-  CarouselItem,
-  CarouselNext,
-  CarouselPrevious,
-} from "@/components/ui/carousel";
 import { HOME_FAQS } from "@/lib/content/faqs";
 import { PROJECTS } from "@/lib/content/projects";
-import { STONE_SAMPLES } from "@/lib/content/services";
+import { SERVICE_ITEMS, STONE_SAMPLES } from "@/lib/content/services";
 import { IMG } from "@/lib/images";
-import { faqLd, localBusinessLd, pageHead } from "@/lib/seo";
+import { faqLd, localBusinessLd, pageHead, serviceLd } from "@/lib/seo";
 import { SITE, STATS } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
@@ -30,10 +24,15 @@ export const Route = createFileRoute("/")({
   head: () => {
     const head = pageHead({
       path: "/",
-      title: "Thi công sơn giả đá biệt thự, nhà phố tại TP.HCM | songiada.com",
+      title: "Đơn vị & thầu thi công sơn giả đá tại TP.HCM | songiada.com",
+      image: IMG.hero.src,
       description:
-        "Nhà thầu sơn giả đá cho biệt thự, nhà phố cao cấp. 5 năm, hơn 150 công trình, bảo hành 3 năm. Giá 400.000 đến 600.000 đ/m².",
-      jsonLd: [localBusinessLd(), faqLd(HOME_FAQS)],
+        "Đơn vị thầu thi công sơn giả đá trực tiếp tại TP.HCM. Sáu dịch vụ, giá 400.000 đến 600.000 đ/m², duyệt mẫu tại công trình, bảo hành 3 năm bằng hợp đồng.",
+      jsonLd: [
+        localBusinessLd(),
+        ...SERVICE_ITEMS.map((s) => serviceLd(s.title, s.line, s.to)),
+        faqLd(HOME_FAQS),
+      ],
     });
     return {
       ...head,
@@ -59,40 +58,15 @@ export const Route = createFileRoute("/")({
   component: Home,
 });
 
-const SERVICES = [
-  {
-    to: "/thi-cong-son-gia-da",
-    title: "Sơn giả đá ngoại thất",
-    line: "Mặt tiền, cột, cổng, tường rào nhìn như ốp đá khối.",
-    img: IMG.bietThu,
-    className: "lg:col-span-7",
-    ratio: "aspect-4/3 lg:aspect-5/6",
-  },
-  {
-    to: "/son-gia-da-cam-thach",
-    title: "Vân cẩm thạch vẽ tay",
-    line: "Sảnh, quầy lễ tân, mảng điểm trong nhà.",
-    img: IMG.sanh,
-    className: "lg:col-span-4 lg:col-start-9 lg:mt-32",
-    ratio: "aspect-4/3 lg:aspect-3/4",
-  },
-  {
-    to: "/son-gia-da-quan-cafe-showroom",
-    title: "Quán cafe, showroom",
-    line: "Chất đá ấm cho không gian bán hàng, thi công theo ca.",
-    img: IMG.cafe,
-    className: "lg:col-span-5 lg:col-start-2",
-    ratio: "aspect-4/3",
-  },
-  {
-    to: "/dich-vu",
-    title: "Sơn hiệu ứng, giả bê tông",
-    line: "Vôi mịn, bê tông mài, stucco cho nội thất.",
-    img: IMG.beTong,
-    className: "lg:col-span-5 lg:col-start-8 lg:mt-20",
-    ratio: "aspect-4/3 lg:aspect-16/10",
-  },
-] as const;
+const SERVICE_LAYOUTS = [
+  { className: "lg:col-span-7", ratio: "aspect-4/3 lg:aspect-5/6" },
+  { className: "lg:col-span-4 lg:col-start-9 lg:mt-32", ratio: "aspect-4/3 lg:aspect-3/4" },
+  { className: "lg:col-span-5 lg:col-start-2", ratio: "aspect-4/3" },
+  { className: "lg:col-span-5 lg:col-start-8 lg:mt-20", ratio: "aspect-4/3 lg:aspect-16/10" },
+  { className: "lg:col-span-4 lg:mt-12", ratio: "aspect-4/3 lg:aspect-3/4" },
+  { className: "lg:col-span-7 lg:col-start-6", ratio: "aspect-4/3" },
+];
+const SERVICES = SERVICE_ITEMS.map((s, i) => ({ ...s, ...SERVICE_LAYOUTS[i] }));
 
 const REASONS = [
   {
@@ -117,21 +91,6 @@ const REASONS = [
   },
 ];
 
-const REVIEWS = [
-  {
-    text: "Mẫu duyệt thế nào thì làm ra đúng vậy. Chỉ joint thẳng, hàng xóm qua hỏi có phải ốp đá không.",
-    who: "Chủ biệt thự, TP. Thủ Đức",
-  },
-  {
-    text: "Quán cần kịp khai trương nên đội làm buổi tối. Sáng ra khách vẫn ngồi bình thường.",
-    who: "Chủ quán cafe, Quận 3",
-  },
-  {
-    text: "Báo giá tách rõ từng lớp. Phát sinh chống thấm chân tường được báo trước khi làm.",
-    who: "Chủ nhà phố, Bình Thạnh",
-  },
-];
-
 const MOSAIC = [
   "lg:col-span-8 aspect-4/3 lg:aspect-16/10",
   "lg:col-span-4 aspect-4/3 lg:aspect-auto",
@@ -150,6 +109,8 @@ function Home() {
           <img
             src={IMG.hero.src}
             alt={IMG.hero.alt}
+            width={IMG.hero.w}
+            height={IMG.hero.h}
             fetchPriority="high"
             className="absolute inset-0 -z-20 h-full w-full object-cover"
           />
@@ -157,11 +118,14 @@ function Home() {
         <div className="absolute inset-0 -z-10 bg-linear-to-t from-ink/90 via-ink/45 to-ink/15" />
         <div className="container-site grid gap-10 pt-28 pb-24 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end lg:pb-20">
           <div className="max-w-3xl">
-            <p className="eyebrow text-ink-foreground/85">Nhà thầu sơn giả đá cao cấp · TP.HCM</p>
+            <p className="eyebrow text-ink-foreground/85">
+              ĐƠN VỊ &amp; THẦU THI CÔNG SƠN GIẢ ĐÁ · TP.HCM
+            </p>
             <h1 className="mt-5">Thi công sơn giả&nbsp;đá cho biệt thự &amp; công trình cao cấp</h1>
             <p className="mt-6 max-w-xl text-lg text-ink-foreground/85">
-              Mặt đá liền mảng, nhẹ hơn đá ốp, giá từ 400.000 đến 600.000 đ/m². Duyệt mẫu thật trước
-              khi phun, bảo hành 3 năm.
+              Đơn vị thầu thi công sơn giả đá trực tiếp, bề mặt liền mảng, nhẹ hơn đá ốp tự nhiên,
+              giá từ 400.000 đến 600.000 đ/m². Duyệt mẫu thật tại công trình trước khi phun, bảo
+              hành 3 năm bằng hợp đồng.
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
               <Button asChild size="lg">
@@ -219,8 +183,8 @@ function Home() {
       <section className="container-site section-space">
         <SectionHeading
           eyebrow="Dịch vụ"
-          title="Một nghề sơn đá, bốn kiểu công trình"
-          lead="Chúng tôi làm từ mặt tiền đá khối tới mảng vân trong sảnh. Mỗi loại có cách xử lý nền riêng."
+          title="Sáu dịch vụ, thuần sơn giả đá"
+          lead="Từ mẫu granite, đá hạt, cẩm thạch đến mặt tiền, cột và biệt thự. Đội thợ trực tiếp khảo sát, duyệt mẫu rồi thi công."
         />
         <div className="mt-14 grid gap-x-6 gap-y-14 lg:grid-cols-12">
           {SERVICES.map((s) => (
@@ -270,9 +234,11 @@ function Home() {
         </div>
       </section>
 
+      <StoneEvidence />
+
       <section className="container-site section-space">
         <div className="flex flex-wrap items-end justify-between gap-6">
-          <SectionHeading eyebrow="Công trình tiêu biểu" title="Nhìn chất đá trên tường thật" />
+          <SectionHeading eyebrow="Ứng dụng sơn giả đá" title="Chọn chất đá cho từng không gian" />
           <ArrowLink to="/cong-trinh">Xem tất cả công trình</ArrowLink>
         </div>
         <ul className="mt-12 grid gap-4 lg:grid-cols-12">
@@ -291,15 +257,13 @@ function Home() {
                 />
                 <span className="absolute inset-x-0 bottom-0 bg-linear-to-t from-ink/85 to-transparent px-5 pt-14 pb-4 text-ink-foreground transition-opacity lg:opacity-0 lg:group-hover:opacity-100 lg:group-focus-visible:opacity-100">
                   <span className="block font-serif text-xl">{p.name}</span>
-                  <span className="text-sm text-ink-foreground/80">{p.place}</span>
+                  <span className="text-sm text-ink-foreground/80">{p.stone}</span>
                 </span>
               </Link>
             </li>
           ))}
         </ul>
-        <p className="mt-4 text-sm text-muted-foreground">
-          Ảnh và thông tin dự án đang là minh họa, sẽ được thay bằng công trình thật.
-        </p>
+        <p className="mt-4 text-sm text-muted-foreground">Ảnh minh họa các phương án hoàn thiện.</p>
       </section>
 
       <section className="border-y">
@@ -316,34 +280,6 @@ function Home() {
             Xem chi tiết quy trình
           </ArrowLink>
         </div>
-      </section>
-
-      <section className="container-site section-space">
-        <SectionHeading eyebrow="Khách hàng nói" title="Chủ nhà để ý điều gì" />
-        <Carousel className="mt-12" opts={{ align: "start" }} aria-label="Đánh giá khách hàng">
-          <CarouselContent className="-ml-10">
-            {REVIEWS.map((r) => (
-              <CarouselItem key={r.who} className="pl-10 md:basis-3/5">
-                <figure className="border-l border-bronze pl-7">
-                  <blockquote className="font-serif text-2xl leading-snug lg:text-[1.7rem]">
-                    “{r.text}”
-                  </blockquote>
-                  <figcaption className="mt-5 text-sm text-muted-foreground">
-                    {r.who} (đánh giá mẫu)
-                  </figcaption>
-                </figure>
-              </CarouselItem>
-            ))}
-          </CarouselContent>
-          <div className="mt-8 flex gap-3">
-            <CarouselPrevious className="static translate-y-0" aria-label="Đánh giá trước" />
-            <CarouselNext className="static translate-y-0" aria-label="Đánh giá tiếp theo" />
-          </div>
-        </Carousel>
-        <p className="mt-6 text-sm text-muted-foreground">
-          Nội dung trên là mẫu trình bày. Đánh giá thật của khách và logo hãng sơn đối tác sẽ được bổ
-          sung.
-        </p>
       </section>
 
       <section className="border-t">

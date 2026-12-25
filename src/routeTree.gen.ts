@@ -19,9 +19,11 @@ import { Route as LienHeRouteImport } from './routes/lien-he'
 import { Route as QuyTrinhThiCongRouteImport } from './routes/quy-trinh-thi-cong'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as SoDoTrangRouteImport } from './routes/so-do-trang'
+import { Route as SonCotGiaDaRouteImport } from './routes/son-cot-gia-da'
 import { Route as SonGiaDaBietThuRouteImport } from './routes/son-gia-da-biet-thu'
 import { Route as SonGiaDaCamThachRouteImport } from './routes/son-gia-da-cam-thach'
 import { Route as SonGiaDaHatRouteImport } from './routes/son-gia-da-hat'
+import { Route as SonGiaDaHoaCuongRouteImport } from './routes/son-gia-da-hoa-cuong'
 import { Route as SonGiaDaMatTienRouteImport } from './routes/son-gia-da-mat-tien'
 import { Route as SonGiaDaQuanCafeShowroomRouteImport } from './routes/son-gia-da-quan-cafe-showroom'
 import { Route as SonGiaDaVaOpDaTuNhienRouteImport } from './routes/son-gia-da-va-op-da-tu-nhien'
@@ -81,6 +83,11 @@ const SoDoTrangRoute = SoDoTrangRouteImport.update({
   path: '/so-do-trang',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SonCotGiaDaRoute = SonCotGiaDaRouteImport.update({
+  id: '/son-cot-gia-da',
+  path: '/son-cot-gia-da',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SonGiaDaBietThuRoute = SonGiaDaBietThuRouteImport.update({
   id: '/son-gia-da-biet-thu',
   path: '/son-gia-da-biet-thu',
@@ -94,6 +101,11 @@ const SonGiaDaCamThachRoute = SonGiaDaCamThachRouteImport.update({
 const SonGiaDaHatRoute = SonGiaDaHatRouteImport.update({
   id: '/son-gia-da-hat',
   path: '/son-gia-da-hat',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SonGiaDaHoaCuongRoute = SonGiaDaHoaCuongRouteImport.update({
+  id: '/son-gia-da-hoa-cuong',
+  path: '/son-gia-da-hoa-cuong',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SonGiaDaMatTienRoute = SonGiaDaMatTienRouteImport.update({
@@ -149,9 +161,11 @@ export interface FileRoutesByFullPath {
   '/quy-trinh-thi-cong': typeof QuyTrinhThiCongRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/so-do-trang': typeof SoDoTrangRoute
+  '/son-cot-gia-da': typeof SonCotGiaDaRoute
   '/son-gia-da-biet-thu': typeof SonGiaDaBietThuRoute
   '/son-gia-da-cam-thach': typeof SonGiaDaCamThachRoute
   '/son-gia-da-hat': typeof SonGiaDaHatRoute
+  '/son-gia-da-hoa-cuong': typeof SonGiaDaHoaCuongRoute
   '/son-gia-da-mat-tien': typeof SonGiaDaMatTienRoute
   '/son-gia-da-quan-cafe-showroom': typeof SonGiaDaQuanCafeShowroomRoute
   '/son-gia-da-va-op-da-tu-nhien': typeof SonGiaDaVaOpDaTuNhienRoute
@@ -172,9 +186,11 @@ export interface FileRoutesByTo {
   '/quy-trinh-thi-cong': typeof QuyTrinhThiCongRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/so-do-trang': typeof SoDoTrangRoute
+  '/son-cot-gia-da': typeof SonCotGiaDaRoute
   '/son-gia-da-biet-thu': typeof SonGiaDaBietThuRoute
   '/son-gia-da-cam-thach': typeof SonGiaDaCamThachRoute
   '/son-gia-da-hat': typeof SonGiaDaHatRoute
+  '/son-gia-da-hoa-cuong': typeof SonGiaDaHoaCuongRoute
   '/son-gia-da-mat-tien': typeof SonGiaDaMatTienRoute
   '/son-gia-da-quan-cafe-showroom': typeof SonGiaDaQuanCafeShowroomRoute
   '/son-gia-da-va-op-da-tu-nhien': typeof SonGiaDaVaOpDaTuNhienRoute
@@ -196,9 +212,11 @@ export interface FileRoutesById {
   '/quy-trinh-thi-cong': typeof QuyTrinhThiCongRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/so-do-trang': typeof SoDoTrangRoute
+  '/son-cot-gia-da': typeof SonCotGiaDaRoute
   '/son-gia-da-biet-thu': typeof SonGiaDaBietThuRoute
   '/son-gia-da-cam-thach': typeof SonGiaDaCamThachRoute
   '/son-gia-da-hat': typeof SonGiaDaHatRoute
+  '/son-gia-da-hoa-cuong': typeof SonGiaDaHoaCuongRoute
   '/son-gia-da-mat-tien': typeof SonGiaDaMatTienRoute
   '/son-gia-da-quan-cafe-showroom': typeof SonGiaDaQuanCafeShowroomRoute
   '/son-gia-da-va-op-da-tu-nhien': typeof SonGiaDaVaOpDaTuNhienRoute
@@ -221,9 +239,11 @@ export interface FileRouteTypes {
     | '/quy-trinh-thi-cong'
     | '/sitemap.xml'
     | '/so-do-trang'
+    | '/son-cot-gia-da'
     | '/son-gia-da-biet-thu'
     | '/son-gia-da-cam-thach'
     | '/son-gia-da-hat'
+    | '/son-gia-da-hoa-cuong'
     | '/son-gia-da-mat-tien'
     | '/son-gia-da-quan-cafe-showroom'
     | '/son-gia-da-va-op-da-tu-nhien'
@@ -244,9 +264,11 @@ export interface FileRouteTypes {
     | '/quy-trinh-thi-cong'
     | '/sitemap.xml'
     | '/so-do-trang'
+    | '/son-cot-gia-da'
     | '/son-gia-da-biet-thu'
     | '/son-gia-da-cam-thach'
     | '/son-gia-da-hat'
+    | '/son-gia-da-hoa-cuong'
     | '/son-gia-da-mat-tien'
     | '/son-gia-da-quan-cafe-showroom'
     | '/son-gia-da-va-op-da-tu-nhien'
@@ -267,9 +289,11 @@ export interface FileRouteTypes {
     | '/quy-trinh-thi-cong'
     | '/sitemap.xml'
     | '/so-do-trang'
+    | '/son-cot-gia-da'
     | '/son-gia-da-biet-thu'
     | '/son-gia-da-cam-thach'
     | '/son-gia-da-hat'
+    | '/son-gia-da-hoa-cuong'
     | '/son-gia-da-mat-tien'
     | '/son-gia-da-quan-cafe-showroom'
     | '/son-gia-da-va-op-da-tu-nhien'
@@ -291,9 +315,11 @@ export interface RootRouteChildren {
   QuyTrinhThiCongRoute: typeof QuyTrinhThiCongRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   SoDoTrangRoute: typeof SoDoTrangRoute
+  SonCotGiaDaRoute: typeof SonCotGiaDaRoute
   SonGiaDaBietThuRoute: typeof SonGiaDaBietThuRoute
   SonGiaDaCamThachRoute: typeof SonGiaDaCamThachRoute
   SonGiaDaHatRoute: typeof SonGiaDaHatRoute
+  SonGiaDaHoaCuongRoute: typeof SonGiaDaHoaCuongRoute
   SonGiaDaMatTienRoute: typeof SonGiaDaMatTienRoute
   SonGiaDaQuanCafeShowroomRoute: typeof SonGiaDaQuanCafeShowroomRoute
   SonGiaDaVaOpDaTuNhienRoute: typeof SonGiaDaVaOpDaTuNhienRoute
@@ -376,6 +402,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SoDoTrangRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/son-cot-gia-da': {
+      id: '/son-cot-gia-da'
+      path: '/son-cot-gia-da'
+      fullPath: '/son-cot-gia-da'
+      preLoaderRoute: typeof SonCotGiaDaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/son-gia-da-biet-thu': {
       id: '/son-gia-da-biet-thu'
       path: '/son-gia-da-biet-thu'
@@ -395,6 +428,13 @@ declare module '@tanstack/react-router' {
       path: '/son-gia-da-hat'
       fullPath: '/son-gia-da-hat'
       preLoaderRoute: typeof SonGiaDaHatRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/son-gia-da-hoa-cuong': {
+      id: '/son-gia-da-hoa-cuong'
+      path: '/son-gia-da-hoa-cuong'
+      fullPath: '/son-gia-da-hoa-cuong'
+      preLoaderRoute: typeof SonGiaDaHoaCuongRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/son-gia-da-mat-tien': {
@@ -467,9 +507,11 @@ const rootRouteChildren: RootRouteChildren = {
   QuyTrinhThiCongRoute: QuyTrinhThiCongRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   SoDoTrangRoute: SoDoTrangRoute,
+  SonCotGiaDaRoute: SonCotGiaDaRoute,
   SonGiaDaBietThuRoute: SonGiaDaBietThuRoute,
   SonGiaDaCamThachRoute: SonGiaDaCamThachRoute,
   SonGiaDaHatRoute: SonGiaDaHatRoute,
+  SonGiaDaHoaCuongRoute: SonGiaDaHoaCuongRoute,
   SonGiaDaMatTienRoute: SonGiaDaMatTienRoute,
   SonGiaDaQuanCafeShowroomRoute: SonGiaDaQuanCafeShowroomRoute,
   SonGiaDaVaOpDaTuNhienRoute: SonGiaDaVaOpDaTuNhienRoute,

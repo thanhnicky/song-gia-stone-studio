@@ -14,6 +14,7 @@ export const Route = createFileRoute("/gioi-thieu")({
     pageHead({
       path: "/gioi-thieu",
       title: "Giới thiệu songiada.com, nhà thầu sơn giả đá | songiada.com",
+      image: IMG.tho.src,
       description:
         "Từ tay nghề thợ sơn đến nhà thầu chuyên sơn giả đá: 5 năm, hơn 150 công trình, bảo hành 3 năm.",
       jsonLd: [localBusinessLd(), breadcrumbLd(CRUMBS)],
@@ -24,7 +25,10 @@ export const Route = createFileRoute("/gioi-thieu")({
 const CRITERIA = [
   ["Có mẫu thật, không chỉ ảnh", "Yêu cầu phun tấm mẫu đúng vật liệu sẽ dùng cho nhà bạn."],
   ["Nói rõ cách xử lý nền", "Đơn vị tốt hỏi về thấm, nứt, tuổi tường trước khi nói giá."],
-  ["Báo giá tách lớp", "Có lót, nền, lớp đá, phủ, giàn giáo. Một con số trọn gói mơ hồ dễ phát sinh."],
+  [
+    "Báo giá tách lớp",
+    "Có lót, nền, lớp đá, phủ, giàn giáo. Một con số trọn gói mơ hồ dễ phát sinh.",
+  ],
   ["Thợ của chính đơn vị", "Hỏi ai trực tiếp phun, vẽ vân, và ai chịu trách nhiệm tại công trình."],
   ["Bảo hành bằng văn bản", "Ghi rõ thời hạn, lỗi được bảo hành và thời gian có mặt xử lý."],
 ];
@@ -64,18 +68,12 @@ function About() {
       </section>
 
       <section className="bg-secondary">
-        <div className="container-site section-space grid gap-10 lg:grid-cols-12 lg:items-center">
-          <div className="flex aspect-4/5 items-center justify-center rounded-xl border border-dashed border-bronze/60 p-8 text-center text-muted-foreground lg:col-span-4">
-            Chỗ đặt ảnh chân dung người sáng lập
-          </div>
-          <div className="lg:col-span-7 lg:col-start-6">
-            <p className="eyebrow">Người sáng lập</p>
-            <h2 className="mt-3">Thợ cả kiêm giám sát công trình</h2>
-            <p className="mt-5 text-muted-foreground">
-              Họ tên và ảnh đang được cập nhật. Vai trò: khảo sát, pha mẫu, chốt mẫu với chủ nhà và
-              nghiệm thu từng mảng trước khi tháo giàn giáo.
-            </p>
-          </div>
+        <div className="container-site section-space grid gap-10 lg:grid-cols-12">
+          <h2 className="lg:col-span-4">Thi công trực tiếp, có người phụ trách</h2>
+          <p className="text-lg lg:col-span-7 lg:col-start-6">
+            Công trình được khảo sát, phun mẫu và chốt phương án trước khi làm đại trà. Khi nghiệm
+            thu, chủ nhà đối chiếu bề mặt với mẫu đã duyệt và nhận hợp đồng bảo hành 3 năm.
+          </p>
         </div>
       </section>
 
@@ -104,10 +102,10 @@ function About() {
             </ul>
           </div>
           <div>
-            <h2>Đội ngũ, xưởng, chứng nhận</h2>
+            <h2>Năng lực thi công sơn giả đá</h2>
             <p className="mt-8">
-              Đội thợ phun và thợ vẽ vân theo từng công trình. Ảnh đội ngũ, xưởng pha mẫu và chứng
-              nhận từ hãng sơn đang được bổ sung.
+              Đội thi công tập trung vào sơn giả đá hạt, hoa cương và cẩm thạch cho mặt tiền, cột,
+              biệt thự và không gian thương mại.
             </p>
             <dl className="mt-8 grid grid-cols-2 gap-6">
               {STATS.map((s) => (

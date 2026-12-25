@@ -1,19 +1,19 @@
 /** Thông tin doanh nghiệp dùng chung toàn site (NAP phải đồng nhất). */
 export const SITE = {
   name: "songiada.com",
+  businessName: "Đơn vị thi công sơn giả đá songiada.com",
   url: "https://songiada.com",
   phoneDisplay: "0939 99 66 87",
   phoneHref: "tel:+84939996687",
   phoneE164: "+84939996687",
   zaloHref: "https://zalo.me/0939996687",
   /** null = chưa có dữ liệu thật, không đưa vào schema. */
-  address: null as string | null,
+  address: "Hẻm 140 đường Tô Ký 6, xã Đông Thạnh, TP.HCM" as string | null,
   email: null as string | null,
-  addressNote: "TP. Hồ Chí Minh (địa chỉ chi tiết đang cập nhật)",
-  emailNote: "Email đang cập nhật",
+  addressNote: "Hẻm 140 đường Tô Ký 6, xã Đông Thạnh, TP.HCM",
   hoursNote: "Thứ Hai đến Thứ Bảy, 8:00 đến 17:30",
   area: "TP.HCM và các tỉnh lân cận",
-  mapSrc: "https://maps.google.com/maps?q=Ho+Chi+Minh+City,+Vietnam&hl=vi&z=10&output=embed",
+  mapSrc: `https://maps.google.com/maps?q=${encodeURIComponent("Hẻm 140 đường Tô Ký 6, xã Đông Thạnh, TP.HCM")}&hl=vi&z=15&output=embed`,
   updatedISO: "2026-12-25",
   updatedLabel: "25/12/2026",
 } as const;
@@ -36,6 +36,15 @@ export const NAV = [
 ] as const;
 
 export const SILO_LINKS = [
+  { to: "/son-gia-da-hoa-cuong", label: "Sơn giả đá hoa cương (Granite)" },
+  { to: "/son-gia-da-hat", label: "Sơn giả đá hạt" },
+  { to: "/son-gia-da-cam-thach", label: "Sơn giả đá cẩm thạch (Marble)" },
+  { to: "/son-gia-da-mat-tien", label: "Sơn giả đá mặt tiền" },
+  { to: "/son-cot-gia-da", label: "Sơn cột giả đá" },
+  { to: "/son-gia-da-biet-thu", label: "Sơn giả đá biệt thự" },
+] as const;
+
+export const ADDITIONAL_STONE_LINKS = [
   { to: "/son-gia-da-mat-tien", label: "Sơn giả đá mặt tiền" },
   { to: "/son-gia-da-biet-thu", label: "Sơn giả đá biệt thự" },
   { to: "/son-gia-da-cam-thach", label: "Sơn giả đá cẩm thạch" },
@@ -44,4 +53,5 @@ export const SILO_LINKS = [
   { to: "/son-gia-da-va-op-da-tu-nhien", label: "So với ốp đá tự nhiên" },
 ] as const;
 
-export type SiloPath = (typeof SILO_LINKS)[number]["to"];
+export type SiloPath =
+  (typeof SILO_LINKS)[number]["to"] | (typeof ADDITIONAL_STONE_LINKS)[number]["to"];

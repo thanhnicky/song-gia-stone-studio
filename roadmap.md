@@ -1,7 +1,6 @@
-# Việc đang làm
+# Việc còn chờ chủ website
 
-Chờ chủ website bổ sung để thay phần tạm:
-- Ảnh công trình thật và thông tin từng dự án (hiện là ảnh, dự án minh họa)
-- Đánh giá thật của khách, logo hãng sơn (hiện là mẫu)
-- Địa chỉ, email, giờ làm việc (giờ đang tạm), tên và ảnh người sáng lập
-- Gắn tên miền songiada.com khi xuất bản
+- Ảnh và hồ sơ công trình thật để thay ảnh minh họa; đánh giá thật của khách nếu muốn hiển thị.
+- Gắn tên miền songiada.com khi xuất bản.
+
+Email liên hệ đang ẩn theo yêu cầu vì chưa có hộp thư hoạt động.

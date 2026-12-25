@@ -21,8 +21,9 @@ export const Route = createFileRoute("/cong-trinh/$slug")({
     p
       ? pageHead({
           path: `/cong-trinh/${p.slug}`,
-          title: `${p.name} tại ${p.place} | songiada.com`,
-          description: `${p.stone}, ${p.area}, ${p.place}. Giải pháp sơn giả đá và thời gian thi công.`,
+          title: `${p.name}, phương án sơn giả đá | songiada.com`,
+          image: p.image.src,
+          description: `Tham khảo ${p.stone.toLowerCase()} cho ${p.name.toLowerCase()}. Cách chọn mẫu và lưu ý xử lý nền trước khi thi công.`,
           jsonLd: [breadcrumbLd(crumbsFor(p.slug, p.name))],
         })
       : { meta: [{ title: "Không tìm thấy công trình" }, { name: "robots", content: "noindex" }] },
@@ -53,9 +54,7 @@ function ProjectDetail() {
       <article className="container-site pt-8 pb-20">
         <Breadcrumbs crumbs={crumbsFor(p.slug, p.name)} />
         <h1 className="mt-12 max-w-3xl">{p.name}</h1>
-        <p className="mt-3 text-sm text-muted-foreground">
-          Dự án minh họa, thông tin sẽ thay bằng công trình thật.
-        </p>
+        <p className="mt-3 text-sm text-muted-foreground">Ảnh minh họa phương án hoàn thiện.</p>
 
         {p.before ? (
           <div className="mt-10 grid gap-4 md:grid-cols-2">
@@ -83,15 +82,17 @@ function ProjectDetail() {
 
         <div className="mt-14 grid gap-10 lg:grid-cols-12">
           <dl className="lg:col-span-4">
-            {facts.map(([k, v]) => (
-              <div key={k} className="grid grid-cols-[7rem_1fr] gap-4 border-t py-3">
-                <dt className="text-muted-foreground">{k}</dt>
-                <dd>{v}</dd>
-              </div>
-            ))}
+            {facts
+              .filter(([, v]) => Boolean(v))
+              .map(([k, v]) => (
+                <div key={k} className="grid grid-cols-[7rem_1fr] gap-4 border-t py-3">
+                  <dt className="text-muted-foreground">{k}</dt>
+                  <dd>{v}</dd>
+                </div>
+              ))}
           </dl>
           <div className="lg:col-span-7 lg:col-start-6">
-            <h2>Giải pháp</h2>
+            <h2>Gợi ý thi công</h2>
             <p className="mt-5 text-lg">{p.solution}</p>
             <div className="mt-8 flex flex-wrap gap-8">
               <ArrowLink to="/thi-cong-son-gia-da">Thi công sơn giả đá</ArrowLink>

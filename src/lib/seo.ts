@@ -1,4 +1,5 @@
 import { SITE } from "./site";
+import { PRICE_PER_M2, servicePrice } from "./pricing";
 
 export type Crumb = { name: string; path: string };
 export type Faq = { q: string; a: string };
@@ -8,10 +9,18 @@ type HeadInput = {
   title: string;
   description: string;
   type?: "website" | "article";
+  image?: string;
   jsonLd?: object[];
 };
 
-export function pageHead({ path, title, description, type = "website", jsonLd = [] }: HeadInput) {
+export function pageHead({
+  path,
+  title,
+  description,
+  type = "website",
+  image,
+  jsonLd = [],
+}: HeadInput) {
   const url = `${SITE.url}${path}`;
   return {
     meta: [
@@ -22,6 +31,12 @@ export function pageHead({ path, title, description, type = "website", jsonLd = 
       { property: "og:type", content: type },
       { property: "og:url", content: url },
       { name: "twitter:card", content: "summary_large_image" },
+      ...(image?.startsWith("https://")
+        ? [
+            { property: "og:image", content: image },
+            { name: "twitter:image", content: image },
+          ]
+        : []),
     ],
     links: [{ rel: "canonical", href: url }],
     scripts: jsonLd.map((data) => ({
@@ -34,29 +49,52 @@ export function pageHead({ path, title, description, type = "website", jsonLd = 
 export const localBusinessLd = () => ({
   "@type": "HomeAndConstructionBusiness",
   "@id": `${SITE.url}/#business`,
-  name: SITE.name,
+  name: SITE.businessName,
   url: SITE.url,
   telephone: SITE.phoneE164,
   areaServed: "Thành phố Hồ Chí Minh",
-  priceRange: "400.000 đến 600.000 VND/m²",
+  priceRange: `${PRICE_PER_M2.min} đến ${PRICE_PER_M2.max} VND/m²`,
   sameAs: [SITE.zaloHref],
-  ...(SITE.address ? { address: SITE.address } : {}),
+  ...(SITE.address
+    ? {
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: SITE.address,
+          addressLocality: "Thành phố Hồ Chí Minh",
+          addressCountry: "VN",
+        },
+      }
+    : {}),
   ...(SITE.email ? { email: SITE.email } : {}),
 });
 
 export const serviceLd = (name: string, description: string, path: string) => ({
   "@type": "Service",
+  "@id": `${SITE.url}${path}#service`,
   name,
   description,
   url: `${SITE.url}${path}`,
   areaServed: "Thành phố Hồ Chí Minh",
-  provider: { "@id": `${SITE.url}/#business`, "@type": "HomeAndConstructionBusiness", name: SITE.name },
-  offers: {
-    "@type": "AggregateOffer",
-    priceCurrency: "VND",
-    lowPrice: 400000,
-    highPrice: 600000,
+  provider: {
+    "@id": `${SITE.url}/#business`,
+    "@type": "HomeAndConstructionBusiness",
+    name: SITE.businessName,
   },
+  ...(path !== "/son-cot-gia-da"
+    ? {
+        offers: {
+          "@type": "Offer",
+          url: `${SITE.url}${path}`,
+          priceSpecification: {
+            "@type": "UnitPriceSpecification",
+            priceCurrency: "VND",
+            minPrice: servicePrice(path).min,
+            maxPrice: servicePrice(path).max,
+            unitText: "m²",
+          },
+        },
+      }
+    : {}),
 });
 
 export const faqLd = (faqs: readonly Faq[]) => ({

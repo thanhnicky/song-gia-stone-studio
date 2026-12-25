@@ -2,6 +2,10 @@ import type { Faq } from "@/lib/seo";
 
 export const HOME_FAQS: Faq[] = [
   {
+    q: "Vì sao nên chọn đơn vị thầu thi công sơn giả đá chuyên nghiệp?",
+    a: "Độ bền của sơn giả đá phụ thuộc nhiều vào kỹ thuật xử lý nền, lót kháng kiềm và độ đồng đều khi phun. Đơn vị thầu thi công sơn giả đá chuyên nghiệp sẽ khảo sát độ ẩm tường, phun tấm mẫu duyệt thực tế, báo giá minh bạch theo từng lớp vật tư và có hợp đồng bảo hành 3 năm rõ ràng.",
+  },
+  {
     q: "Sơn giả đá là gì?",
     a: "Sơn giả đá là hệ sơn phun hoặc vẽ tay nhiều lớp, tạo bề mặt giống đá tự nhiên trên tường bê tông, tường xây tô hay tấm ốp. Lớp hoàn thiện gồm hạt đá, nhựa acrylic và phủ bảo vệ, mỏng và nhẹ hơn đá thật rất nhiều.",
   },

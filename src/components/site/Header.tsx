@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
-import { NAV, SITE } from "@/lib/site";
+import { NAV, SILO_LINKS, SITE } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
 export function Logo({ className }: { className?: string }) {
@@ -88,6 +88,22 @@ export function Header() {
                         activeOptions={{ exact: item.to === "/" }}
                         className="block py-4 font-serif text-2xl"
                         activeProps={{ className: "text-bronze-deep" }}
+                      >
+                        {item.label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+              <nav aria-label="Sáu dịch vụ sơn giả đá" className="mt-6">
+                <p className="eyebrow">Sơn giả đá</p>
+                <ul className="mt-4 space-y-3">
+                  {SILO_LINKS.map((item) => (
+                    <li key={item.to}>
+                      <Link
+                        to={item.to}
+                        onClick={() => setOpen(false)}
+                        className="text-base underline decoration-bronze/40 underline-offset-4"
                       >
                         {item.label}
                       </Link>

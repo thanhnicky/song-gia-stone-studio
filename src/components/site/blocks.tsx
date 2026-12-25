@@ -4,7 +4,7 @@ import type { ReactNode } from "react";
 
 import { Button } from "@/components/ui/button";
 import type { Img } from "@/lib/images";
-import { PRICE_RANGE_LABEL, STONE_TYPES } from "@/lib/pricing";
+import { STONE_PRICES, servicePriceLabel } from "@/lib/pricing";
 import { PROCESS_STEPS } from "@/lib/content/services";
 import type { Crumb, Faq } from "@/lib/seo";
 import { SITE } from "@/lib/site";
@@ -206,41 +206,33 @@ export function ProcessTimeline() {
 }
 
 export function PriceTable() {
-  const rows: Record<(typeof STONE_TYPES)[number], { use: string; factor: string }> = {
-    "Đá hạt": { use: "Tường rào, cổng, mặt tiền", factor: "Cỡ hạt, số màu" },
-    "Đá cẩm thạch": { use: "Sảnh, quầy, mảng điểm", factor: "Độ phức tạp vân, độ bóng" },
-    "Giả granite": { use: "Chân đế, cột, mặt tiền", factor: "Mật độ joint, chiều cao" },
-    Terrazzo: { use: "Cafe, showroom, trang trí", factor: "Cỡ mảnh đá, phủ bảo vệ" },
-  };
   return (
     <div className="overflow-x-auto">
       <table className="w-full min-w-[560px] text-left text-base">
-        <caption className="sr-only">Bảng giá thi công sơn giả đá theo m²</caption>
+        <caption className="sr-only">Bảng báo giá thi công sơn giả đá tham khảo</caption>
         <thead>
           <tr className="border-b border-foreground/40 text-sm text-muted-foreground">
             <th scope="col" className="py-3 pr-4 font-medium">
-              Loại sơn
+              Hạng mục / Loại đá
             </th>
             <th scope="col" className="py-3 pr-4 font-medium">
-              Vị trí hợp
+              Đơn giá tham khảo
             </th>
-            <th scope="col" className="py-3 pr-4 font-medium">
-              Yếu tố đổi giá
-            </th>
-            <th scope="col" className="py-3 text-right font-medium">
-              Đơn giá thi công
+            <th scope="col" className="py-3 font-medium">
+              Ứng dụng phù hợp
             </th>
           </tr>
         </thead>
         <tbody>
-          {STONE_TYPES.map((t) => (
-            <tr key={t} className="border-b">
-              <th scope="row" className="py-4 pr-4 font-serif text-lg font-medium">
-                {t}
+          {STONE_PRICES.map((price) => (
+            <tr key={price.path} className="border-b">
+              <th scope="row" className="py-5 pr-4 font-serif text-lg font-medium">
+                <Link to={price.path} className="underline decoration-bronze/40 underline-offset-4">
+                  {price.name}
+                </Link>
               </th>
-              <td className="py-4 pr-4">{rows[t].use}</td>
-              <td className="py-4 pr-4 text-muted-foreground">{rows[t].factor}</td>
-              <td className="py-4 text-right whitespace-nowrap">{PRICE_RANGE_LABEL}</td>
+              <td className="py-5 pr-4 whitespace-nowrap">{servicePriceLabel(price.path)}</td>
+              <td className="py-5 text-muted-foreground">{price.use}</td>
             </tr>
           ))}
         </tbody>
