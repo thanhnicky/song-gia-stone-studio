@@ -111,7 +111,7 @@ function About() {
               {STATS.map((s) => (
                 <div key={s.label} className="flex flex-col-reverse">
                   <dt className="text-sm text-muted-foreground">{s.label}</dt>
-                  <dd className="font-serif text-3xl">
+                  <dd className="font-sans font-semibold text-3xl">
                     {s.value} {s.unit}
                   </dd>
                 </div>

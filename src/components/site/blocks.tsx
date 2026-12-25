@@ -47,7 +47,7 @@ export function Frame({
   priority?: boolean;
 }) {
   return (
-    <div className={cn("overflow-hidden rounded-lg bg-secondary", className)}>
+    <div className={cn("overflow-hidden rounded-[2px] bg-secondary", className)}>
       <Picture
         img={img}
         priority={priority ?? false}
@@ -142,7 +142,7 @@ export function PageHero({
           </div>
           {img ? (
             <figure>
-              <div className="aspect-4/5 overflow-hidden rounded-xl sm:aspect-4/3 lg:aspect-4/5">
+              <div className="aspect-4/5 overflow-hidden rounded-[2px] sm:aspect-4/3 lg:aspect-4/5">
                 <Picture img={img} priority />
               </div>
               <figcaption className="mt-2 text-xs text-muted-foreground">Ảnh minh họa</figcaption>
@@ -173,7 +173,7 @@ export function FaqList({ faqs }: { faqs: Faq[] }) {
       {faqs.map((f) => (
         <details key={f.q} className="group border-b">
           <summary className="grid cursor-pointer list-none grid-cols-[minmax(0,1fr)_auto] items-start gap-6 py-5 [&::-webkit-details-marker]:hidden">
-            <h3 className="font-serif text-xl">{f.q}</h3>
+            <h3 className="font-sans font-semibold text-xl">{f.q}</h3>
             <Plus
               aria-hidden="true"
               strokeWidth={1.25}
@@ -226,7 +226,7 @@ export function PriceTable() {
         <tbody>
           {STONE_PRICES.map((price) => (
             <tr key={price.path} className="border-b">
-              <th scope="row" className="py-5 pr-4 font-serif text-lg font-medium">
+              <th scope="row" className="py-5 pr-4 font-sans font-semibold text-lg font-medium">
                 <Link to={price.path} className="underline decoration-bronze/40 underline-offset-4">
                   {price.name}
                 </Link>

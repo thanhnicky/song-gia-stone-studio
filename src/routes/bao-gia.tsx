@@ -38,7 +38,7 @@ function Calculator() {
   const result = estimateCost(parse(length), parse(height));
 
   return (
-    <div className="grid gap-8 rounded-xl bg-secondary p-6 sm:p-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-16">
+    <div className="grid gap-8 rounded-[2px] bg-secondary p-6 sm:p-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-16">
       <div>
         <h2>Tính nhanh theo m²</h2>
         <div className="mt-8 grid grid-cols-2 gap-4">
@@ -50,7 +50,7 @@ function Calculator() {
               value={length}
               onChange={(e) => setLength(e.target.value)}
               placeholder="Ví dụ 8"
-              className="mt-2 h-12 rounded-[4px] bg-background"
+              className="mt-2 h-12 rounded-[2px] bg-background"
             />
           </div>
           <div>
@@ -61,7 +61,7 @@ function Calculator() {
               value={height}
               onChange={(e) => setHeight(e.target.value)}
               placeholder="Ví dụ 3,5"
-              className="mt-2 h-12 rounded-[4px] bg-background"
+              className="mt-2 h-12 rounded-[2px] bg-background"
             />
           </div>
         </div>
@@ -72,12 +72,12 @@ function Calculator() {
             <p className="text-sm text-muted-foreground">
               Diện tích {new Intl.NumberFormat("vi-VN").format(result.area)} m²
             </p>
-            <p className="mt-2 font-serif text-3xl lg:text-4xl">
+            <p className="mt-2 font-sans font-semibold text-3xl lg:text-4xl">
               {formatVND(result.min)} đến {formatVND(result.max)}
             </p>
           </>
         ) : (
-          <p className="font-serif text-2xl text-muted-foreground">
+          <p className="font-sans font-semibold text-2xl text-muted-foreground">
             Nhập hai số đo để xem khoảng chi phí.
           </p>
         )}
@@ -120,7 +120,7 @@ function PricingPage() {
           <dl className="lg:col-span-7 lg:col-start-6">
             {FACTORS.map(([name, text]) => (
               <div key={name} className="border-t py-5 sm:grid sm:grid-cols-[12rem_1fr] sm:gap-6">
-                <dt className="font-serif text-xl">{name}</dt>
+                <dt className="font-sans font-semibold text-xl">{name}</dt>
                 <dd className="mt-1 text-muted-foreground sm:mt-0">{text}</dd>
               </div>
             ))}

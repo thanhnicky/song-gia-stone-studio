@@ -92,12 +92,12 @@ const REASONS = [
 ];
 
 const MOSAIC = [
-  "lg:col-span-8 aspect-4/3 lg:aspect-16/10",
-  "lg:col-span-4 aspect-4/3 lg:aspect-auto",
-  "lg:col-span-4 aspect-4/3",
-  "lg:col-span-4 aspect-4/3 lg:aspect-4/5 lg:mt-12",
-  "lg:col-span-4 aspect-4/3",
-  "lg:col-span-10 lg:col-start-2 aspect-4/3 lg:aspect-21/9",
+  "lg:col-span-7",
+  "lg:col-span-5 lg:mt-24",
+  "lg:col-span-4",
+  "lg:col-span-4 lg:mt-16",
+  "lg:col-span-4",
+  "lg:col-span-10 lg:col-start-2",
 ];
 
 function Home() {
@@ -121,14 +121,20 @@ function Home() {
             <p className="eyebrow text-ink-foreground/85">
               ĐƠN VỊ &amp; THẦU THI CÔNG SƠN GIẢ ĐÁ · TP.HCM
             </p>
-            <h1 className="mt-5">Thi công sơn giả&nbsp;đá cho biệt thự &amp; công trình cao cấp</h1>
+            <h1 className="mt-5 max-w-[760px]">
+              Thi công sơn giả&nbsp;đá cho biệt thự &amp; công trình cao cấp
+            </h1>
             <p className="mt-6 max-w-xl text-lg text-ink-foreground/85">
               Đơn vị thầu thi công sơn giả đá trực tiếp, bề mặt liền mảng, nhẹ hơn đá ốp tự nhiên,
               giá từ 400.000 đến 600.000 đ/m². Duyệt mẫu thật tại công trình trước khi phun, bảo
               hành 3 năm bằng hợp đồng.
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
-              <Button asChild size="lg">
+              <Button
+                asChild
+                size="lg"
+                className="bg-ink-foreground text-ink hover:bg-ink-foreground/85"
+              >
                 <a href="#bao-gia-form">Nhận báo giá</a>
               </Button>
               <Button asChild size="lg" variant="line-light">
@@ -142,7 +148,7 @@ function Home() {
               {STONE_SAMPLES.map((s) => (
                 <li key={s.name}>
                   <Link to={s.to} className="group block w-20">
-                    <span className="block aspect-3/4 overflow-hidden rounded-[4px]">
+                    <span className="block aspect-3/4 overflow-hidden rounded-[2px]">
                       <img
                         src={s.img.src}
                         alt=""
@@ -171,7 +177,7 @@ function Home() {
               )}
             >
               <dt className="mt-1 text-sm text-muted-foreground">{s.label}</dt>
-              <dd className="font-serif text-4xl lg:text-5xl">
+              <dd className="font-sans font-semibold text-[1.75rem] sm:text-4xl lg:text-5xl">
                 {s.value}
                 {s.unit ? <span className="ml-1 text-xl text-bronze-deep">{s.unit}</span> : null}
               </dd>
@@ -190,7 +196,7 @@ function Home() {
           {SERVICES.map((s) => (
             <article key={s.to} className={cn("reveal", s.className)}>
               <Link to={s.to} className="group block">
-                <Frame img={s.img} className={cn("shadow-sm", s.ratio)} />
+                <Frame img={s.img} className={s.ratio ?? "aspect-4/3"} />
                 <h3 className="mt-5">{s.title}</h3>
                 <p className="mt-1.5 text-muted-foreground">{s.line}</p>
                 <span className="mt-3 inline-block text-sm font-medium underline decoration-bronze/60 underline-offset-[6px]">
@@ -205,7 +211,7 @@ function Home() {
       <section className="bg-secondary">
         <div className="container-site section-space grid gap-14 lg:grid-cols-12">
           <figure className="reveal lg:col-span-5">
-            <div className="aspect-4/5 overflow-hidden rounded-xl">
+            <div className="aspect-4/5 overflow-hidden rounded-[2px]">
               <img
                 src={IMG.tho.src}
                 alt={IMG.tho.alt}
@@ -241,24 +247,17 @@ function Home() {
           <SectionHeading eyebrow="Ứng dụng sơn giả đá" title="Chọn chất đá cho từng không gian" />
           <ArrowLink to="/cong-trinh">Xem tất cả công trình</ArrowLink>
         </div>
-        <ul className="mt-12 grid gap-4 lg:grid-cols-12">
+        <ul className="mt-12 grid gap-x-6 gap-y-14 lg:grid-cols-12">
           {PROJECTS.map((p, i) => (
-            <li key={p.slug} className={cn("reveal relative", MOSAIC[i])}>
-              <Link
-                to="/cong-trinh/$slug"
-                params={{ slug: p.slug }}
-                className="group absolute inset-0 block overflow-hidden rounded-lg"
-              >
-                <img
-                  src={p.image.src}
-                  alt={p.image.alt}
-                  loading="lazy"
-                  className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
-                />
-                <span className="absolute inset-x-0 bottom-0 bg-linear-to-t from-ink/85 to-transparent px-5 pt-14 pb-4 text-ink-foreground transition-opacity lg:opacity-0 lg:group-hover:opacity-100 lg:group-focus-visible:opacity-100">
-                  <span className="block font-serif text-xl">{p.name}</span>
-                  <span className="text-sm text-ink-foreground/80">{p.stone}</span>
-                </span>
+            <li key={p.slug} className={cn("reveal", MOSAIC[i])}>
+              <Link to="/cong-trinh/$slug" params={{ slug: p.slug }} className="group block">
+                <Frame img={p.image} className={i === 5 ? "aspect-16/10" : "aspect-4/3"} />
+                <div className="mt-4 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                  <span className="text-base font-semibold text-foreground">{p.name}</span>
+                  <span className="text-[13px] tracking-[0.08em] text-muted-foreground uppercase">
+                    {p.stone}
+                  </span>
+                </div>
               </Link>
             </li>
           ))}

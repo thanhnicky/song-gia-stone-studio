@@ -32,14 +32,19 @@
  */
 
 @theme inline {
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
+  --radius-sm: 0px;
+  --radius-md: 2px;
   --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
-  --radius-2xl: calc(var(--radius) + 8px);
-  --radius-3xl: calc(var(--radius) + 12px);
-  --radius-4xl: calc(var(--radius) + 16px);
-  --font-serif: "Playfair Display", "Cormorant Garamond", Georgia, serif;
+  --radius-xl: 2px;
+  --radius-2xl: 2px;
+  --radius-3xl: 2px;
+  --radius-4xl: 2px;
+  --shadow-xs: none;
+  --shadow-sm: none;
+  --shadow-md: none;
+  --shadow-lg: none;
+  --shadow-xl: none;
+  --font-display: "Be Vietnam Pro", system-ui, sans-serif;
   --font-sans: "Be Vietnam Pro", "Inter", system-ui, sans-serif;
   --color-bronze: var(--bronze);
   --color-bronze-deep: var(--bronze-deep);
@@ -82,32 +87,32 @@
 }
 
 :root {
-  --radius: 0.5rem;
-  /* Bảng màu songiada theo đặc tả */
-  --background: oklch(0.9843 0.004 106.5);
-  --foreground: oklch(0.2257 0.0038 106.7);
-  --card: oklch(0.9843 0.004 106.5);
-  --card-foreground: oklch(0.2257 0.0038 106.7);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.2257 0.0038 106.7);
-  --primary: oklch(0.6023 0.0716 75.4);
-  --primary-foreground: oklch(1 0 0);
-  --secondary: oklch(0.9553 0.007 88.6);
-  --secondary-foreground: oklch(0.2257 0.0038 106.7);
-  --muted: oklch(0.9553 0.007 88.6);
-  --muted-foreground: oklch(0.5262 0.0077 106.7);
-  --accent: oklch(0.9553 0.007 88.6);
-  --accent-foreground: oklch(0.2257 0.0038 106.7);
-  --bronze: oklch(0.6023 0.0716 75.4);
-  --bronze-deep: oklch(0.5458 0.0664 75.5);
-  --bronze-light: oklch(0.6959 0.0724 74.8);
-  --ink: oklch(0.1893 0.0098 107.3);
-  --ink-foreground: oklch(0.9553 0.007 88.6);
+  --radius: 2px;
+  /* Architectural editorial palette; legacy bronze aliases are monochrome. */
+  --background: oklch(0.981839 0.00132 106.4234);
+  --foreground: oklch(0.1772182 0.0020191 106.6038);
+  --card: oklch(1 0 89.8756);
+  --card-foreground: oklch(0.1772182 0.0020191 106.6038);
+  --popover: oklch(1 0 89.8756);
+  --popover-foreground: oklch(0.1772182 0.0020191 106.6038);
+  --primary: oklch(0.1772182 0.0020191 106.6038);
+  --primary-foreground: oklch(1 0 89.8756);
+  --secondary: oklch(0.9580779 0.0041349 91.4469);
+  --secondary-foreground: oklch(0.1772182 0.0020191 106.6038);
+  --muted: oklch(0.9580779 0.0041349 91.4469);
+  --muted-foreground: oklch(0.481864 0.0048995 91.4966);
+  --accent: oklch(0.9580779 0.0041349 91.4469);
+  --accent-foreground: oklch(0.1772182 0.0020191 106.6038);
+  --bronze: oklch(0.1772182 0.0020191 106.6038);
+  --bronze-deep: oklch(0.2893845 0.0038656 84.5809);
+  --bronze-light: oklch(1 0 89.8756);
+  --ink: oklch(0.1772182 0.0020191 106.6038);
+  --ink-foreground: oklch(1 0 89.8756);
   --destructive: oklch(0.55 0.19 27.3);
   --destructive-foreground: oklch(0.9843 0.004 106.5);
-  --border: oklch(0.9068 0.0112 89.7);
-  --input: oklch(0.9068 0.0112 89.7);
-  --ring: oklch(0.6023 0.0716 75.4);
+  --border: oklch(0.9129464 0.0070734 88.6458);
+  --input: oklch(0.9129464 0.0070734 88.6458);
+  --ring: oklch(0.481864 0.0048995 91.4966);
 }
 
 @layer base {
@@ -124,20 +129,23 @@
     color: var(--color-foreground);
     font-family: var(--font-sans);
     font-size: 1.0625rem;
-    line-height: 1.7;
+    line-height: 1.6;
+    font-variant-numeric: tabular-nums;
   }
 
   h1,
   h2,
   h3 {
-    font-family: var(--font-serif);
-    font-weight: 500;
-    line-height: 1.18;
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    line-height: 1.15;
     text-wrap: balance;
   }
 
   h1 {
-    font-size: clamp(2.25rem, 5vw, 3.875rem);
+    font-size: clamp(2.15rem, 4.6vw, 3.75rem);
+    font-weight: 700;
   }
 
   h2 {
@@ -146,6 +154,7 @@
 
   h3 {
     font-size: 1.5rem;
+    letter-spacing: -0.02em;
     line-height: 1.3;
   }
 
@@ -159,21 +168,24 @@
   max-width: 1200px;
   margin-inline: auto;
   padding-inline: 24px;
+  @media (width >= 1024px) {
+    width: calc(100% - 128px);
+  }
 }
 
 @utility section-space {
   padding-block: 64px;
   @media (width >= 1024px) {
-    padding-block: 108px;
+    padding-block: 112px;
   }
 }
 
 @utility eyebrow {
-  font-size: 0.78rem;
+  font-size: 0.6875rem;
   font-weight: 600;
-  letter-spacing: 0.15em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--bronze-deep);
+  color: var(--muted-foreground);
 }
 
 @keyframes rise-in {
@@ -194,5 +206,53 @@
       animation-timeline: view();
       animation-range: entry 0px entry 180px;
     }
+  }
+}
+
+@layer base {
+  body {
+    padding-bottom: calc(72px + env(safe-area-inset-bottom));
+  }
+  @media (width >= 1024px) {
+    body {
+      padding-bottom: 0;
+    }
+  }
+}
+@utility contact-rail {
+  position: fixed;
+  z-index: 30;
+  inset-inline: 0;
+  bottom: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+  background: var(--background);
+  border-top: 1px solid var(--border);
+  @media (width >= 1024px) {
+    inset-inline: auto 8px;
+    bottom: 24px;
+    grid-template-columns: 1fr;
+    width: 44px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+  }
+}
+@utility contact-control {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  border-radius: 2px;
+  @media (width >= 1024px) {
+    min-height: 44px;
+  }
+}
+@utility contact-label {
+  @media (width >= 1024px) {
+    display: none;
   }
 }

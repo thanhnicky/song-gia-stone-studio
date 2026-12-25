@@ -114,7 +114,7 @@ function MoneyPage() {
       >
         <div className="grid gap-10 lg:grid-cols-12">
           <figure className="lg:col-span-8">
-            <div className="aspect-3/2 overflow-hidden rounded-lg">
+            <div className="aspect-3/2 overflow-hidden rounded-[2px]">
               <img
                 src={IMG.soSanh.src}
                 alt={IMG.soSanh.alt}
@@ -151,10 +151,10 @@ function MoneyPage() {
                 <th scope="col" className="py-3 pr-4 font-medium text-muted-foreground">
                   Tiêu chí
                 </th>
-                <th scope="col" className="py-3 pr-4 font-serif text-lg font-medium">
+                <th scope="col" className="py-3 pr-4 font-sans font-semibold text-lg font-medium">
                   Sơn giả đá
                 </th>
-                <th scope="col" className="py-3 font-serif text-lg font-medium">
+                <th scope="col" className="py-3 font-sans font-semibold text-lg font-medium">
                   Ốp đá tự nhiên
                 </th>
               </tr>
@@ -237,7 +237,7 @@ function MoneyPage() {
             <li key={l.to} className="border-b">
               <Link
                 to={l.to}
-                className="flex items-center justify-between gap-4 py-5 font-serif text-2xl hover:text-bronze-deep"
+                className="flex items-center justify-between gap-4 py-5 font-sans font-semibold text-2xl hover:text-bronze-deep"
               >
                 {l.label}
                 <span className="font-sans text-sm text-muted-foreground">Xem chi tiết</span>
@@ -257,7 +257,7 @@ function MoneyPage() {
             <li key={p.slug} className={i % 3 === 1 ? "lg:mt-12" : undefined}>
               <Link to="/cong-trinh/$slug" params={{ slug: p.slug }} className="group block">
                 <Frame img={p.image} className="aspect-4/3" />
-                <p className="mt-3 font-serif text-lg">{p.name}</p>
+                <p className="mt-3 font-sans font-semibold text-lg">{p.name}</p>
                 <p className="text-sm text-muted-foreground">{p.place}</p>
               </Link>
             </li>
@@ -294,7 +294,7 @@ function MoneyPage() {
           src={SITE.mapSrc}
           loading="lazy"
           referrerPolicy="no-referrer-when-downgrade"
-          className="h-80 w-full rounded-xl border lg:col-span-7"
+          className="h-80 w-full rounded-[2px] border lg:col-span-7"
         />
       </section>
 

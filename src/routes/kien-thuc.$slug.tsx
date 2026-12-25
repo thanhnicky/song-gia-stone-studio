@@ -69,7 +69,7 @@ function ArticlePage() {
         <img
           src={a.image.src}
           alt={a.image.alt}
-          className="mt-12 aspect-4/3 w-full rounded-xl object-cover lg:aspect-21/9"
+          className="mt-12 aspect-4/3 w-full rounded-[2px] object-cover lg:aspect-21/9"
         />
         <div className="mt-14 grid gap-12 lg:grid-cols-12">
           <div className="space-y-12 lg:col-span-7">
@@ -101,7 +101,11 @@ function ArticlePage() {
                 .slice(0, 3)
                 .map((x) => (
                   <li key={x.slug}>
-                    <Link to="/kien-thuc/$slug" params={{ slug: x.slug }} className="hover:underline">
+                    <Link
+                      to="/kien-thuc/$slug"
+                      params={{ slug: x.slug }}
+                      className="hover:underline"
+                    >
                       {x.title}
                     </Link>
                   </li>

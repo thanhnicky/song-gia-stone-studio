@@ -76,7 +76,9 @@ export function SubServicePage({ path }: { path: SiloPath }) {
       <section className="container-site section-space grid gap-12 lg:grid-cols-2 lg:gap-20">
         <div>
           <h2>Báo giá</h2>
-          <p className="mt-6 font-serif text-3xl text-bronze-deep">{servicePriceLabel(path)}</p>
+          <p className="mt-6 font-sans font-semibold text-3xl text-bronze-deep">
+            {servicePriceLabel(path)}
+          </p>
           <p className="mt-4">{p.priceNote}</p>
           <ul className="mt-6 border-t">
             {p.priceFactors.map((f) => (

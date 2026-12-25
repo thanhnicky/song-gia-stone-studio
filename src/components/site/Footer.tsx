@@ -81,11 +81,11 @@ export function Footer() {
             src={SITE.mapSrc}
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
-            className="mt-5 h-40 w-full rounded-lg border-0 grayscale"
+            className="mt-5 h-40 w-full rounded-[2px] border-0 grayscale"
           />
         </div>
       </div>
-      <div className="container-site flex flex-wrap items-center justify-between gap-3 border-t border-ink-foreground/10 py-6 pb-28 text-sm text-ink-foreground/60 sm:pb-6 sm:pr-48">
+      <div className="container-site flex flex-wrap items-center justify-between gap-3 border-t border-ink-foreground/10 py-6 text-sm text-ink-foreground/60">
         <p>© 2026 {SITE.name}</p>
         <ul className="flex flex-wrap gap-5">
           <li>
@@ -111,24 +111,24 @@ export function Footer() {
 
 export function FloatingContact() {
   return (
-    <div className="fixed right-4 bottom-4 z-30 flex flex-col items-end gap-2">
+    <div className="contact-rail">
       <a
         href={SITE.zaloHref}
         target="_blank"
         rel="noreferrer"
-        className="flex h-12 items-center gap-2 rounded-full border bg-background px-4 text-sm font-semibold shadow-md hover:border-bronze"
+        aria-label="Zalo"
+        className="contact-control border border-border bg-background text-sm font-medium text-foreground hover:bg-secondary"
       >
-        <MessageCircle aria-hidden="true" strokeWidth={1.25} className="size-5 text-bronze" />
-        Zalo
+        <MessageCircle aria-hidden="true" strokeWidth={1.25} className="size-5" />
+        <span className="contact-label">Zalo</span>
       </a>
       <a
         href={SITE.phoneHref}
         aria-label={`Gọi hotline ${SITE.phoneDisplay}`}
-        className="flex h-12 items-center gap-2 rounded-full bg-primary px-4 text-sm font-semibold text-primary-foreground shadow-md hover:bg-bronze-deep"
+        className="contact-control bg-primary text-sm font-medium text-primary-foreground hover:bg-bronze-deep"
       >
-        <Phone aria-hidden="true" strokeWidth={1.5} className="size-5" />
-        <span className="hidden sm:inline">{SITE.phoneDisplay}</span>
-        <span className="sm:hidden">Gọi</span>
+        <Phone aria-hidden="true" strokeWidth={1.25} className="size-5" />
+        <span className="contact-label">{SITE.phoneDisplay}</span>
       </a>
     </div>
   );

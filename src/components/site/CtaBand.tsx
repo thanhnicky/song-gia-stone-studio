@@ -21,13 +21,15 @@ export function CtaBand({
           </p>
           <a
             href={SITE.phoneHref}
-            className="mt-8 inline-block font-serif text-4xl text-bronze-light hover:text-ink-foreground"
+            className="mt-8 inline-block font-sans font-semibold text-4xl text-bronze-light hover:text-ink-foreground"
           >
             {SITE.phoneDisplay}
           </a>
           <p className="mt-2 text-sm text-ink-foreground/60">{SITE.hoursNote}</p>
         </div>
-        <QuoteForm dark full={full} />
+        <div className="[&_button[type=submit]]:bg-ink-foreground [&_button[type=submit]]:text-ink [&_button[type=submit]]:hover:bg-ink-foreground/85">
+          <QuoteForm dark full={full} />
+        </div>
       </div>
     </section>
   );

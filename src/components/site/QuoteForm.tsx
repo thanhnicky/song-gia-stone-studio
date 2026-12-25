@@ -31,8 +31,8 @@ export function QuoteForm({ full = false, dark = false }: { full?: boolean; dark
   const [errors, setErrors] = useState<Errors>({});
 
   const field = cn(
-    "h-12 rounded-[4px] px-4 text-base md:text-base",
-    dark && "border-ink-foreground/25 placeholder:text-ink-foreground/50",
+    "h-12 rounded-[2px] px-4 text-base md:text-base",
+    dark && "border-ink-foreground/25 placeholder:text-ink-foreground/60 data-[placeholder]:text-ink-foreground/60",
   );
 
   function onSubmit(event: FormEvent<HTMLFormElement>) {
@@ -63,8 +63,8 @@ export function QuoteForm({ full = false, dark = false }: { full?: boolean; dark
 
   if (mutation.data?.ok) {
     return (
-      <div role="status" className="rounded-xl border border-bronze/50 p-8">
-        <p className="font-serif text-2xl">Đã nhận yêu cầu của bạn.</p>
+      <div role="status" className="rounded-[2px] border border-bronze/50 p-8">
+        <p className="font-sans font-semibold text-2xl">Đã nhận yêu cầu của bạn.</p>
         <p className="mt-3">
           Chúng tôi sẽ gọi lại theo số bạn để lại. Cần gấp, nhắn Zalo {SITE.phoneDisplay} kèm ảnh
           mảng tường.

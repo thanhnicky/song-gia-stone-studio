@@ -9,8 +9,14 @@ import { cn } from "@/lib/utils";
 
 export function Logo({ className }: { className?: string }) {
   return (
-    <span className={cn("font-serif text-[1.6rem] leading-none tracking-tight", className)}>
-      songiada<span className="text-bronze">.</span>
+    <span
+      className={cn(
+        "inline-flex items-baseline gap-[3px] font-sans text-[1.6rem] font-bold leading-none tracking-[-0.05em]",
+        className,
+      )}
+    >
+      songiada
+      <span aria-hidden="true" className="inline-block size-[5px] bg-current" />
     </span>
   );
 }
@@ -61,7 +67,7 @@ export function Header() {
             <Phone aria-hidden="true" strokeWidth={1.25} className="size-4 text-bronze" />
             {SITE.phoneDisplay}
           </a>
-          <Button asChild className="hidden h-10 px-5 sm:inline-flex">
+          <Button asChild className="hidden h-12 px-5 sm:inline-flex">
             <Link to="/lien-he">Nhận báo giá</Link>
           </Button>
           <Sheet open={open} onOpenChange={setOpen}>
@@ -86,7 +92,7 @@ export function Header() {
                         to={item.to}
                         onClick={() => setOpen(false)}
                         activeOptions={{ exact: item.to === "/" }}
-                        className="block py-4 font-serif text-2xl"
+                        className="block py-4 font-sans font-semibold text-2xl"
                         activeProps={{ className: "text-bronze-deep" }}
                       >
                         {item.label}

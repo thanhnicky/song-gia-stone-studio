@@ -66,7 +66,7 @@ function ProjectDetail() {
                 <img
                   src={x.img.src}
                   alt={x.img.alt}
-                  className="aspect-3/2 w-full rounded-lg object-cover"
+                  className="aspect-3/2 w-full rounded-[2px] object-cover"
                 />
                 <figcaption className="mt-2 text-sm">{x.label}</figcaption>
               </figure>
@@ -76,7 +76,7 @@ function ProjectDetail() {
           <img
             src={p.image.src}
             alt={p.image.alt}
-            className="mt-10 max-h-[80vh] w-full rounded-lg object-cover"
+            className="mt-10 max-h-[80vh] w-full rounded-[2px] object-cover"
           />
         )}
 

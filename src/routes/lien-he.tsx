@@ -31,7 +31,10 @@ function Contact() {
             Gọi hoặc nhắn Zalo {SITE.phoneDisplay}. Gửi kèm ảnh mảng tường và kích thước, chúng tôi
             ước tính được ngay trước khi hẹn khảo sát.
           </p>
-          <a href={SITE.phoneHref} className="mt-8 block font-serif text-4xl text-bronze-deep">
+          <a
+            href={SITE.phoneHref}
+            className="mt-8 block font-sans font-semibold text-4xl text-bronze-deep"
+          >
             {SITE.phoneDisplay}
           </a>
           <a
@@ -69,7 +72,7 @@ function Contact() {
         src={SITE.mapSrc}
         loading="lazy"
         referrerPolicy="no-referrer-when-downgrade"
-        className="mt-16 h-96 w-full rounded-xl border"
+        className="mt-16 h-96 w-full rounded-[2px] border"
       />
     </div>
   );
