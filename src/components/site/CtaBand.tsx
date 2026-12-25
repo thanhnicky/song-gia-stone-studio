@@ -1,0 +1,34 @@
+import { SITE } from "@/lib/site";
+
+import { QuoteForm } from "./QuoteForm";
+
+export function CtaBand({
+  title = "Nhận báo giá trong 24h",
+  full = false,
+}: {
+  title?: string;
+  full?: boolean;
+}) {
+  return (
+    <section id="bao-gia-form" className="bg-ink text-ink-foreground">
+      <div className="container-site section-space grid gap-12 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-20">
+        <div>
+          <p className="eyebrow text-bronze-light">Báo giá</p>
+          <h2 className="mt-4">{title}</h2>
+          <p className="mt-5 max-w-md text-ink-foreground/75">
+            Để lại tên, số điện thoại và loại công trình. Có sẵn ảnh tường và kích thước thì gửi qua
+            Zalo, chúng tôi ước tính nhanh hơn.
+          </p>
+          <a
+            href={SITE.phoneHref}
+            className="mt-8 inline-block font-serif text-4xl text-bronze-light hover:text-ink-foreground"
+          >
+            {SITE.phoneDisplay}
+          </a>
+          <p className="mt-2 text-sm text-ink-foreground/60">{SITE.hoursNote}</p>
+        </div>
+        <QuoteForm dark full={full} />
+      </div>
+    </section>
+  );
+}

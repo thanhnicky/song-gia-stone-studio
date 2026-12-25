@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Business facts (phone, stats, price range) live in `src/lib/site.ts` and `src/lib/pricing.ts`; page content lives in `src/lib/content/`. Why: NAP, schema and prices must match on every page.
+- Every page builds its head through `pageHead` in `src/lib/seo.ts`; JSON-LD omits facts that are still unknown. Why: search engines must never receive placeholder data.
+- Quote forms go through `submitQuote` into `quote_requests` (server-only writes). Why: visitors must never read other leads.
+

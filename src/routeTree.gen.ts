@@ -10,33 +10,298 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as BaoGiaRouteImport } from './routes/bao-gia'
+import { Route as ChinhSachBaoMatRouteImport } from './routes/chinh-sach-bao-mat'
+import { Route as DichVuRouteImport } from './routes/dich-vu'
+import { Route as DieuKhoanRouteImport } from './routes/dieu-khoan'
+import { Route as GioiThieuRouteImport } from './routes/gioi-thieu'
+import { Route as LienHeRouteImport } from './routes/lien-he'
+import { Route as QuyTrinhThiCongRouteImport } from './routes/quy-trinh-thi-cong'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as SoDoTrangRouteImport } from './routes/so-do-trang'
+import { Route as SonGiaDaBietThuRouteImport } from './routes/son-gia-da-biet-thu'
+import { Route as SonGiaDaCamThachRouteImport } from './routes/son-gia-da-cam-thach'
+import { Route as SonGiaDaHatRouteImport } from './routes/son-gia-da-hat'
+import { Route as SonGiaDaMatTienRouteImport } from './routes/son-gia-da-mat-tien'
+import { Route as SonGiaDaQuanCafeShowroomRouteImport } from './routes/son-gia-da-quan-cafe-showroom'
+import { Route as SonGiaDaVaOpDaTuNhienRouteImport } from './routes/son-gia-da-va-op-da-tu-nhien'
+import { Route as ThiCongSonGiaDaRouteImport } from './routes/thi-cong-son-gia-da'
+import { Route as CongTrinhIndexRouteImport } from './routes/cong-trinh.index'
+import { Route as CongTrinhSlugRouteImport } from './routes/cong-trinh.$slug'
+import { Route as KienThucIndexRouteImport } from './routes/kien-thuc.index'
+import { Route as KienThucSlugRouteImport } from './routes/kien-thuc.$slug'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BaoGiaRoute = BaoGiaRouteImport.update({
+  id: '/bao-gia',
+  path: '/bao-gia',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ChinhSachBaoMatRoute = ChinhSachBaoMatRouteImport.update({
+  id: '/chinh-sach-bao-mat',
+  path: '/chinh-sach-bao-mat',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DichVuRoute = DichVuRouteImport.update({
+  id: '/dich-vu',
+  path: '/dich-vu',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DieuKhoanRoute = DieuKhoanRouteImport.update({
+  id: '/dieu-khoan',
+  path: '/dieu-khoan',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GioiThieuRoute = GioiThieuRouteImport.update({
+  id: '/gioi-thieu',
+  path: '/gioi-thieu',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LienHeRoute = LienHeRouteImport.update({
+  id: '/lien-he',
+  path: '/lien-he',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const QuyTrinhThiCongRoute = QuyTrinhThiCongRouteImport.update({
+  id: '/quy-trinh-thi-cong',
+  path: '/quy-trinh-thi-cong',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SoDoTrangRoute = SoDoTrangRouteImport.update({
+  id: '/so-do-trang',
+  path: '/so-do-trang',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SonGiaDaBietThuRoute = SonGiaDaBietThuRouteImport.update({
+  id: '/son-gia-da-biet-thu',
+  path: '/son-gia-da-biet-thu',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SonGiaDaCamThachRoute = SonGiaDaCamThachRouteImport.update({
+  id: '/son-gia-da-cam-thach',
+  path: '/son-gia-da-cam-thach',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SonGiaDaHatRoute = SonGiaDaHatRouteImport.update({
+  id: '/son-gia-da-hat',
+  path: '/son-gia-da-hat',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SonGiaDaMatTienRoute = SonGiaDaMatTienRouteImport.update({
+  id: '/son-gia-da-mat-tien',
+  path: '/son-gia-da-mat-tien',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SonGiaDaQuanCafeShowroomRoute =
+  SonGiaDaQuanCafeShowroomRouteImport.update({
+    id: '/son-gia-da-quan-cafe-showroom',
+    path: '/son-gia-da-quan-cafe-showroom',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const SonGiaDaVaOpDaTuNhienRoute = SonGiaDaVaOpDaTuNhienRouteImport.update({
+  id: '/son-gia-da-va-op-da-tu-nhien',
+  path: '/son-gia-da-va-op-da-tu-nhien',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ThiCongSonGiaDaRoute = ThiCongSonGiaDaRouteImport.update({
+  id: '/thi-cong-son-gia-da',
+  path: '/thi-cong-son-gia-da',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CongTrinhIndexRoute = CongTrinhIndexRouteImport.update({
+  id: '/cong-trinh/',
+  path: '/cong-trinh/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CongTrinhSlugRoute = CongTrinhSlugRouteImport.update({
+  id: '/cong-trinh/$slug',
+  path: '/cong-trinh/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KienThucIndexRoute = KienThucIndexRouteImport.update({
+  id: '/kien-thuc/',
+  path: '/kien-thuc/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KienThucSlugRoute = KienThucSlugRouteImport.update({
+  id: '/kien-thuc/$slug',
+  path: '/kien-thuc/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/bao-gia': typeof BaoGiaRoute
+  '/chinh-sach-bao-mat': typeof ChinhSachBaoMatRoute
+  '/dich-vu': typeof DichVuRoute
+  '/dieu-khoan': typeof DieuKhoanRoute
+  '/gioi-thieu': typeof GioiThieuRoute
+  '/lien-he': typeof LienHeRoute
+  '/quy-trinh-thi-cong': typeof QuyTrinhThiCongRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/so-do-trang': typeof SoDoTrangRoute
+  '/son-gia-da-biet-thu': typeof SonGiaDaBietThuRoute
+  '/son-gia-da-cam-thach': typeof SonGiaDaCamThachRoute
+  '/son-gia-da-hat': typeof SonGiaDaHatRoute
+  '/son-gia-da-mat-tien': typeof SonGiaDaMatTienRoute
+  '/son-gia-da-quan-cafe-showroom': typeof SonGiaDaQuanCafeShowroomRoute
+  '/son-gia-da-va-op-da-tu-nhien': typeof SonGiaDaVaOpDaTuNhienRoute
+  '/thi-cong-son-gia-da': typeof ThiCongSonGiaDaRoute
+  '/cong-trinh/$slug': typeof CongTrinhSlugRoute
+  '/kien-thuc/$slug': typeof KienThucSlugRoute
+  '/cong-trinh/': typeof CongTrinhIndexRoute
+  '/kien-thuc/': typeof KienThucIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/bao-gia': typeof BaoGiaRoute
+  '/chinh-sach-bao-mat': typeof ChinhSachBaoMatRoute
+  '/dich-vu': typeof DichVuRoute
+  '/dieu-khoan': typeof DieuKhoanRoute
+  '/gioi-thieu': typeof GioiThieuRoute
+  '/lien-he': typeof LienHeRoute
+  '/quy-trinh-thi-cong': typeof QuyTrinhThiCongRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/so-do-trang': typeof SoDoTrangRoute
+  '/son-gia-da-biet-thu': typeof SonGiaDaBietThuRoute
+  '/son-gia-da-cam-thach': typeof SonGiaDaCamThachRoute
+  '/son-gia-da-hat': typeof SonGiaDaHatRoute
+  '/son-gia-da-mat-tien': typeof SonGiaDaMatTienRoute
+  '/son-gia-da-quan-cafe-showroom': typeof SonGiaDaQuanCafeShowroomRoute
+  '/son-gia-da-va-op-da-tu-nhien': typeof SonGiaDaVaOpDaTuNhienRoute
+  '/thi-cong-son-gia-da': typeof ThiCongSonGiaDaRoute
+  '/cong-trinh/$slug': typeof CongTrinhSlugRoute
+  '/kien-thuc/$slug': typeof KienThucSlugRoute
+  '/cong-trinh': typeof CongTrinhIndexRoute
+  '/kien-thuc': typeof KienThucIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/bao-gia': typeof BaoGiaRoute
+  '/chinh-sach-bao-mat': typeof ChinhSachBaoMatRoute
+  '/dich-vu': typeof DichVuRoute
+  '/dieu-khoan': typeof DieuKhoanRoute
+  '/gioi-thieu': typeof GioiThieuRoute
+  '/lien-he': typeof LienHeRoute
+  '/quy-trinh-thi-cong': typeof QuyTrinhThiCongRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/so-do-trang': typeof SoDoTrangRoute
+  '/son-gia-da-biet-thu': typeof SonGiaDaBietThuRoute
+  '/son-gia-da-cam-thach': typeof SonGiaDaCamThachRoute
+  '/son-gia-da-hat': typeof SonGiaDaHatRoute
+  '/son-gia-da-mat-tien': typeof SonGiaDaMatTienRoute
+  '/son-gia-da-quan-cafe-showroom': typeof SonGiaDaQuanCafeShowroomRoute
+  '/son-gia-da-va-op-da-tu-nhien': typeof SonGiaDaVaOpDaTuNhienRoute
+  '/thi-cong-son-gia-da': typeof ThiCongSonGiaDaRoute
+  '/cong-trinh/$slug': typeof CongTrinhSlugRoute
+  '/kien-thuc/$slug': typeof KienThucSlugRoute
+  '/cong-trinh/': typeof CongTrinhIndexRoute
+  '/kien-thuc/': typeof KienThucIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/bao-gia'
+    | '/chinh-sach-bao-mat'
+    | '/dich-vu'
+    | '/dieu-khoan'
+    | '/gioi-thieu'
+    | '/lien-he'
+    | '/quy-trinh-thi-cong'
+    | '/sitemap.xml'
+    | '/so-do-trang'
+    | '/son-gia-da-biet-thu'
+    | '/son-gia-da-cam-thach'
+    | '/son-gia-da-hat'
+    | '/son-gia-da-mat-tien'
+    | '/son-gia-da-quan-cafe-showroom'
+    | '/son-gia-da-va-op-da-tu-nhien'
+    | '/thi-cong-son-gia-da'
+    | '/cong-trinh/$slug'
+    | '/kien-thuc/$slug'
+    | '/cong-trinh/'
+    | '/kien-thuc/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/bao-gia'
+    | '/chinh-sach-bao-mat'
+    | '/dich-vu'
+    | '/dieu-khoan'
+    | '/gioi-thieu'
+    | '/lien-he'
+    | '/quy-trinh-thi-cong'
+    | '/sitemap.xml'
+    | '/so-do-trang'
+    | '/son-gia-da-biet-thu'
+    | '/son-gia-da-cam-thach'
+    | '/son-gia-da-hat'
+    | '/son-gia-da-mat-tien'
+    | '/son-gia-da-quan-cafe-showroom'
+    | '/son-gia-da-va-op-da-tu-nhien'
+    | '/thi-cong-son-gia-da'
+    | '/cong-trinh/$slug'
+    | '/kien-thuc/$slug'
+    | '/cong-trinh'
+    | '/kien-thuc'
+  id:
+    | '__root__'
+    | '/'
+    | '/bao-gia'
+    | '/chinh-sach-bao-mat'
+    | '/dich-vu'
+    | '/dieu-khoan'
+    | '/gioi-thieu'
+    | '/lien-he'
+    | '/quy-trinh-thi-cong'
+    | '/sitemap.xml'
+    | '/so-do-trang'
+    | '/son-gia-da-biet-thu'
+    | '/son-gia-da-cam-thach'
+    | '/son-gia-da-hat'
+    | '/son-gia-da-mat-tien'
+    | '/son-gia-da-quan-cafe-showroom'
+    | '/son-gia-da-va-op-da-tu-nhien'
+    | '/thi-cong-son-gia-da'
+    | '/cong-trinh/$slug'
+    | '/kien-thuc/$slug'
+    | '/cong-trinh/'
+    | '/kien-thuc/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  BaoGiaRoute: typeof BaoGiaRoute
+  ChinhSachBaoMatRoute: typeof ChinhSachBaoMatRoute
+  DichVuRoute: typeof DichVuRoute
+  DieuKhoanRoute: typeof DieuKhoanRoute
+  GioiThieuRoute: typeof GioiThieuRoute
+  LienHeRoute: typeof LienHeRoute
+  QuyTrinhThiCongRoute: typeof QuyTrinhThiCongRoute
+  SitemapDotxmlRoute: typeof SitemapDotxmlRoute
+  SoDoTrangRoute: typeof SoDoTrangRoute
+  SonGiaDaBietThuRoute: typeof SonGiaDaBietThuRoute
+  SonGiaDaCamThachRoute: typeof SonGiaDaCamThachRoute
+  SonGiaDaHatRoute: typeof SonGiaDaHatRoute
+  SonGiaDaMatTienRoute: typeof SonGiaDaMatTienRoute
+  SonGiaDaQuanCafeShowroomRoute: typeof SonGiaDaQuanCafeShowroomRoute
+  SonGiaDaVaOpDaTuNhienRoute: typeof SonGiaDaVaOpDaTuNhienRoute
+  ThiCongSonGiaDaRoute: typeof ThiCongSonGiaDaRoute
+  CongTrinhSlugRoute: typeof CongTrinhSlugRoute
+  KienThucSlugRoute: typeof KienThucSlugRoute
+  CongTrinhIndexRoute: typeof CongTrinhIndexRoute
+  KienThucIndexRoute: typeof KienThucIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +313,171 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/bao-gia': {
+      id: '/bao-gia'
+      path: '/bao-gia'
+      fullPath: '/bao-gia'
+      preLoaderRoute: typeof BaoGiaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/chinh-sach-bao-mat': {
+      id: '/chinh-sach-bao-mat'
+      path: '/chinh-sach-bao-mat'
+      fullPath: '/chinh-sach-bao-mat'
+      preLoaderRoute: typeof ChinhSachBaoMatRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/dich-vu': {
+      id: '/dich-vu'
+      path: '/dich-vu'
+      fullPath: '/dich-vu'
+      preLoaderRoute: typeof DichVuRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/dieu-khoan': {
+      id: '/dieu-khoan'
+      path: '/dieu-khoan'
+      fullPath: '/dieu-khoan'
+      preLoaderRoute: typeof DieuKhoanRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/gioi-thieu': {
+      id: '/gioi-thieu'
+      path: '/gioi-thieu'
+      fullPath: '/gioi-thieu'
+      preLoaderRoute: typeof GioiThieuRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/lien-he': {
+      id: '/lien-he'
+      path: '/lien-he'
+      fullPath: '/lien-he'
+      preLoaderRoute: typeof LienHeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/quy-trinh-thi-cong': {
+      id: '/quy-trinh-thi-cong'
+      path: '/quy-trinh-thi-cong'
+      fullPath: '/quy-trinh-thi-cong'
+      preLoaderRoute: typeof QuyTrinhThiCongRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/so-do-trang': {
+      id: '/so-do-trang'
+      path: '/so-do-trang'
+      fullPath: '/so-do-trang'
+      preLoaderRoute: typeof SoDoTrangRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/son-gia-da-biet-thu': {
+      id: '/son-gia-da-biet-thu'
+      path: '/son-gia-da-biet-thu'
+      fullPath: '/son-gia-da-biet-thu'
+      preLoaderRoute: typeof SonGiaDaBietThuRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/son-gia-da-cam-thach': {
+      id: '/son-gia-da-cam-thach'
+      path: '/son-gia-da-cam-thach'
+      fullPath: '/son-gia-da-cam-thach'
+      preLoaderRoute: typeof SonGiaDaCamThachRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/son-gia-da-hat': {
+      id: '/son-gia-da-hat'
+      path: '/son-gia-da-hat'
+      fullPath: '/son-gia-da-hat'
+      preLoaderRoute: typeof SonGiaDaHatRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/son-gia-da-mat-tien': {
+      id: '/son-gia-da-mat-tien'
+      path: '/son-gia-da-mat-tien'
+      fullPath: '/son-gia-da-mat-tien'
+      preLoaderRoute: typeof SonGiaDaMatTienRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/son-gia-da-quan-cafe-showroom': {
+      id: '/son-gia-da-quan-cafe-showroom'
+      path: '/son-gia-da-quan-cafe-showroom'
+      fullPath: '/son-gia-da-quan-cafe-showroom'
+      preLoaderRoute: typeof SonGiaDaQuanCafeShowroomRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/son-gia-da-va-op-da-tu-nhien': {
+      id: '/son-gia-da-va-op-da-tu-nhien'
+      path: '/son-gia-da-va-op-da-tu-nhien'
+      fullPath: '/son-gia-da-va-op-da-tu-nhien'
+      preLoaderRoute: typeof SonGiaDaVaOpDaTuNhienRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/thi-cong-son-gia-da': {
+      id: '/thi-cong-son-gia-da'
+      path: '/thi-cong-son-gia-da'
+      fullPath: '/thi-cong-son-gia-da'
+      preLoaderRoute: typeof ThiCongSonGiaDaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cong-trinh/': {
+      id: '/cong-trinh/'
+      path: '/cong-trinh'
+      fullPath: '/cong-trinh/'
+      preLoaderRoute: typeof CongTrinhIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cong-trinh/$slug': {
+      id: '/cong-trinh/$slug'
+      path: '/cong-trinh/$slug'
+      fullPath: '/cong-trinh/$slug'
+      preLoaderRoute: typeof CongTrinhSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kien-thuc/': {
+      id: '/kien-thuc/'
+      path: '/kien-thuc'
+      fullPath: '/kien-thuc/'
+      preLoaderRoute: typeof KienThucIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kien-thuc/$slug': {
+      id: '/kien-thuc/$slug'
+      path: '/kien-thuc/$slug'
+      fullPath: '/kien-thuc/$slug'
+      preLoaderRoute: typeof KienThucSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  BaoGiaRoute: BaoGiaRoute,
+  ChinhSachBaoMatRoute: ChinhSachBaoMatRoute,
+  DichVuRoute: DichVuRoute,
+  DieuKhoanRoute: DieuKhoanRoute,
+  GioiThieuRoute: GioiThieuRoute,
+  LienHeRoute: LienHeRoute,
+  QuyTrinhThiCongRoute: QuyTrinhThiCongRoute,
+  SitemapDotxmlRoute: SitemapDotxmlRoute,
+  SoDoTrangRoute: SoDoTrangRoute,
+  SonGiaDaBietThuRoute: SonGiaDaBietThuRoute,
+  SonGiaDaCamThachRoute: SonGiaDaCamThachRoute,
+  SonGiaDaHatRoute: SonGiaDaHatRoute,
+  SonGiaDaMatTienRoute: SonGiaDaMatTienRoute,
+  SonGiaDaQuanCafeShowroomRoute: SonGiaDaQuanCafeShowroomRoute,
+  SonGiaDaVaOpDaTuNhienRoute: SonGiaDaVaOpDaTuNhienRoute,
+  ThiCongSonGiaDaRoute: ThiCongSonGiaDaRoute,
+  CongTrinhSlugRoute: CongTrinhSlugRoute,
+  KienThucSlugRoute: KienThucSlugRoute,
+  CongTrinhIndexRoute: CongTrinhIndexRoute,
+  KienThucIndexRoute: KienThucIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
