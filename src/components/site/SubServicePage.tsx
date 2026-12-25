@@ -110,7 +110,7 @@ export function SubServicePage({ path }: { path: SiloPath }) {
             {p.gallery.map((img, i) => {
               const project = PROJECTS.find((x) => x.image.src === img.src);
               const frame = (
-                <Frame img={img} className={i === 0 ? "aspect-4/3 lg:aspect-4/5" : "aspect-4/3"} />
+                <Frame img={img} className={i === 0 ? "aspect-3/2 lg:aspect-4/5" : "aspect-3/2"} />
               );
               return (
                 <li

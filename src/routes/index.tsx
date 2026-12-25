@@ -59,12 +59,12 @@ export const Route = createFileRoute("/")({
 });
 
 const SERVICE_LAYOUTS = [
-  { className: "lg:col-span-7", ratio: "aspect-4/3 lg:aspect-5/6" },
-  { className: "lg:col-span-4 lg:col-start-9 lg:mt-32", ratio: "aspect-4/3 lg:aspect-3/4" },
-  { className: "lg:col-span-5 lg:col-start-2", ratio: "aspect-4/3" },
-  { className: "lg:col-span-5 lg:col-start-8 lg:mt-20", ratio: "aspect-4/3 lg:aspect-16/10" },
-  { className: "lg:col-span-4 lg:mt-12", ratio: "aspect-4/3 lg:aspect-3/4" },
-  { className: "lg:col-span-7 lg:col-start-6", ratio: "aspect-4/3" },
+  { className: "lg:col-span-7", ratio: "aspect-3/2 lg:aspect-4/5" },
+  { className: "lg:col-span-4 lg:col-start-9 lg:mt-32", ratio: "aspect-3/2 lg:aspect-4/5" },
+  { className: "lg:col-span-5 lg:col-start-2", ratio: "aspect-3/2" },
+  { className: "lg:col-span-5 lg:col-start-8 lg:mt-20", ratio: "aspect-3/2 lg:aspect-3/2" },
+  { className: "lg:col-span-4 lg:mt-12", ratio: "aspect-3/2 lg:aspect-4/5" },
+  { className: "lg:col-span-7 lg:col-start-6", ratio: "aspect-3/2" },
 ];
 const SERVICES = SERVICE_ITEMS.map((s, i) => ({ ...s, ...SERVICE_LAYOUTS[i] }));
 
@@ -133,7 +133,7 @@ function Home() {
               <Button
                 asChild
                 size="lg"
-                className="bg-ink-foreground text-ink hover:bg-ink-foreground/85"
+                className="bg-primary text-primary-foreground hover:bg-bronze"
               >
                 <a href="#bao-gia-form">Nhận báo giá</a>
               </Button>
@@ -148,11 +148,11 @@ function Home() {
               {STONE_SAMPLES.map((s) => (
                 <li key={s.name}>
                   <Link to={s.to} className="group block w-20">
-                    <span className="block aspect-3/4 overflow-hidden rounded-[2px]">
+                    <span className="block aspect-4/5 overflow-hidden rounded-[2px]">
                       <img
                         src={s.img.src}
                         alt=""
-                        className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+                        className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
                       />
                     </span>
                     <span className="mt-2 block text-xs leading-tight">{s.name}</span>
@@ -196,7 +196,7 @@ function Home() {
           {SERVICES.map((s) => (
             <article key={s.to} className={cn("reveal", s.className)}>
               <Link to={s.to} className="group block">
-                <Frame img={s.img} className={s.ratio ?? "aspect-4/3"} />
+                <Frame img={s.img} className={s.ratio ?? "aspect-3/2"} />
                 <h3 className="mt-5">{s.title}</h3>
                 <p className="mt-1.5 text-muted-foreground">{s.line}</p>
                 <span className="mt-3 inline-block text-sm font-medium underline decoration-bronze/60 underline-offset-[6px]">
@@ -251,12 +251,10 @@ function Home() {
           {PROJECTS.map((p, i) => (
             <li key={p.slug} className={cn("reveal", MOSAIC[i])}>
               <Link to="/cong-trinh/$slug" params={{ slug: p.slug }} className="group block">
-                <Frame img={p.image} className={i === 5 ? "aspect-16/10" : "aspect-4/3"} />
+                <Frame img={p.image} className={i === 5 ? "aspect-3/2" : "aspect-3/2"} />
                 <div className="mt-4 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
                   <span className="text-base font-semibold text-foreground">{p.name}</span>
-                  <span className="text-[13px] tracking-[0.08em] text-muted-foreground uppercase">
-                    {p.stone}
-                  </span>
+                  <span className="project-caption">{p.stone}</span>
                 </div>
               </Link>
             </li>

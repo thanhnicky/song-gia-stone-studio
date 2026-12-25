@@ -76,7 +76,7 @@ function ProjectDetail() {
           <img
             src={p.image.src}
             alt={p.image.alt}
-            className="mt-10 max-h-[80vh] w-full rounded-[2px] object-cover"
+            className="mt-10 aspect-3/2 w-full rounded-none object-cover"
           />
         )}
 

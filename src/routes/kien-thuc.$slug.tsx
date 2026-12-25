@@ -69,7 +69,7 @@ function ArticlePage() {
         <img
           src={a.image.src}
           alt={a.image.alt}
-          className="mt-12 aspect-4/3 w-full rounded-[2px] object-cover lg:aspect-21/9"
+          className="mt-12 aspect-3/2 w-full rounded-[2px] object-cover lg:aspect-3/2"
         />
         <div className="mt-14 grid gap-12 lg:grid-cols-12">
           <div className="space-y-12 lg:col-span-7">

@@ -27,7 +27,7 @@ export function CtaBand({
           </a>
           <p className="mt-2 text-sm text-ink-foreground/60">{SITE.hoursNote}</p>
         </div>
-        <div className="[&_button[type=submit]]:bg-ink-foreground [&_button[type=submit]]:text-ink [&_button[type=submit]]:hover:bg-ink-foreground/85">
+        <div className="[&_button[type=submit]]:bg-primary [&_button[type=submit]]:text-primary-foreground [&_button[type=submit]]:border [&_button[type=submit]]:border-ink-foreground/30 [&_button[type=submit]]:hover:bg-bronze">
           <QuoteForm dark full={full} />
         </div>
       </div>

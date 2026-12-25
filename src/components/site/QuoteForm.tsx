@@ -32,7 +32,8 @@ export function QuoteForm({ full = false, dark = false }: { full?: boolean; dark
 
   const field = cn(
     "h-12 rounded-[2px] px-4 text-base md:text-base",
-    dark && "border-ink-foreground/25 placeholder:text-ink-foreground/60 data-[placeholder]:text-ink-foreground/60",
+    dark &&
+      "border-ink-foreground/25 placeholder:text-ink-foreground/60 data-[placeholder]:text-ink-foreground/60",
   );
 
   function onSubmit(event: FormEvent<HTMLFormElement>) {
@@ -81,7 +82,11 @@ export function QuoteForm({ full = false, dark = false }: { full?: boolean; dark
     ) : null;
 
   return (
-    <form onSubmit={onSubmit} noValidate className="grid gap-4 sm:grid-cols-2">
+    <form
+      onSubmit={onSubmit}
+      noValidate
+      className={cn("quote-surface grid gap-4 sm:grid-cols-2", dark && "border-ink-foreground/20")}
+    >
       <div>
         <Label htmlFor="q-name">Họ tên</Label>
         <Input

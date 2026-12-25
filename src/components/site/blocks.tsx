@@ -36,7 +36,7 @@ export function Picture({
   );
 }
 
-/** Khung ảnh bo 8px, zoom rất nhẹ khi hover vào nhóm cha. */
+/** Khung ảnh vuông, zoom nhẹ khi hover vào nhóm cha. */
 export function Frame({
   img,
   className,
@@ -47,11 +47,11 @@ export function Frame({
   priority?: boolean;
 }) {
   return (
-    <div className={cn("overflow-hidden rounded-[2px] bg-secondary", className)}>
+    <div className={cn("overflow-hidden rounded-none bg-secondary", className)}>
       <Picture
         img={img}
         priority={priority ?? false}
-        className="transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+        className="transition-transform duration-500 ease-out group-hover:scale-[1.02]"
       />
     </div>
   );
@@ -142,7 +142,7 @@ export function PageHero({
           </div>
           {img ? (
             <figure>
-              <div className="aspect-4/5 overflow-hidden rounded-[2px] sm:aspect-4/3 lg:aspect-4/5">
+              <div className="aspect-4/5 overflow-hidden rounded-[2px] sm:aspect-3/2 lg:aspect-4/5">
                 <Picture img={img} priority />
               </div>
               <figcaption className="mt-2 text-xs text-muted-foreground">Ảnh minh họa</figcaption>
@@ -173,7 +173,7 @@ export function FaqList({ faqs }: { faqs: Faq[] }) {
       {faqs.map((f) => (
         <details key={f.q} className="group border-b">
           <summary className="grid cursor-pointer list-none grid-cols-[minmax(0,1fr)_auto] items-start gap-6 py-5 [&::-webkit-details-marker]:hidden">
-            <h3 className="font-sans font-semibold text-xl">{f.q}</h3>
+            <h3 className="font-display font-semibold text-xl">{f.q}</h3>
             <Plus
               aria-hidden="true"
               strokeWidth={1.25}
@@ -227,7 +227,10 @@ export function PriceTable() {
           {STONE_PRICES.map((price) => (
             <tr key={price.path} className="border-b">
               <th scope="row" className="py-5 pr-4 font-sans font-semibold text-lg font-medium">
-                <Link to={price.path} className="underline decoration-bronze/40 underline-offset-4">
+                <Link
+                  to={price.path}
+                  className="underline decoration-bronze underline-offset-[3px]"
+                >
                   {price.name}
                 </Link>
               </th>
@@ -254,7 +257,7 @@ export function ArrowLink({
     <Link
       to={to}
       className={cn(
-        "inline-flex items-center gap-1.5 text-sm font-medium text-foreground underline decoration-bronze/50 underline-offset-[6px] hover:decoration-bronze",
+        "inline-flex items-center gap-1.5 text-sm font-medium text-foreground underline decoration-bronze underline-offset-[3px] hover:decoration-bronze",
         className,
       )}
     >

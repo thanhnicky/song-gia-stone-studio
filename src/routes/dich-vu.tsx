@@ -47,7 +47,7 @@ function Services() {
                 i % 2 === 1 && "lg:order-2 lg:col-span-6 lg:col-start-7",
               )}
             >
-              <Frame img={item.img} className={i % 2 === 1 ? "aspect-4/3" : "aspect-3/2"} />
+              <Frame img={item.img} className={i % 2 === 1 ? "aspect-3/2" : "aspect-3/2"} />
             </Link>
             <div className={cn("lg:col-span-4 lg:col-start-9", i % 2 === 1 && "lg:col-start-2")}>
               <h2>{item.title}</h2>

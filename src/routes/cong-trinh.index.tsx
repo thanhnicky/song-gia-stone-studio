@@ -71,11 +71,9 @@ function Projects() {
           {list.map((p, i) => (
             <li key={p.slug} className={SPANS[i % SPANS.length]}>
               <Link to="/cong-trinh/$slug" params={{ slug: p.slug }} className="group block">
-                <Frame img={p.image} className="aspect-4/3" priority={i < 2} />
+                <Frame img={p.image} className="aspect-3/2" priority={i < 2} />
                 <h2 className="mt-4 text-base font-semibold">{p.name}</h2>
-                <p className="mt-1 text-[13px] tracking-[0.08em] text-muted-foreground uppercase">
-                  {p.stone}
-                </p>
+                <p className="mt-1 project-caption">{p.stone}</p>
               </Link>
             </li>
           ))}

@@ -99,7 +99,7 @@ function MoneyPage() {
             ["hoi-dap", "Hỏi đáp"],
           ].map(([id, label]) => (
             <li key={id}>
-              <a href={`#${id}`} className="hover:text-bronze-deep">
+              <a href={`#${id}`} className="hover:underline decoration-bronze underline-offset-[3px]">
                 {label}
               </a>
             </li>
@@ -198,7 +198,7 @@ function MoneyPage() {
               <Link to={s.to} className="group block">
                 <Frame
                   img={s.img}
-                  className={i === 0 ? "aspect-4/5" : "aspect-square lg:aspect-3/4"}
+                  className={i === 0 ? "aspect-4/5" : "aspect-4/5 lg:aspect-4/5"}
                 />
                 <h3 className="mt-4 text-xl">{s.name}</h3>
                 <p className="mt-1.5 text-base text-muted-foreground">{s.text}</p>
@@ -256,7 +256,7 @@ function MoneyPage() {
           {PROJECTS.slice(0, 6).map((p, i) => (
             <li key={p.slug} className={i % 3 === 1 ? "lg:mt-12" : undefined}>
               <Link to="/cong-trinh/$slug" params={{ slug: p.slug }} className="group block">
-                <Frame img={p.image} className="aspect-4/3" />
+                <Frame img={p.image} className="aspect-3/2" />
                 <p className="mt-3 font-sans font-semibold text-lg">{p.name}</p>
                 <p className="text-sm text-muted-foreground">{p.place}</p>
               </Link>

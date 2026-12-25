@@ -44,8 +44,10 @@
   --shadow-md: none;
   --shadow-lg: none;
   --shadow-xl: none;
-  --font-display: "Be Vietnam Pro", system-ui, sans-serif;
-  --font-sans: "Be Vietnam Pro", "Inter", system-ui, sans-serif;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Be Vietnam Pro", system-ui, sans-serif;
+  --shadow-quote: 0 2px 12px oklch(0.2161154 0.0061256 56.0434 / 0.04);
+  --color-caption: var(--caption);
   --color-bronze: var(--bronze);
   --color-bronze-deep: var(--bronze-deep);
   --color-bronze-light: var(--bronze-light);
@@ -88,31 +90,32 @@
 
 :root {
   --radius: 2px;
-  /* Architectural editorial palette; legacy bronze aliases are monochrome. */
-  --background: oklch(0.981839 0.00132 106.4234);
-  --foreground: oklch(0.1772182 0.0020191 106.6038);
-  --card: oklch(1 0 89.8756);
-  --card-foreground: oklch(0.1772182 0.0020191 106.6038);
-  --popover: oklch(1 0 89.8756);
-  --popover-foreground: oklch(0.1772182 0.0020191 106.6038);
-  --primary: oklch(0.1772182 0.0020191 106.6038);
+  --caption: oklch(0.5534016 0.0116075 58.0708);
+  /* Warm stone palette. Bronze is reserved for accents and interaction. */
+  --background: oklch(0.9798269 0.0045198 78.2983);
+  --foreground: oklch(0.2161154 0.0061256 56.0434);
+  --card: oklch(0.9798269 0.0045198 78.2983);
+  --card-foreground: oklch(0.2161154 0.0061256 56.0434);
+  --popover: oklch(0.9798269 0.0045198 78.2983);
+  --popover-foreground: oklch(0.2161154 0.0061256 56.0434);
+  --primary: oklch(0.2161154 0.0061256 56.0434);
   --primary-foreground: oklch(1 0 89.8756);
-  --secondary: oklch(0.9580779 0.0041349 91.4469);
-  --secondary-foreground: oklch(0.1772182 0.0020191 106.6038);
-  --muted: oklch(0.9580779 0.0041349 91.4469);
-  --muted-foreground: oklch(0.481864 0.0048995 91.4966);
-  --accent: oklch(0.9580779 0.0041349 91.4469);
-  --accent-foreground: oklch(0.1772182 0.0020191 106.6038);
-  --bronze: oklch(0.1772182 0.0020191 106.6038);
-  --bronze-deep: oklch(0.2893845 0.0038656 84.5809);
-  --bronze-light: oklch(1 0 89.8756);
-  --ink: oklch(0.1772182 0.0020191 106.6038);
+  --secondary: oklch(0.9480555 0.0107949 76.5974);
+  --secondary-foreground: oklch(0.2161154 0.0061256 56.0434);
+  --muted: oklch(0.9480555 0.0107949 76.5974);
+  --muted-foreground: oklch(0.4444172 0.0095972 73.639);
+  --accent: oklch(0.9480555 0.0107949 76.5974);
+  --accent-foreground: oklch(0.2161154 0.0061256 56.0434);
+  --bronze: oklch(0.5594522 0.0662111 75.6063);
+  --bronze-deep: oklch(0.5594522 0.0662111 75.6063);
+  --bronze-light: oklch(0.9798269 0.0045198 78.2983);
+  --ink: oklch(0.2161154 0.0061256 56.0434);
   --ink-foreground: oklch(1 0 89.8756);
   --destructive: oklch(0.55 0.19 27.3);
   --destructive-foreground: oklch(0.9843 0.004 106.5);
-  --border: oklch(0.9129464 0.0070734 88.6458);
-  --input: oklch(0.9129464 0.0070734 88.6458);
-  --ring: oklch(0.481864 0.0048995 91.4966);
+  --border: oklch(0.9119756 0.0137669 78.259);
+  --input: oklch(0.9119756 0.0137669 78.259);
+  --ring: oklch(0.5594522 0.0662111 75.6063);
 }
 
 @layer base {
@@ -129,27 +132,28 @@
     color: var(--color-foreground);
     font-family: var(--font-sans);
     font-size: 1.0625rem;
-    line-height: 1.6;
+    line-height: 1.7;
     font-variant-numeric: tabular-nums;
   }
 
   h1,
   h2,
-  h3 {
+  h3,
+  h4 {
     font-family: var(--font-display);
     font-weight: 600;
-    letter-spacing: -0.03em;
+    letter-spacing: -0.02em;
     line-height: 1.15;
     text-wrap: balance;
   }
 
   h1 {
-    font-size: clamp(2.15rem, 4.6vw, 3.75rem);
-    font-weight: 700;
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    line-height: 1.05;
   }
 
   h2 {
-    font-size: clamp(1.75rem, 3.2vw, 2.45rem);
+    font-size: clamp(1.9rem, 3.5vw, 3rem);
   }
 
   h3 {
@@ -174,16 +178,13 @@
 }
 
 @utility section-space {
-  padding-block: 64px;
-  @media (width >= 1024px) {
-    padding-block: 112px;
-  }
+  padding-block: clamp(4rem, 8vw, 8rem);
 }
 
 @utility eyebrow {
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
   font-weight: 600;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--muted-foreground);
 }
@@ -254,5 +255,79 @@
 @utility contact-label {
   @media (width >= 1024px) {
     display: none;
+  }
+}
+
+@utility project-caption {
+  font-size: 0.7rem;
+  line-height: 1.7;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--caption);
+}
+
+@utility quote-surface {
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  box-shadow: var(--shadow-quote);
+}
+
+@layer components {
+  /* Preserve the grids and section order; vary only their breathing room. */
+  main > section.bg-secondary .section-space {
+    padding-block: clamp(4.5rem, 9vw, 8rem);
+  }
+  main > section.border-y .section-space {
+    padding-block: clamp(4rem, 7vw, 7rem);
+  }
+  main > section#bao-gia-form .section-space {
+    padding-block: clamp(4.5rem, 9vw, 8rem);
+  }
+  main :is(h1, h2, h3, h4) + :is(p, ul, ol, div, table) {
+    margin-top: 1.5rem;
+  }
+  main .eyebrow + :is(h1, h2) {
+    margin-top: 0.75rem;
+  }
+  main a {
+    text-decoration-color: var(--bronze);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+    transition:
+      color 200ms,
+      background-color 200ms,
+      border-color 200ms;
+  }
+  main :is(p, li) > a:not(.group):hover {
+    text-decoration-line: underline;
+  }
+  main figcaption {
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--caption);
+  }
+  /* Caption grey is slightly darker on the secondary surface for AA. */
+  main .bg-secondary :is(figcaption, .project-caption) {
+    color: var(--muted-foreground);
+  }
+  main img,
+  main [class*="aspect-"]:has(> img) {
+    border-radius: 0;
+  }
+  footer nav li + li {
+    border-top: 1px solid color-mix(in oklab, var(--ink-foreground) 16%, transparent);
+    padding-top: 0.625rem;
+  }
+  main aside li + li {
+    border-top: 1px solid var(--border);
+    padding-top: 0.75rem;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    main img {
+      transition: none;
+      transform: none;
+    }
   }
 }
