@@ -34,14 +34,15 @@ export function Header() {
 
   return (
     <header
+      data-scrolled={scrolled}
       className={cn(
-        "sticky top-0 z-40 border-b transition-colors",
-        scrolled ? "bg-background/85 backdrop-blur-md" : "border-transparent bg-background",
+        "site-header sticky top-0 z-40 border-b",
+        scrolled ? "bg-ink text-ink-foreground" : "border-transparent bg-background",
       )}
     >
       <div className="container-site flex h-18 max-w-[1280px] items-center justify-between gap-6">
-        <Link to="/" aria-label="songiada.com, về trang chủ" className="shrink-0">
-          <Logo />
+        <Link to="/" aria-label="songiada.com, về trang chủ" className="shrink-0 py-3 pr-4">
+          <Logo dark={scrolled} />
         </Link>
         <nav aria-label="Menu chính" className="hidden xl:block">
           <ul className="flex gap-4 text-[0.92rem]">
@@ -50,8 +51,13 @@ export function Header() {
                 <Link
                   to={item.to}
                   activeOptions={{ exact: item.to === "/" }}
-                  className="border-b border-transparent py-1 whitespace-nowrap text-foreground/75 hover:text-foreground"
-                  activeProps={{ className: "!border-bronze !text-foreground" }}
+                  className={cn(
+                    "border-b border-transparent py-1 whitespace-nowrap",
+                    scrolled
+                      ? "text-ink-foreground/85 hover:text-ink-foreground"
+                      : "text-foreground/75 hover:text-foreground",
+                  )}
+                  activeProps={{ className: "!border-primary !text-primary" }}
                 >
                   {item.label}
                 </Link>
@@ -62,7 +68,10 @@ export function Header() {
         <div className="flex items-center gap-3">
           <a
             href={SITE.phoneHref}
-            className="hidden items-center gap-2 text-sm font-medium whitespace-nowrap md:flex xl:hidden 2xl:flex"
+            className={cn(
+              "hidden items-center gap-2 text-sm font-medium whitespace-nowrap md:flex xl:hidden 2xl:flex",
+              scrolled && "text-ink-foreground",
+            )}
           >
             <Phone aria-hidden="true" strokeWidth={1.25} className="size-4 text-bronze" />
             {SITE.phoneDisplay}
@@ -72,7 +81,16 @@ export function Header() {
           </Button>
           <Sheet open={open} onOpenChange={setOpen}>
             <SheetTrigger asChild>
-              <Button variant="ghost" size="icon-lg" className="xl:hidden" aria-label="Mở menu">
+              <Button
+                variant="ghost"
+                size="icon-lg"
+                className={cn(
+                  "xl:hidden",
+                  scrolled &&
+                    "text-ink-foreground hover:bg-ink-foreground/10 hover:text-ink-foreground",
+                )}
+                aria-label="Mở menu"
+              >
                 <Menu strokeWidth={1.25} className="!size-6" />
               </Button>
             </SheetTrigger>

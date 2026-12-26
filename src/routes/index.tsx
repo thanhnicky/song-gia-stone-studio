@@ -128,7 +128,7 @@ function Home() {
               <Button
                 asChild
                 size="lg"
-                className="bg-primary text-primary-foreground hover:bg-bronze"
+                className="bg-primary text-primary-foreground hover:bg-bronze-deep"
               >
                 <a href="#bao-gia-form">Nhận báo giá</a>
               </Button>

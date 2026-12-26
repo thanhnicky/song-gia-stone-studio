@@ -187,10 +187,10 @@ export function FaqList({ faqs }: { faqs: Faq[] }) {
   );
 }
 
-/** Quy trình 5 bước: đường kẻ ngang với mốc hình thoi, không đánh số. */
+/** Quy trình 5 bước: timeline với số thứ tự trình bày bằng CSS. */
 export function ProcessTimeline() {
   return (
-    <ol className="relative grid gap-8 border-l pl-7 lg:grid-cols-5 lg:gap-6 lg:border-t lg:border-l-0 lg:pl-0">
+    <ol className="process-timeline relative grid gap-8 border-l pl-7 lg:grid-cols-5 lg:gap-6 lg:border-t lg:border-l-0 lg:pl-0">
       {PROCESS_STEPS.map((s, i) => (
         <li key={s.name} className={cn("relative lg:pt-10", i % 2 === 1 && "lg:pt-20")}>
           <span
