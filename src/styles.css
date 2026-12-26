@@ -44,8 +44,8 @@
   --shadow-md: none;
   --shadow-lg: none;
   --shadow-xl: none;
-  --font-display: "Cinzel", "Playfair Display", Georgia, serif;
-  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Lora", Georgia, serif;
+  --font-sans: "Be Vietnam Pro", system-ui, sans-serif;
   --shadow-quote: 0 8px 32px color-mix(in oklab, var(--ink) 6%, transparent);
   --color-brand-rose: var(--brand-rose);
   --color-caption: var(--caption);
@@ -143,24 +143,24 @@
   h3,
   h4 {
     font-family: var(--font-display);
-    font-weight: 600;
-    letter-spacing: 0.015em;
+    font-weight: 500;
+    letter-spacing: -0.01em;
     line-height: 1.15;
     text-wrap: balance;
   }
 
   h1 {
-    font-size: clamp(2.5rem, 5vw, 4.5rem);
-    line-height: 1.05;
+    font-size: clamp(2.25rem, 4.1vw, 3.25rem);
+    line-height: 1.12;
   }
 
   h2 {
-    font-size: clamp(1.9rem, 3.5vw, 3rem);
+    font-size: clamp(1.875rem, 3.2vw, 2.5rem);
   }
 
   h3 {
     font-size: 1.5rem;
-    letter-spacing: 0.015em;
+    letter-spacing: -0.01em;
     line-height: 1.3;
   }
 
