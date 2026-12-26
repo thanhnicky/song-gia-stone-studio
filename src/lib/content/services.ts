@@ -492,37 +492,37 @@ export const SERVICE_ITEMS = [
   {
     to: "/son-gia-da-hoa-cuong",
     title: "Sơn giả đá hoa cương (Granite)",
-    line: "Bề mặt hạt sắc nét, lì, chống bám bẩn cho nhà phố, biệt thự và mảng tường lớn.",
+    line: "Hạt sắc nét, bề mặt lì, ít bám bẩn. Hợp với mặt tiền nhà phố và mảng tường lớn.",
     img: IMG.mauGranite,
   },
   {
     to: "/son-gia-da-hat",
     title: "Sơn giả đá hạt",
-    line: "Kết hợp xử lý chống thấm, chịu nắng mưa ngoài trời, thay đá ốp tự nhiên với chi phí dễ kiểm soát.",
+    line: "Làm ngoài trời được, có xử lý chống thấm. Chi phí thấp hơn ốp đá tự nhiên.",
     img: IMG.cong,
   },
   {
     to: "/son-gia-da-cam-thach",
     title: "Sơn giả đá cẩm thạch (Marble)",
-    line: "Vân đá tự nhiên, liền mạch cho sảnh, quầy lễ tân và vách điểm nhấn trong nhà.",
+    line: "Vân vẽ tay, liền mạch. Dùng cho sảnh, quầy lễ tân hoặc vách điểm nhấn.",
     img: IMG.sanh,
   },
   {
     to: "/son-gia-da-mat-tien",
     title: "Sơn giả đá mặt tiền",
-    line: "Xử lý nền kỹ, kẻ joint đá khối thẳng nét, phủ bảo vệ cho mặt tiền hướng nắng.",
+    line: "Nền được xử lý trước, joint kẻ thẳng, có lớp phủ bảo vệ cho mặt tiền hướng nắng.",
     img: IMG.nhaPho,
   },
   {
     to: "/son-cot-gia-da",
     title: "Sơn cột giả đá",
-    line: "Cột tròn, cột vuông, đầu cột và trụ cổng. Báo theo mét dài hoặc trọn gói đầu cột.",
+    line: "Cột tròn, cột vuông, đầu cột, trụ cổng. Báo giá theo mét dài hoặc theo đầu cột.",
     img: IMG.cong,
   },
   {
     to: "/son-gia-da-biet-thu",
     title: "Sơn giả đá biệt thự",
-    line: "Thầu trọn gói cho công trình giá trị lớn, tải trọng nhẹ, có hợp đồng và bảo hành 3 năm.",
+    line: "Nhận trọn gói biệt thự. Thi công nhẹ hơn ốp đá, có hợp đồng và bảo hành 3 năm.",
     img: IMG.bietThu,
   },
 ] as const;
@@ -549,15 +549,18 @@ export const STONE_SAMPLES = [
 ];
 
 export const PROCESS_STEPS = [
-  { name: "Khảo sát", text: "Đo mảng tường, kiểm tra ẩm, nứt, hướng nắng ngay tại công trình." },
+  { name: "Khảo sát", text: "Tôi đo tường, kiểm tra ẩm, vết nứt và hướng nắng tại nhà anh/chị." },
   {
     name: "Tư vấn và duyệt mẫu",
-    text: "Phun tấm mẫu theo màu, cỡ hạt. Bạn chốt mẫu ngoài ánh sáng thật.",
+    text: "Phun tấm mẫu đúng màu và cỡ hạt. Anh/chị xem mẫu ngoài ánh sáng thật rồi chốt.",
   },
-  { name: "Báo giá", text: "Tách từng lớp vật tư, nhân công, giàn giáo và lịch thi công." },
-  { name: "Thi công", text: "Che chắn, xử lý nền, lót, tạo đá, phủ. Ảnh tiến độ gửi qua Zalo." },
+  { name: "Báo giá", text: "Báo giá tách riêng vật tư, nhân công, giàn giáo, kèm lịch thi công." },
+  {
+    name: "Thi công",
+    text: "Che chắn, xử lý nền, lót, tạo đá rồi phủ. Ảnh tiến độ tôi gửi qua Zalo.",
+  },
   {
     name: "Nghiệm thu, bảo hành",
-    text: "Đối chiếu mẫu đã duyệt, dặm lỗi, bàn giao và bảo hành 3 năm.",
+    text: "Đối chiếu với mẫu đã duyệt, dặm lỗi rồi bàn giao. Bảo hành 3 năm.",
   },
 ];

@@ -24,7 +24,7 @@ export const Route = createFileRoute("/")({
   head: () => {
     const head = pageHead({
       path: "/",
-      title: "Đơn vị & thầu thi công sơn giả đá tại TP.HCM | songiada.com",
+      title: "Sơn giả đá biệt thự, nhà phố ở TP.HCM | songiada.com",
       image: IMG.hero.src,
       description:
         "Đơn vị thầu thi công sơn giả đá trực tiếp tại TP.HCM. Sáu dịch vụ, giá 400.000 đến 600.000 đ/m², duyệt mẫu tại công trình, bảo hành 3 năm bằng hợp đồng.",
@@ -72,22 +72,22 @@ const REASONS = [
   {
     icon: CircleDollarSign,
     name: "Thay đá tự nhiên, đỡ chi phí",
-    text: "400.000 đến 600.000 đ/m², không phải gia cố kết cấu để đỡ đá nặng.",
+    text: "Giá 400.000 đến 600.000 đ/m². Không phải gia cố kết cấu như khi ốp đá nặng.",
   },
   {
     icon: Sun,
     name: "Giữ màu ngoài trời",
-    text: "Lót kháng kiềm, hạt đá màu và phủ chống UV cho mảng hứng nắng.",
+    text: "Có lót kháng kiềm và phủ chống UV cho chỗ hứng nắng trực tiếp.",
   },
   {
     icon: HardHat,
     name: "Đội thợ chuyên một nghề",
-    text: "Thợ phun và thợ vẽ vân riêng, mẫu duyệt là chuẩn nghiệm thu.",
+    text: "Thợ phun và thợ vẽ vân làm riêng. Mẫu anh/chị duyệt là chuẩn để nghiệm thu.",
   },
   {
     icon: ShieldCheck,
     name: "Bảo hành ghi trong hợp đồng",
-    text: "3 năm cho lỗi bong tróc, phồng rộp do thi công.",
+    text: "Bảo hành 3 năm cho lỗi bong tróc, phồng rộp do thi công.",
   },
 ];
 
@@ -118,16 +118,11 @@ function Home() {
         <div className="absolute inset-0 -z-10 bg-linear-to-t from-ink/90 via-ink/45 to-ink/15" />
         <div className="container-site grid gap-10 pt-28 pb-24 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end lg:pb-20">
           <div className="max-w-3xl">
-            <p className="eyebrow text-ink-foreground/85">
-              ĐƠN VỊ &amp; THẦU THI CÔNG SƠN GIẢ ĐÁ · TP.HCM
-            </p>
-            <h1 className="mt-5 max-w-[760px]">
-              Thi công sơn giả&nbsp;đá cho biệt thự &amp; công trình cao cấp
-            </h1>
+            <p className="eyebrow text-ink-foreground/85">SƠN GIẢ ĐÁ · TP.HCM</p>
+            <h1 className="mt-5 max-w-[760px]">Sơn giả đá cho biệt thự và nhà phố</h1>
             <p className="mt-6 max-w-xl text-lg text-ink-foreground/85">
-              Đơn vị thầu thi công sơn giả đá trực tiếp, bề mặt liền mảng, nhẹ hơn đá ốp tự nhiên,
-              giá từ 400.000 đến 600.000 đ/m². Duyệt mẫu thật tại công trình trước khi phun, bảo
-              hành 3 năm bằng hợp đồng.
+              Tôi nhận khảo sát, phun mẫu tại nhà để anh/chị duyệt trước khi làm. Giá từ 400.000 đến
+              600.000 đ/m², bảo hành 3 năm ghi trong hợp đồng.
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
               <Button
@@ -138,7 +133,7 @@ function Home() {
                 <a href="#bao-gia-form">Nhận báo giá</a>
               </Button>
               <Button asChild size="lg" variant="line-light">
-                <Link to="/cong-trinh">Xem công trình</Link>
+                <Link to="/cong-trinh">Xem nhà đã làm</Link>
               </Button>
             </div>
           </div>
@@ -189,8 +184,8 @@ function Home() {
       <section className="container-site section-space">
         <SectionHeading
           eyebrow="Dịch vụ"
-          title="Sáu dịch vụ, thuần sơn giả đá"
-          lead="Từ mẫu granite, đá hạt, cẩm thạch đến mặt tiền, cột và biệt thự. Đội thợ trực tiếp khảo sát, duyệt mẫu rồi thi công."
+          title="Chúng tôi chỉ làm sơn giả đá"
+          lead="Granite, đá hạt hay cẩm thạch đều làm được. Thợ của tôi khảo sát, phun mẫu, anh/chị duyệt rồi mới thi công."
         />
         <div className="mt-14 grid gap-x-6 gap-y-14 lg:grid-cols-12">
           {SERVICES.map((s) => (
@@ -221,7 +216,7 @@ function Home() {
             </div>
           </figure>
           <div className="lg:col-span-6 lg:col-start-7 lg:pt-16">
-            <SectionHeading eyebrow="Vì sao chọn songiada" title="Đẹp bền nhờ làm kỹ từ lớp nền" />
+            <SectionHeading eyebrow="Vì sao chọn songiada" title="Làm kỹ từ lớp nền" />
             <ul className="mt-10">
               {REASONS.map((r) => (
                 <li
@@ -244,7 +239,7 @@ function Home() {
 
       <section className="container-site section-space">
         <div className="flex flex-wrap items-end justify-between gap-6">
-          <SectionHeading eyebrow="Ứng dụng sơn giả đá" title="Chọn chất đá cho từng không gian" />
+          <SectionHeading eyebrow="Ứng dụng sơn giả đá" title="Làm ở đâu, chọn đá nào" />
           <ArrowLink to="/cong-trinh">Xem tất cả công trình</ArrowLink>
         </div>
         <ul className="mt-12 grid gap-x-6 gap-y-14 lg:grid-cols-12">
@@ -267,8 +262,8 @@ function Home() {
         <div className="container-site section-space">
           <SectionHeading
             eyebrow="Quy trình"
-            title="Từ lúc đo tường đến lúc bàn giao"
-            lead="Năm bước, có mẫu đã duyệt làm chuẩn để hai bên nghiệm thu."
+            title="Từ lúc đo tường đến ngày bàn giao"
+            lead="Làm theo 5 bước. Mẫu đã duyệt là căn cứ để hai bên nghiệm thu."
           />
           <div className="mt-14">
             <ProcessTimeline />
@@ -282,8 +277,8 @@ function Home() {
       <section className="border-t">
         <div className="container-site section-space grid gap-10 lg:grid-cols-[minmax(0,4fr)_minmax(0,7fr)] lg:gap-20">
           <SectionHeading
-            eyebrow="Hỏi nhanh"
-            title="Những câu chủ nhà hay hỏi"
+            eyebrow="HỎI TRƯỚC KHI LÀM"
+            title="Chủ nhà hay hỏi tôi mấy câu này"
             lead={
               <>
                 Chưa thấy câu của bạn, nhắn Zalo {SITE.phoneDisplay} hoặc đọc{" "}

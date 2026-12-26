@@ -20,21 +20,21 @@ export function StoneEvidence() {
     <section className="border-b">
       <div className="container-site section-space space-y-20">
         <div>
-          <p className="eyebrow">Dự trù trước khi khảo sát</p>
-          <h2 className="mt-4 max-w-3xl">Bảng báo giá thi công sơn giả đá tham khảo</h2>
+          <p className="eyebrow">GIÁ THAM KHẢO</p>
+          <h2 className="mt-4 max-w-3xl">Bảng giá sơn giả đá</h2>
           <div className="mt-10">
             <PriceTable />
           </div>
           <p className="mt-5 max-w-3xl text-sm text-muted-foreground">
-            Giá chính thức chốt sau khảo sát nền, diện tích, giàn giáo và chi tiết joint. Sơn cột
-            giả đá báo theo mét dài hoặc trọn gói đầu cột.
+            Giá trên chỉ để tham khảo. Giá chốt sau khi tôi khảo sát nền, diện tích, giàn giáo và
+            cách kẻ joint. Cột thì báo theo mét dài hoặc theo đầu cột.
           </p>
           <ArrowLink to="/bao-gia" className="mt-6">
             Tính ngân sách theo diện tích
           </ArrowLink>
         </div>
         <div>
-          <h2 className="max-w-3xl">So sánh sơn giả đá và ốp đá tự nhiên</h2>
+          <h2 className="max-w-3xl">Sơn giả đá hay ốp đá tự nhiên?</h2>
           <div className="mt-10 overflow-x-auto">
             <table className="w-full min-w-[560px] text-left text-base">
               <caption className="sr-only">So sánh sơn giả đá và ốp đá tự nhiên</caption>
@@ -65,8 +65,8 @@ export function StoneEvidence() {
             </table>
           </div>
           <p className="mt-5 max-w-3xl text-sm text-muted-foreground">
-            Sơn giả đá vẫn cần nền chắc, khô và xử lý chống thấm đúng cách. Với sàn, bậc thang hoặc
-            vị trí chịu va đập thường xuyên, nên cân nhắc đá tự nhiên.
+            Sơn giả đá vẫn cần nền chắc, khô và chống thấm đúng. Chỗ chịu va đập như sàn hay bậc
+            thang thì nên dùng đá tự nhiên.
           </p>
           <ArrowLink to="/son-gia-da-va-op-da-tu-nhien" className="mt-6">
             Xem so sánh chi tiết

@@ -3,7 +3,7 @@ import { SITE } from "@/lib/site";
 import { QuoteForm } from "./QuoteForm";
 
 export function CtaBand({
-  title = "Nhận báo giá trong 24h",
+  title = "Báo giá trong 24 giờ",
   full = false,
 }: {
   title?: string;
@@ -13,11 +13,11 @@ export function CtaBand({
     <section id="bao-gia-form" className="bg-ink text-ink-foreground">
       <div className="container-site section-space grid gap-12 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-20">
         <div>
-          <p className="eyebrow text-bronze-light">Báo giá</p>
+          <p className="eyebrow text-bronze-light">GỬI ẢNH, TÔI BÁO GIÁ</p>
           <h2 className="mt-4">{title}</h2>
           <p className="mt-5 max-w-md text-ink-foreground/75">
-            Để lại tên, số điện thoại và loại công trình. Có sẵn ảnh tường và kích thước thì gửi qua
-            Zalo, chúng tôi ước tính nhanh hơn.
+            Để lại tên, số điện thoại và loại công trình. Có ảnh tường và kích thước thì gửi qua
+            Zalo, tôi báo nhanh hơn.
           </p>
           <a
             href={SITE.phoneHref}
