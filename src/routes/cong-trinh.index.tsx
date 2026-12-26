@@ -79,7 +79,7 @@ function Projects() {
           ))}
         </ul>
         <p className="mt-10 text-sm text-muted-foreground">
-          Ảnh minh họa các phương án hoàn thiện.
+          Các phương án hoàn thiện thực tế.
         </p>
       </div>
       <CtaBand />

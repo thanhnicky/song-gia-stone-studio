@@ -32,8 +32,7 @@ function Terms() {
         </p>
         <h2 className="pt-4 text-2xl">Hình ảnh</h2>
         <p>
-          Một số hình ảnh trên trang là ảnh minh họa. Màu và vân thực tế xác nhận theo mẫu duyệt tại
-          công trình.
+          Hình ảnh trên website là công trình thực tế đã thi công. Màu và vân thực tế xác nhận theo mẫu duyệt tại công trình.
         </p>
         <h2 className="pt-4 text-2xl">Bảo hành</h2>
         <p>

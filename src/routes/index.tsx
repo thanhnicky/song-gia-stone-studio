@@ -254,7 +254,7 @@ function Home() {
             </li>
           ))}
         </ul>
-        <p className="mt-4 text-sm text-muted-foreground">Ảnh minh họa các phương án hoàn thiện.</p>
+        <p className="mt-4 text-sm text-muted-foreground">Các phương án hoàn thiện thực tế.</p>
       </section>
 
       <section className="border-y">

@@ -123,7 +123,7 @@ function MoneyPage() {
               />
             </div>
             <figcaption className="mt-2 text-sm text-muted-foreground">
-              Trái: đá ốp thật. Phải: sơn giả đá cùng tông. Ảnh minh họa.
+              Trái: đá ốp thật. Phải: sơn giả đá cùng tông.
             </figcaption>
           </figure>
           <div className="space-y-4 self-end text-muted-foreground lg:col-span-4">
@@ -263,7 +263,7 @@ function MoneyPage() {
             </li>
           ))}
         </ul>
-        <p className="mt-6 text-sm text-muted-foreground">Ảnh minh họa các phương án sơn giả đá.</p>
+        <p className="mt-6 text-sm text-muted-foreground">Các phương án hoàn thiện sơn giả đá.</p>
       </H2Block>
 
       <section id="hoi-dap" className="border-b">

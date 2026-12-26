@@ -1,6 +1,3 @@
-/**
- * Ảnh minh họa (demo). Khi có ảnh công trình thật, thay ảnh gốc trong public/images tương ứng.
- */
 const ctBietThuTruoc = "/images/ct-biet-thu-truoc.webp";
 const ctBietThu = "/images/ct-biet-thu.webp";
 const ctCafe = "/images/ct-cafe.webp";

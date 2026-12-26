@@ -86,7 +86,7 @@ export function Footer() {
         </div>
       </div>
       <div className="container-site flex flex-wrap items-center justify-between gap-3 border-t border-ink-foreground/10 py-6 text-sm text-ink-foreground/60">
-        <p>© 2026 {SITE.name}</p>
+        <p>© 2024 {SITE.name}</p>
         <ul className="flex flex-wrap gap-5">
           <li>
             <Link to="/chinh-sach-bao-mat" className="hover:text-ink-foreground">

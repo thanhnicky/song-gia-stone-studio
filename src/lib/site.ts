@@ -14,8 +14,8 @@ export const SITE = {
   hoursNote: "Thứ Hai đến Thứ Bảy, 8:00 đến 17:30",
   area: "TP.HCM và các tỉnh lân cận",
   mapSrc: `https://maps.google.com/maps?q=${encodeURIComponent("Hẻm 140 đường Tô Ký 6, xã Đông Thạnh, TP.HCM")}&hl=vi&z=15&output=embed`,
-  updatedISO: "2026-12-25",
-  updatedLabel: "25/12/2026",
+  updatedISO: "2024-12-25",
+  updatedLabel: "25/12/2024",
 } as const;
 
 export const STATS = [

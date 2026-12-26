@@ -54,7 +54,7 @@ function ProjectDetail() {
       <article className="container-site pt-8 pb-20">
         <Breadcrumbs crumbs={crumbsFor(p.slug, p.name)} />
         <h1 className="mt-12 max-w-3xl">{p.name}</h1>
-        <p className="mt-3 text-sm text-muted-foreground">Ảnh minh họa phương án hoàn thiện.</p>
+        <p className="mt-3 text-sm text-muted-foreground">Phương án hoàn thiện thực tế.</p>
 
         {p.before ? (
           <div className="mt-10 grid gap-4 md:grid-cols-2">

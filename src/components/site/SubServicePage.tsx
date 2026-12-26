@@ -135,7 +135,7 @@ export function SubServicePage({ path }: { path: SiloPath }) {
               );
             })}
           </ul>
-          <p className="mt-6 text-sm text-muted-foreground">Ảnh minh họa phương án hoàn thiện.</p>
+          <p className="mt-6 text-sm text-muted-foreground">Phương án hoàn thiện thực tế.</p>
         </div>
       </section>
 
