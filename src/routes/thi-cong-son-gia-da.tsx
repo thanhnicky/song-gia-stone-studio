@@ -21,19 +21,19 @@ import { SILO_LINKS, SITE } from "@/lib/site";
 const PATH = "/thi-cong-son-gia-da";
 const CRUMBS = [{ name: "Thi công sơn giả đá", path: PATH }];
 const DESCRIPTION =
-  "Thi công sơn giả đá tại TP.HCM cho biệt thự, nhà phố, cafe. Giá 400.000 đến 600.000 đ/m², duyệt mẫu thật, bảo hành 3 năm.";
+  "Nhà thầu thi công sơn giả đá chuyên nghiệp tại TP.HCM với 5 năm kinh nghiệm, 150+ công trình đã bàn giao. Thi công sơn giả đá cho biệt thự, nhà phố, quán cafe với giá 400.000 đến 600.000 đ/m². Duyệt mẫu thật tại công trình, bảo hành 3 năm.";
 
 export const Route = createFileRoute("/thi-cong-son-gia-da")({
   staticData: { sitemap: true },
   head: () =>
     pageHead({
       path: PATH,
-      title: "Đơn vị thầu thi công sơn giả đá tại TP.HCM | songiada.com",
+      title: "Nhà thầu thi công sơn giả đá TP.HCM - Đơn vị thi công sơn đá chuyên nghiệp",
       description: DESCRIPTION,
       image: IMG.bietThu.src,
       jsonLd: [
         localBusinessLd(),
-        serviceLd("Thi công sơn giả đá", DESCRIPTION, PATH),
+        serviceLd("Nhà thầu thi công sơn giả đá TP.HCM", DESCRIPTION, PATH),
         faqLd(MONEY_FAQS),
         breadcrumbLd(CRUMBS),
       ],

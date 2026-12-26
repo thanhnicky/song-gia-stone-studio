@@ -13,9 +13,9 @@ export const Route = createFileRoute("/dich-vu")({
   head: () =>
     pageHead({
       path: "/dich-vu",
-      title: "6 dịch vụ thi công sơn giả đá tại TP.HCM | songiada.com",
+      title: "6 dịch vụ thi công sơn giả đá chuyên nghiệp tại TP.HCM | songiada.com",
       description:
-        "Đơn vị thi công sơn giả đá hoa cương, đá hạt, cẩm thạch, mặt tiền, cột và biệt thự. Khảo sát, duyệt mẫu thật, bảo hành 3 năm bằng hợp đồng.",
+        "Nhà thầu thi công sơn giả đá hoa cương, đá hạt, cẩm thạch, mặt tiền, cột và biệt thự. 5 năm kinh nghiệm, 150+ công trình đã bàn giao. Khảo sát miễn phí, duyệt mẫu thật tại công trình, bảo hành 3 năm bằng hợp đồng.",
       jsonLd: [
         localBusinessLd(),
         ...SERVICE_ITEMS.map((s) => serviceLd(s.title, s.line, s.to)),
@@ -31,8 +31,8 @@ function Services() {
       <PageHero
         crumbs={CRUMBS}
         eyebrow="Dịch vụ sơn giả đá"
-        title="Sáu dịch vụ, một nghề sơn giả đá"
-        answer="songiada.com là đơn vị thầu thi công sơn giả đá trực tiếp tại TP.HCM và tỉnh lân cận. Chọn mẫu hoa cương, đá hạt hay cẩm thạch, rồi chốt cách thi công cho mặt tiền, cột và biệt thự. Công trình nào cũng duyệt mẫu thật trước khi làm đại trà."
+        title="Chuyên sâu sơn giả đá - Không làm mảng khác"
+        answer="songiada.com là nhà thầu thi công sơn giả đá chuyên nghiệp tại TP.HCM và tỉnh lân cận với 5 năm kinh nghiệm, 150+ công trình đã bàn giao. Chọn mẫu hoa cương, đá hạt hay cẩm thạch, rồi chốt cách thi công cho mặt tiền, cột và biệt thự. Công trình nào cũng duyệt mẫu thật tại công trình trước khi làm đại trà - cam kết đúng mẫu đã duyệt."
       >
         <QuoteButtons />
       </PageHero>

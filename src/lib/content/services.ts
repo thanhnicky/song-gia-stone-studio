@@ -24,26 +24,26 @@ export const SUB_PAGES: Record<SiloPath, SubPage> = {
   "/son-gia-da-hoa-cuong": {
     path: "/son-gia-da-hoa-cuong",
     crumb: "Hoa cương (Granite)",
-    title: "Thi công sơn giả đá hoa cương (Granite) tại TP.HCM | songiada.com",
+    title: "Thi công sơn giả đá hoa cương (Granite) chuyên nghiệp tại TP.HCM | songiada.com",
     description:
-      "Sơn giả đá hoa cương cho nhà phố, biệt thự và cột. Giá tham khảo 450.000 đến 550.000 đ/m², duyệt mẫu tại công trình, bảo hành 3 năm.",
+      "Sơn giả đá hoa cương cho nhà phố, biệt thự và cột. Giá tham khảo 450.000 đến 550.000 đ/m², duyệt mẫu thật tại công trình, bảo hành 3 năm bằng hợp đồng.",
     h1: "Sơn giả đá hoa cương (Granite)",
     answer:
-      "Sơn giả đá hoa cương mô phỏng đốm hạt granite trên bề mặt liền mảng. songiada.com thi công trực tiếp tại TP.HCM cho nhà phố, biệt thự và cột, giá tham khảo 450.000 đến 550.000 đ/m². Chốt màu hạt, độ lì và cỡ joint trên mẫu thật trước khi phun.",
+      "Sơn giả đá hoa cương mô phỏng đốm hạt granite trên bề mặt liền mảng với độ chân thực cao. songiada.com thi công chuyên nghiệp tại TP.HCM cho nhà phố, biệt thự và cột, giá tham khảo 450.000 đến 550.000 đ/m². Chốt màu hạt, độ lì và cỡ joint trên mẫu thật tại công trình trước khi phun. Cam kết đúng mẫu đã duyệt.",
     hero: IMG.nhaPho,
     gallery: [IMG.mauGranite, IMG.nhaPho, IMG.bietThu],
     traits: [
       {
-        name: "Đốm hạt sắc nét",
-        text: "Phối hạt theo mẫu granite, giữ mật độ đều trên cả mảng tường.",
+        name: "Đốm hạt sắc nét như đá thật",
+        text: "Phối hạt theo mẫu granite cao cấp, giữ mật độ đều trên cả mảng tường. Không loang lổ.",
       },
       {
-        name: "Bề mặt lì, dễ chăm sóc",
-        text: "Lớp phủ bảo vệ hạn chế bám bẩn; vệ sinh bằng nước và chổi mềm.",
+        name: "Bề mặt lì, dễ vệ sinh",
+        text: "Lớp phủ bảo vệ hạn chế bám bẩn; vệ sinh đơn giản bằng nước và chổi mềm. Bền màu 3 năm+.",
       },
       {
-        name: "Joint đá khối",
-        text: "Chia ô theo nhịp kiến trúc, giữ mép joint thẳng ở góc và quanh cửa.",
+        name: "Joint đá khối chuẩn kiến trúc",
+        text: "Chia ô theo nhịp kiến trúc, giữ mép joint thẳng tại góc và quanh cửa. Vẻ đẹp như đá khối.",
       },
     ],
     steps: [
@@ -155,26 +155,26 @@ export const SUB_PAGES: Record<SiloPath, SubPage> = {
   "/son-gia-da-mat-tien": {
     path: "/son-gia-da-mat-tien",
     crumb: "Mặt tiền",
-    title: "Sơn giả đá mặt tiền nhà phố, biệt thự | songiada.com",
+    title: "Sơn giả đá mặt tiền nhà phố, biệt thự tại TP.HCM | songiada.com",
     description:
-      "Thi công sơn giả đá mặt tiền tại TP.HCM, 400.000 đến 600.000 đ/m². Chịu nắng mưa, nhẹ, ít mối nối, bảo hành 3 năm.",
-    h1: "Sơn giả đá mặt tiền",
+      "Thi công sơn giả đá mặt tiền chuyên nghiệp tại TP.HCM, 400.000 đến 600.000 đ/m². Chịu nắng mưa, nhẹ, an toàn, bảo hành 3 năm bằng hợp đồng.",
+    h1: "Sơn giả đá mặt tiền nhà phố, biệt thự",
     answer:
-      "Sơn giả đá mặt tiền là lớp hoàn thiện phun nhiều lớp cho tường ngoài, cột và gờ chỉ, nhìn như ốp đá khối. Giá từ 400.000 đến 600.000 đ/m², không tăng tải cho kết cấu, phù hợp cả nhà xây mới lẫn nhà cải tạo tại TP.HCM.",
+      "Sơn giả đá mặt tiền là giải pháp hoàn thiện tường ngoài, cột và gờ chỉ cho nhà phố, biệt thự với vẻ đẹp như ốp đá khối nhưng nhẹ hơn 95%. Giá từ 400.000 đến 600.000 đ/m², không gia cố kết cấu, phù hợp cả nhà xây mới lẫn nhà cải tạo tại TP.HCM. Đã bàn giao 150+ công trình.",
     hero: IMG.nhaPho,
     gallery: [IMG.nhaPho, IMG.cong, IMG.bietThu],
     traits: [
       {
-        name: "Chịu nắng Tây",
-        text: "Hệ phủ ngoại thất chống tia UV, chọn hạt màu tự nhiên để mảng hướng nắng không loang.",
+        name: "Chịu nắng Tây, không lo phai màu",
+        text: "Hệ phủ ngoại thất chống tia UV chuyên dụng, hạt màu tự nhiên. 150+ công trình đã kiểm chứng độ bền 3 năm+.",
       },
       {
-        name: "Không sợ rơi đá",
-        text: "Lớp đá chỉ vài milimet, không có viên ốp bong ra từ tầng cao.",
+        name: "An toàn tuyệt đối - Không rơi đá",
+        text: "Lớp đá chỉ vài milimet, không có viên ốp bong ra từ tầng cao. Đặc biệt an toàn cho nhà phố mật độ cao.",
       },
       {
-        name: "Chỉ joint theo kiến trúc",
-        text: "Chia ô đá theo nhịp cửa và ban công, mặt tiền cân mà không rối.",
+        name: "Vẻ đẹp như đá thật, chi phí tiết kiệm",
+        text: "Chia joint theo nhịp kiến trúc, mặt tiền cân đối. Tiết kiệm 60-70% so với ốp đá tự nhiên.",
       },
     ],
     steps: [
@@ -221,26 +221,26 @@ export const SUB_PAGES: Record<SiloPath, SubPage> = {
   "/son-gia-da-biet-thu": {
     path: "/son-gia-da-biet-thu",
     crumb: "Biệt thự",
-    title: "Sơn giả đá biệt thự tân cổ điển và hiện đại | songiada.com",
+    title: "Sơn giả đá biệt thự tân cổ điển và hiện đại tại TP.HCM | songiada.com",
     description:
-      "Sơn giả đá biệt thự: chia joint theo kiến trúc, duyệt mẫu thật, bảo hành 3 năm. Báo giá 400.000 đến 600.000 đ/m².",
-    h1: "Sơn giả đá biệt thự",
+      "Thầu trọn gói sơn giả đá biệt thự: chia joint theo kiến trúc, duyệt mẫu thật tại công trình, bảo hành 3 năm bằng hợp đồng. Giá 400.000 đến 600.000 đ/m².",
+    h1: "Sơn giả đá biệt thự tân cổ điển và hiện đại",
     answer:
-      "songiada.com nhận thầu trọn gói sơn giả đá biệt thự, có hợp đồng và bảo hành 3 năm. Sơn dùng cho tường bao, cột, phào chỉ, sảnh và cổng để toàn bộ ngôi nhà có chung một chất đá. Giá thi công 400.000 đến 600.000 đ/m², mẫu được duyệt ngoài nắng trước khi làm đại trà, bảo hành 3 năm.",
+      "songiada.com nhận thầu trọn gói sơn giả đá biệt thự, có hợp đồng rõ ràng và bảo hành 3 năm. Sơn dùng cho tường bao, cột, phào chỉ, sảnh và cổng để toàn bộ ngôi nhà có chung một chất đá liền mạch từ cổng vào nhà. Giá thi công 400.000 đến 600.000 đ/m², mẫu được duyệt ngoài nắng trước khi làm đại trà, cam kết đúng mẫu đã duyệt.",
     hero: IMG.bietThu,
     gallery: [IMG.bietThu, IMG.sanh, IMG.cong],
     traits: [
       {
         name: "Liền chất từ cổng vào nhà",
-        text: "Một mã đá cho tường rào, trụ cổng, mặt tiền giúp tổng thể đằm.",
+        text: "Một mã đá đồng bộ cho tường rào, trụ cổng, mặt tiền giúp tổng thể sang trọng, đầm chắc.",
       },
       {
-        name: "Phào chỉ không lộ ghép",
-        text: "Sơn ôm được đường cong, gờ phào tân cổ điển mà đá tấm khó cắt.",
+        name: "Phào chỉ tân cổ điển hoàn hảo",
+        text: "Sơn ôm được mọi đường cong, gờ phào tân cổ điển mà đá tấm khó cắt ghép. Không lộ mối nối.",
       },
       {
-        name: "Sảnh vân đá vẽ tay",
-        text: "Mảng điểm trong nhà làm vân đối xứng, không bị chia tấm.",
+        name: "Sảnh vân đá vẽ tay bookmatch",
+        text: "Mảng điểm trong nhà làm vân đối xứng bookmatch, liền mảng lớn không bị chia tấm như đá thật.",
       },
     ],
     steps: [

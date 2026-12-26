@@ -1,7 +1,7 @@
 /** Thông tin doanh nghiệp dùng chung toàn site (NAP phải đồng nhất). */
 export const SITE = {
   name: "songiada.com",
-  businessName: "Đơn vị thi công sơn giả đá songiada.com",
+  businessName: "Nhà thầu thi công sơn giả đá chuyên nghiệp songiada.com",
   url: "https://songiada.com",
   phoneDisplay: "0939 99 66 87",
   phoneHref: "tel:+84939996687",

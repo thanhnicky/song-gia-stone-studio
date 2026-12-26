@@ -24,10 +24,10 @@ export const Route = createFileRoute("/")({
   head: () => {
     const head = pageHead({
       path: "/",
-      title: "Sơn giả đá biệt thự, nhà phố ở TP.HCM | songiada.com",
+      title: "Nhà thầu thi công sơn giả đá TP.HCM | Đơn vị thi công sơn đá chuyên nghiệp",
       image: IMG.hero.src,
       description:
-        "Đơn vị thầu thi công sơn giả đá trực tiếp tại TP.HCM. Sáu dịch vụ, giá 400.000 đến 600.000 đ/m², duyệt mẫu tại công trình, bảo hành 3 năm bằng hợp đồng.",
+        "Nhà thầu thi công sơn giả đá chuyên nghiệp tại TP.HCM với 5 năm kinh nghiệm, 150+ công trình đã bàn giao. Thi công sơn giả đá cho biệt thự, nhà phố với giá 400.000 đến 600.000 đ/m². Duyệt mẫu thật tại công trình, bảo hành 3 năm bằng hợp đồng.",
       jsonLd: [
         localBusinessLd(),
         ...SERVICE_ITEMS.map((s) => serviceLd(s.title, s.line, s.to)),
@@ -71,23 +71,23 @@ const SERVICES = SERVICE_ITEMS.map((s, i) => ({ ...s, ...SERVICE_LAYOUTS[i] }));
 const REASONS = [
   {
     icon: CircleDollarSign,
-    name: "Thay đá tự nhiên, đỡ chi phí",
-    text: "Giá 400.000 đến 600.000 đ/m². Không phải gia cố kết cấu như khi ốp đá nặng.",
+    name: "Tiết kiệm 60-70% so với ốp đá thật",
+    text: "Giá 400.000 đến 600.000 đ/m². Không gia cố kết cấu, rút ngắn thời gian thi công.",
   },
   {
     icon: Sun,
-    name: "Giữ màu ngoài trời",
-    text: "Có lót kháng kiềm và phủ chống UV cho chỗ hứng nắng trực tiếp.",
+    name: "Chịu nắng mưa, không lo phai màu",
+    text: "Hệ lót kháng kiềm + phủ chống UV chuyên dụng. 150+ công trình đã kiểm chứng độ bền.",
   },
   {
     icon: HardHat,
-    name: "Đội thợ chuyên một nghề",
-    text: "Thợ phun và thợ vẽ vân làm riêng. Mẫu đã duyệt là chuẩn để nghiệm thu.",
+    name: "Đội thợ chuyên sâu",
+    text: "Thợ phun và thợ vẽ vân làm riêng biệt. Duyệt mẫu thật tại công trình - cam kết đúng mẫu đã duyệt.",
   },
   {
     icon: ShieldCheck,
-    name: "Bảo hành ghi trong hợp đồng",
-    text: "Bảo hành 3 năm cho lỗi bong tróc, phồng rộp do thi công.",
+    name: "Bảo hành 3 năm - Hợp đồng rõ ràng",
+    text: "Bảo hành bằng văn bản cho mọi lỗi bong tróc, phồng rộp do thi công. Hỗ trợ trọn đời.",
   },
 ];
 
@@ -118,11 +118,10 @@ function Home() {
         <div className="absolute inset-0 -z-10 bg-linear-to-t from-ink/90 via-ink/45 to-ink/15" />
         <div className="container-site grid gap-10 pt-28 pb-24 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end lg:pb-20">
           <div className="max-w-3xl">
-            <p className="eyebrow text-ink-foreground/85">SƠN GIẢ ĐÁ · TP.HCM</p>
-            <h1 className="mt-5 max-w-[760px]">Sơn giả đá cho biệt thự và nhà phố</h1>
+            <p className="eyebrow text-ink-foreground/85">Nhà thầu thi công sơn giả đá TP.HCM</p>
+            <h1 className="mt-5 max-w-[760px]">Nhà thầu thi công sơn giả đá TP.HCM - Đơn vị thi công sơn đá chuyên nghiệp</h1>
             <p className="mt-6 max-w-xl text-lg text-ink-foreground/85">
-              Khảo sát tận nơi, phun mẫu thực tế tại công trình để khách hàng duyệt trước khi thi
-              công. Giá từ 400.000 đến 600.000 đ/m², bảo hành 3 năm ghi trong hợp đồng.
+              Duyệt mẫu thật tại công trình trước khi thi công. Giá 400.000 đến 600.000 đ/m², bảo hành 3 năm bằng hợp đồng. Đã bàn giao 150+ công trình tại TP.HCM.
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
               <Button
@@ -130,10 +129,10 @@ function Home() {
                 size="lg"
                 className="bg-primary text-primary-foreground hover:bg-bronze-deep"
               >
-                <a href="#bao-gia-form">Nhận báo giá</a>
+                <a href="#bao-gia-form">Nhận báo giá miễn phí</a>
               </Button>
               <Button asChild size="lg" variant="line-light">
-                <Link to="/cong-trinh">Xem nhà đã làm</Link>
+                <Link to="/cong-trinh">Xem 150+ công trình đã làm</Link>
               </Button>
             </div>
           </div>
@@ -184,8 +183,8 @@ function Home() {
       <section className="container-site section-space">
         <SectionHeading
           eyebrow="Dịch vụ"
-          title="Chúng tôi chỉ làm sơn giả đá"
-          lead="Granite, đá hạt hay cẩm thạch đều thi công đúng quy trình. Đội ngũ khảo sát, phun mẫu thực tế và chỉ triển khai khi đã chốt mẫu."
+          title="Chuyên sâu sơn giả đá - Không làm mảng khác"
+          lead="Granite, đá hạt hay cẩm thạch đều thi công đúng quy trình chuyên nghiệp. Khảo sát tận nơi, phun mẫu thực tế và chỉ triển khai khi khách hàng đã chốt mẫu ưng ý."
         />
         <div className="mt-14 grid gap-x-6 gap-y-14 lg:grid-cols-12">
           {SERVICES.map((s) => (

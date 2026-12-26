@@ -52,7 +52,40 @@ export const localBusinessLd = () => ({
   name: SITE.businessName,
   url: SITE.url,
   telephone: SITE.phoneE164,
-  areaServed: "Thành phố Hồ Chí Minh",
+  areaServed: [
+    {
+      "@type": "City",
+      name: "Thành phố Hồ Chí Minh",
+    },
+    {
+      "@type": "AdministrativeArea",
+      name: "Quận 12",
+    },
+    {
+      "@type": "AdministrativeArea",
+      name: "Huyện Hóc Môn",
+    },
+    {
+      "@type": "AdministrativeArea",
+      name: "Quận Gò Vấp",
+    },
+    {
+      "@type": "AdministrativeArea",
+      name: "Quận Tân Bình",
+    },
+    {
+      "@type": "AdministrativeArea",
+      name: "Quận Bình Tân",
+    },
+    {
+      "@type": "AdministrativeArea",
+      name: "Quận Phú Nhuận",
+    },
+    {
+      "@type": "AdministrativeArea",
+      name: "Quận Tân Phú",
+    },
+  ],
   priceRange: `${PRICE_PER_M2.min} đến ${PRICE_PER_M2.max} VND/m²`,
   sameAs: [SITE.zaloHref],
   ...(SITE.address
@@ -66,6 +99,19 @@ export const localBusinessLd = () => ({
       }
     : {}),
   ...(SITE.email ? { email: SITE.email } : {}),
+  openingHoursSpecification: {
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+    ],
+    opens: "08:00",
+    closes: "17:30",
+  },
 });
 
 export const serviceLd = (name: string, description: string, path: string) => ({
@@ -113,5 +159,16 @@ export const breadcrumbLd = (crumbs: readonly Crumb[]) => ({
     position: i + 1,
     name: c.name,
     item: `${SITE.url}${c.path}`,
+  })),
+});
+
+export const howToLd = (name: string, steps: readonly { name: string; text: string }[]) => ({
+  "@type": "HowTo",
+  name,
+  step: steps.map((s, i) => ({
+    "@type": "HowToStep",
+    position: i + 1,
+    name: s.name,
+    text: s.text,
   })),
 });

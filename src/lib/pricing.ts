@@ -10,21 +10,21 @@ export const STONE_PRICES = [
     path: "/son-gia-da-hat",
     min: 400_000,
     max: 480_000,
-    use: "Mặt tiền, tường rào, trụ cổng ngoài trời",
+    use: "Mặt tiền, tường rào, trụ cổng ngoài trời - Giá tiết kiệm nhất",
   },
   {
     name: "Sơn giả đá hoa cương (Granite)",
     path: "/son-gia-da-hoa-cuong",
     min: 450_000,
     max: 550_000,
-    use: "Mặt tiền nhà phố, biệt thự, cột vuông/tròn",
+    use: "Mặt tiền nhà phố, biệt thự, cột vuông/tròn - Độ chân thực cao",
   },
   {
     name: "Sơn giả đá cẩm thạch (Marble)",
     path: "/son-gia-da-cam-thach",
     min: 500_000,
     max: 600_000,
-    use: "Sảnh, vách điểm nhấn, cột nội thất",
+    use: "Sảnh, vách điểm nhấn, cột nội thất - Vân vẽ tay bookmatch",
   },
 ] as const;
 
