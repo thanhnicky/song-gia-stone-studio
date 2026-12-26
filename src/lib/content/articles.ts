@@ -152,4 +152,55 @@ export const ARTICLES: Article[] = [
       },
     ],
   },
+  {
+    slug: "kinh-nghiem-5-nam-thi-cong-son-gia-da",
+    title: "Kinh nghiệm 5 năm thi công sơn giả đá - Những bài học thực tế",
+    question: "Bài học từ 150+ công trình",
+    answer:
+      "songiada.com đã thi công hơn 150 công trình với 10.000+ m² bề mặt trong 5 năm làm nghề. Từ các công trình biệt thự, nhà phố đến quán cafe, showroom, chúng tôi rút ra 5 bài học quan trọng giúp khách hàng tránh rủi ro và có kết quả tốt nhất.",
+    image: IMG.bietThu,
+    related: "/son-gia-da-biet-thu",
+    sections: [
+      {
+        heading: "Bài học 1: Xử lý nền quan trọng hơn vẻ đẹp",
+        body: [
+          "80% vấn đề bong tróc, phồng rộp đến từ nền tường chứ không phải lớp sơn bên ngoài. Tường mới tô chưa đủ 28 ngày, tường cũ thấm, chân tường ngấm ngược đều là nguồn nước đẩy lớp đá phồng sau mùa mưa.",
+          "songiada.com luôn đo ẩm trước khi báo giá. Nếu tường ẩm, phải xử lý chống thấm và chờ khô đủ thời gian. Chi phí xử lý nền có thể cao hơn dự kiến, nhưng không xử lý thì lớp đá sẽ không bền dù dùng vật tư đắt tiền.",
+          "Một công trình ở Hóc Môn năm 2022: chủ nhà muốn tiết kiệm, bỏ qua chống thấm chân tường. Kết quả sau 6 tháng, vạch chân tường ố đen, lớp đá phồng lên 30cm. Phải cạo làm lại, chi phí gấp đôi lần đầu.",
+        ],
+      },
+      {
+        heading: "Bài học 2: Mẫu thực tế quan trọng hơn catalogue",
+        body: [
+          "Màu trên catalogue nhỏ luôn khác màu trên mảng tường vài chục mét vuông. Hạt đá nhìn trong hình không giống hạt nhìn dưới nắng thật. Hơn nữa, catalogue hiển thị dưới ánh sáng studio, trong khi công trình của bạn chịu nắng gắt của TP.HCM.",
+          "songiada.com luôn phun mẫu khổ lớn (tối thiểu 60cm x 60cm) tại vị trí thật. Khách hàng xem mẫu lúc sáng sớm, giữa trưa và chiều tối. Chỉ khi khách hàng duyệt mẫu, chúng tôi mới phun đại trà.",
+          "Có khách ở Quận 12 năm 2023: chọn màu granite xám nhạt từ catalogue, nhưng khi phun thực tế dưới nắng, màu quá nhạt không thấy vân. Phải làm lại mẫu đậm hơn một tông. Nếu không duyệt mẫu tại công trình, lãng phí sẽ rất lớn.",
+        ],
+      },
+      {
+        heading: "Bài học 3: Joint quyết định thẩm mỹ toàn bộ",
+        body: [
+          "Joint không thẳng, lệch nhịp làm mặt tiền mất cân đối. Joint thẳng nhưng cỡ ô không tỷ lệ với cửa, ban công cũng làm mặt tiền rối mắt. Sự đẹp của sơn giả đá nằm ở cách chia joint.",
+          "songiada.com luôn vẽ bản vẽ chia joint lên ảnh mặt tiền trước khi thi công. Chúng tôi lấy dấu tại góc, quanh cửa, chia ô theo nhịp kiến trúc. Chủ nhà hình dung được kết quả trước khi chúng tôi bắt đầu.",
+          "Công trình nhà phố 4 tầng ở Gò Vấp năm 2024: chủ nhà yêu cầu joint nhỏ như đá thật, nhưng mặt tiền hẹp 3m, joint nhỏ làm rối. Chúng tôi tư vấn joint cỡ 60cm, kết quả mặt tiền cân và đẹp hơn rất nhiều.",
+        ],
+      },
+      {
+        heading: "Bài học 4: Giao tiếp với khách hàng là key",
+        body: [
+          "Nhiều nhà thầu chỉ quan tâm giá rẻ để ký hợp đồng, nhưng không lắng nghe nhu cầu thật của khách hàng. Khách hàng muốn chất đá granite nhưng ngân sách chỉ đủ đá hạt, nhà thầu vẫn báo granite để lấy hợp đồng, sau đó dùng vật tư rẻ.",
+          "songiada.com luôn tư vấn giải pháp phù hợp ngân sách. Nếu ngân sách hạn chế, chúng tôi đề xuất đá hạt nhưng xử lý tốt để vẫn đẹp. Nếu khách muốn vân cẩm thạch bookmatch, chúng tôi báo giá thực tế không hứa hẹn quá.",
+          "Khách biệt thự ở Tân Bình năm 2023: ngân sách 200 triệu cho mặt tiền, muốn cẩm thạch vẽ tay. Chúng tôi tư vấn granite kèm joint khối, giá 150 triệu nhưng vẫn đẹp và bền hơn. Khách đồng ý và rất hài lòng với kết quả.",
+        ],
+      },
+      {
+        heading: "Bài học 5: Bảo trì sau bàn giao quan trọng như thi công",
+        body: [
+          "Nhiều nhà thầu bàn giao xong là hết trách nhiệm. Nhưng sơn giả đá cần chăm sóc để bền lâu. Rửa mặt tiền mỗi năm, kiểm tra chân tường sau mùa mưa, dặm nhỏ khi bị trầy va giúp lớp đá dùng lâu hơn thời hạn bảo hành.",
+          "songiada.com hướng dẫn khách hàng cách bảo dưỡng sau bàn giao. Chúng tôi giữ lại một ít vật tư cùng lô để dặm vá khi cần. Chúng tôi cũng gọi điện kiểm tra sau 6 tháng và 1 năm.",
+          "Công trình quán cafe ở Quận 12 năm 2022: sau bàn giao, quán không rửa mặt tiền trong 2 năm, bụi bẩn bám khiến màu đá tối đi. Chúng tôi đến tư vấn rửa, mặt tiền sáng lại như mới. Bài học: hướng dẫn bảo trì là trách nhiệm của nhà thầu.",
+        ],
+      },
+    ],
+  },
 ];
