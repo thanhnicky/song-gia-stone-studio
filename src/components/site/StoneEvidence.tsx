@@ -26,8 +26,8 @@ export function StoneEvidence() {
             <PriceTable />
           </div>
           <p className="mt-5 max-w-3xl text-sm text-muted-foreground">
-            Giá trên chỉ để tham khảo. Giá chốt sau khi tôi khảo sát nền, diện tích, giàn giáo và
-            cách kẻ joint. Cột thì báo theo mét dài hoặc theo đầu cột.
+            Giá trên chỉ để tham khảo. Báo giá chính thức được chốt sau khi khảo sát hiện trạng nền,
+            diện tích, giàn giáo và cách kẻ joint. Cột thì báo theo mét dài hoặc theo đầu cột.
           </p>
           <ArrowLink to="/bao-gia" className="mt-6">
             Tính ngân sách theo diện tích

@@ -549,15 +549,18 @@ export const STONE_SAMPLES = [
 ];
 
 export const PROCESS_STEPS = [
-  { name: "Khảo sát", text: "Tôi đo tường, kiểm tra ẩm, vết nứt và hướng nắng tại nhà anh/chị." },
+  {
+    name: "Khảo sát",
+    text: "Đo đạc, kiểm tra độ ẩm, vết nứt và hướng nắng trực tiếp tại công trình.",
+  },
   {
     name: "Tư vấn và duyệt mẫu",
-    text: "Phun tấm mẫu đúng màu và cỡ hạt. Anh/chị xem mẫu ngoài ánh sáng thật rồi chốt.",
+    text: "Phun tấm mẫu đúng màu và cỡ hạt. Khách hàng xem mẫu dưới ánh sáng thật rồi chốt.",
   },
   { name: "Báo giá", text: "Báo giá tách riêng vật tư, nhân công, giàn giáo, kèm lịch thi công." },
   {
     name: "Thi công",
-    text: "Che chắn, xử lý nền, lót, tạo đá rồi phủ. Ảnh tiến độ tôi gửi qua Zalo.",
+    text: "Che chắn, xử lý nền, lót, tạo đá rồi phủ. Tiến độ được cập nhật bằng hình ảnh qua Zalo.",
   },
   {
     name: "Nghiệm thu, bảo hành",

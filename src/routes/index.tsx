@@ -82,7 +82,7 @@ const REASONS = [
   {
     icon: HardHat,
     name: "Đội thợ chuyên một nghề",
-    text: "Thợ phun và thợ vẽ vân làm riêng. Mẫu anh/chị duyệt là chuẩn để nghiệm thu.",
+    text: "Thợ phun và thợ vẽ vân làm riêng. Mẫu đã duyệt là chuẩn để nghiệm thu.",
   },
   {
     icon: ShieldCheck,
@@ -121,8 +121,8 @@ function Home() {
             <p className="eyebrow text-ink-foreground/85">SƠN GIẢ ĐÁ · TP.HCM</p>
             <h1 className="mt-5 max-w-[760px]">Sơn giả đá cho biệt thự và nhà phố</h1>
             <p className="mt-6 max-w-xl text-lg text-ink-foreground/85">
-              Tôi nhận khảo sát, phun mẫu tại nhà để anh/chị duyệt trước khi làm. Giá từ 400.000 đến
-              600.000 đ/m², bảo hành 3 năm ghi trong hợp đồng.
+              Khảo sát tận nơi, phun mẫu thực tế tại công trình để khách hàng duyệt trước khi thi
+              công. Giá từ 400.000 đến 600.000 đ/m², bảo hành 3 năm ghi trong hợp đồng.
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
               <Button
@@ -185,7 +185,7 @@ function Home() {
         <SectionHeading
           eyebrow="Dịch vụ"
           title="Chúng tôi chỉ làm sơn giả đá"
-          lead="Granite, đá hạt hay cẩm thạch đều làm được. Thợ của tôi khảo sát, phun mẫu, anh/chị duyệt rồi mới thi công."
+          lead="Granite, đá hạt hay cẩm thạch đều thi công đúng quy trình. Đội ngũ khảo sát, phun mẫu thực tế và chỉ triển khai khi đã chốt mẫu."
         />
         <div className="mt-14 grid gap-x-6 gap-y-14 lg:grid-cols-12">
           {SERVICES.map((s) => (
@@ -278,7 +278,7 @@ function Home() {
         <div className="container-site section-space grid gap-10 lg:grid-cols-[minmax(0,4fr)_minmax(0,7fr)] lg:gap-20">
           <SectionHeading
             eyebrow="HỎI TRƯỚC KHI LÀM"
-            title="Chủ nhà hay hỏi tôi mấy câu này"
+            title="Những câu hỏi thường gặp trước khi thi công"
             lead={
               <>
                 Chưa thấy câu của bạn, nhắn Zalo {SITE.phoneDisplay} hoặc đọc{" "}
