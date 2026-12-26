@@ -91,31 +91,31 @@
 :root {
   --radius: 2px;
   --caption: oklch(0.5534016 0.0116075 58.0708);
-  /* Warm stone palette. Bronze is reserved for accents and interaction. */
+  /* Warm stone palette. Terracotta is reserved for brand accents and interaction. */
   --background: oklch(0.9798269 0.0045198 78.2983);
   --foreground: oklch(0.2161154 0.0061256 56.0434);
   --card: oklch(0.9798269 0.0045198 78.2983);
   --card-foreground: oklch(0.2161154 0.0061256 56.0434);
   --popover: oklch(0.9798269 0.0045198 78.2983);
   --popover-foreground: oklch(0.2161154 0.0061256 56.0434);
-  --primary: oklch(0.2161154 0.0061256 56.0434);
+  --primary: oklch(0.3811839 0.0997059 32.0166);
   --primary-foreground: oklch(1 0 89.8756);
-  --secondary: oklch(0.9480555 0.0107949 76.5974);
+  --secondary: oklch(0.9513174 0.0136252 78.2623);
   --secondary-foreground: oklch(0.2161154 0.0061256 56.0434);
-  --muted: oklch(0.9480555 0.0107949 76.5974);
+  --muted: oklch(0.9513174 0.0136252 78.2623);
   --muted-foreground: oklch(0.4444172 0.0095972 73.639);
-  --accent: oklch(0.9480555 0.0107949 76.5974);
+  --accent: oklch(0.9513174 0.0136252 78.2623);
   --accent-foreground: oklch(0.2161154 0.0061256 56.0434);
-  --bronze: oklch(0.5594522 0.0662111 75.6063);
-  --bronze-deep: oklch(0.5594522 0.0662111 75.6063);
-  --bronze-light: oklch(0.9798269 0.0045198 78.2983);
+  --bronze: oklch(0.3811839 0.0997059 32.0166);
+  --bronze-deep: oklch(0.3257461 0.0829627 33.1909);
+  --bronze-light: oklch(0.8495208 0.0387097 77.5862);
   --ink: oklch(0.2161154 0.0061256 56.0434);
   --ink-foreground: oklch(1 0 89.8756);
   --destructive: oklch(0.55 0.19 27.3);
   --destructive-foreground: oklch(0.9843 0.004 106.5);
   --border: oklch(0.9119756 0.0137669 78.259);
   --input: oklch(0.9119756 0.0137669 78.259);
-  --ring: oklch(0.5594522 0.0662111 75.6063);
+  --ring: oklch(0.3811839 0.0997059 32.0166);
 }
 
 @layer base {

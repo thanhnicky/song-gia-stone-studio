@@ -2,22 +2,22 @@ import { Link } from "@tanstack/react-router";
 import { Menu, Phone } from "lucide-react";
 import { useEffect, useState } from "react";
 
+import logoLight from "@/assets/songiada-logo-ngang-mau.png.asset.json";
+import logoDark from "@/assets/songiada-logo-ngang-nen-toi.png.asset.json";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { NAV, SILO_LINKS, SITE } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
-export function Logo({ className }: { className?: string }) {
+export function Logo({ className, dark = false }: { className?: string; dark?: boolean }) {
   return (
-    <span
-      className={cn(
-        "inline-flex items-baseline gap-[3px] font-sans text-[1.6rem] font-bold leading-none tracking-[-0.05em]",
-        className,
-      )}
-    >
-      songiada
-      <span aria-hidden="true" className="inline-block size-[5px] bg-current" />
-    </span>
+    <img
+      src={dark ? logoDark.url : logoLight.url}
+      alt="songiada.com"
+      width={1000}
+      height={200}
+      className={cn("block h-auto w-[180px] shrink-0 object-contain", className)}
+    />
   );
 }
 
@@ -44,7 +44,7 @@ export function Header() {
           <Logo />
         </Link>
         <nav aria-label="Menu chính" className="hidden xl:block">
-          <ul className="flex gap-6 text-[0.92rem]">
+          <ul className="flex gap-4 text-[0.92rem]">
             {NAV.map((item) => (
               <li key={item.to}>
                 <Link
@@ -62,7 +62,7 @@ export function Header() {
         <div className="flex items-center gap-3">
           <a
             href={SITE.phoneHref}
-            className="hidden items-center gap-2 text-sm font-medium whitespace-nowrap md:flex"
+            className="hidden items-center gap-2 text-sm font-medium whitespace-nowrap md:flex xl:hidden 2xl:flex"
           >
             <Phone aria-hidden="true" strokeWidth={1.25} className="size-4 text-bronze" />
             {SITE.phoneDisplay}

@@ -13,7 +13,7 @@ export function Footer() {
     <footer className="border-t border-ink-foreground/10 bg-ink text-[0.95rem] text-ink-foreground">
       <div className="container-site grid gap-12 pt-16 pb-10 md:grid-cols-2 lg:grid-cols-[4fr_3fr_3fr_4fr] lg:gap-10">
         <div>
-          <Logo />
+          <Logo dark className="w-[210px]" />
           <p className="mt-4 max-w-xs text-ink-foreground/70">
             Đơn vị thi công sơn giả đá songiada.com. Nhận thầu trực tiếp cho biệt thự, nhà phố và
             công trình thương mại.
