@@ -1,26 +1,26 @@
 /**
- * Ảnh minh họa (demo). Khi có ảnh công trình thật, thay file .asset.json tương ứng.
+ * Ảnh minh họa (demo). Khi có ảnh công trình thật, thay ảnh gốc trong public/images tương ứng.
  */
-import ctBietThuTruoc from "@/assets/ct-biet-thu-truoc.webp.asset.json";
-import ctBietThu from "@/assets/ct-biet-thu.webp.asset.json";
-import ctCafe from "@/assets/ct-cafe.webp.asset.json";
-import ctCong from "@/assets/ct-cong.webp.asset.json";
-import ctNhaPho from "@/assets/ct-nha-pho.webp.asset.json";
-import ctSanh from "@/assets/ct-sanh.webp.asset.json";
-import ctShowroom from "@/assets/ct-showroom.webp.asset.json";
-import heroMobile from "@/assets/hero-mobile.webp.asset.json";
-import hero from "@/assets/hero.webp.asset.json";
-import mauCamThach from "@/assets/mau-cam-thach.webp.asset.json";
-import mauDaHat from "@/assets/mau-da-hat.webp.asset.json";
-import mauGranite from "@/assets/mau-granite.webp.asset.json";
-import mauTerrazzo from "@/assets/mau-terrazzo.webp.asset.json";
-import soSanh from "@/assets/so-sanh.webp.asset.json";
-import thoThiCong from "@/assets/tho-thi-cong.webp.asset.json";
+const ctBietThuTruoc = "/images/ct-biet-thu-truoc.webp";
+const ctBietThu = "/images/ct-biet-thu.webp";
+const ctCafe = "/images/ct-cafe.webp";
+const ctCong = "/images/ct-cong.webp";
+const ctNhaPho = "/images/ct-nha-pho.webp";
+const ctSanh = "/images/ct-sanh.webp";
+const ctShowroom = "/images/ct-showroom.webp";
+const heroMobile = "/images/hero-mobile.webp";
+const hero = "/images/hero.webp";
+const mauCamThach = "/images/mau-cam-thach.webp";
+const mauDaHat = "/images/mau-da-hat.webp";
+const mauGranite = "/images/mau-granite.webp";
+const mauTerrazzo = "/images/mau-terrazzo.webp";
+const soSanh = "/images/so-sanh.webp";
+const thoThiCong = "/images/tho-thi-cong.webp";
 
 export type Img = { src: string; alt: string; w: number; h: number };
 
-const img = (asset: { url: string }, alt: string, w: number, h: number): Img => ({
-  src: asset.url,
+const img = (src: string, alt: string, w: number, h: number): Img => ({
+  src,
   alt,
   w,
   h,

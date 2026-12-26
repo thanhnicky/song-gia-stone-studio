@@ -2,8 +2,6 @@ import { Link } from "@tanstack/react-router";
 import { Menu, Phone } from "lucide-react";
 import { useEffect, useState } from "react";
 
-import logoLight from "@/assets/songiada-logo-ngang-mau.png.asset.json";
-import logoDark from "@/assets/songiada-logo-ngang-nen-toi.png.asset.json";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { NAV, SILO_LINKS, SITE } from "@/lib/site";
@@ -12,7 +10,7 @@ import { cn } from "@/lib/utils";
 export function Logo({ className, dark = false }: { className?: string; dark?: boolean }) {
   return (
     <img
-      src={dark ? logoDark.url : logoLight.url}
+      src={dark ? "/images/songiada-logo-ngang-nen-toi.png" : "/images/songiada-logo-ngang-mau.png"}
       alt="songiada.com"
       width={1000}
       height={200}
