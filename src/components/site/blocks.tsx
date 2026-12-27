@@ -135,9 +135,6 @@ export function PageHero({
             <p className="eyebrow">{eyebrow}</p>
             <h1 className="mt-5">{title}</h1>
             <p className="mt-6 text-lg leading-relaxed">{answer}</p>
-            <p className="mt-4 text-sm text-muted-foreground">
-              Cập nhật <time dateTime={SITE.updatedISO}>{SITE.updatedLabel}</time>
-            </p>
             {children ? <div className="mt-8 flex flex-wrap gap-3">{children}</div> : null}
           </div>
           {img ? (

@@ -28,7 +28,6 @@ function Knowledge() {
       <div className="container-site pt-8 pb-20">
         <Breadcrumbs crumbs={CRUMBS} />
         <h1 className="mt-12">Kiến thức sơn giả đá</h1>
-        <p className="mt-4 text-sm text-muted-foreground">Cập nhật {SITE.updatedLabel}</p>
         {lead ? (
           <Link
             to="/kien-thuc/$slug"

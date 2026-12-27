@@ -31,7 +31,6 @@ export const Route = createFileRoute("/kien-thuc/$slug")({
               "@type": "Article",
               headline: a.title,
               description: a.answer,
-              dateModified: SITE.updatedISO,
               author: { "@type": "Organization", name: SITE.name },
               publisher: { "@type": "Organization", name: SITE.name },
               mainEntityOfPage: `${SITE.url}/kien-thuc/${a.slug}`,
@@ -62,9 +61,6 @@ function ArticlePage() {
           <p className="eyebrow">{a.question}</p>
           <h1 className="mt-4">{a.title}</h1>
           <p className="mt-6 text-xl leading-relaxed">{a.answer}</p>
-          <p className="mt-4 text-sm text-muted-foreground">
-            Cập nhật <time dateTime={SITE.updatedISO}>{SITE.updatedLabel}</time>
-          </p>
         </header>
         <img
           src={a.image.src}

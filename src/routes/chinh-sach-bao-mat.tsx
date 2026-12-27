@@ -24,7 +24,6 @@ function Privacy() {
       <Breadcrumbs crumbs={CRUMBS} />
       <div className="mt-12 max-w-2xl space-y-5">
         <h1>Chính sách bảo mật</h1>
-        <p className="text-sm text-muted-foreground">Cập nhật {SITE.updatedLabel}</p>
         <h2 className="pt-4 text-2xl">Thông tin được thu thập</h2>
         <p>
           Họ tên, số điện thoại, loại công trình, diện tích và nội dung bạn tự điền vào biểu mẫu báo

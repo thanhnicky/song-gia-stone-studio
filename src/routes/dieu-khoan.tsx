@@ -24,7 +24,6 @@ function Terms() {
       <Breadcrumbs crumbs={CRUMBS} />
       <div className="mt-12 max-w-2xl space-y-5">
         <h1>Điều khoản sử dụng</h1>
-        <p className="text-sm text-muted-foreground">Cập nhật {SITE.updatedLabel}</p>
         <h2 className="pt-4 text-2xl">Đơn giá và ước tính</h2>
         <p>
           Đơn giá và kết quả công cụ tính trên trang chỉ để dự trù. Giá thi công chính thức là giá
