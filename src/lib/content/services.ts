@@ -24,10 +24,10 @@ export const SUB_PAGES: Record<SiloPath, SubPage> = {
   "/son-gia-da-hoa-cuong": {
     path: "/son-gia-da-hoa-cuong",
     crumb: "Hoa cương (Granite)",
-    title: "Thi công sơn giả đá hoa cương (Granite) chuyên nghiệp tại TP.HCM | songiada.com",
+    title: "Thi Công Sơn Đá Hoa Cương (Granite) TPHCM | Bền Đẹp Như Đá Thật",
     description:
-      "Sơn giả đá hoa cương cho nhà phố, biệt thự và cột. Giá tham khảo 450.000 đến 550.000 đ/m², duyệt mẫu thật tại công trình, bảo hành 3 năm bằng hợp đồng.",
-    h1: "Sơn giả đá hoa cương (Granite)",
+      "Chuyên thi công sơn giả đá hoa cương Granite hạt tự nhiên tại TPHCM. Bề mặt cứng cáp, kháng UV, nhẹ bằng 1/10 đá thật. Báo giá trọn gói, mang mẫu tận nơi.",
+    h1: "Dịch Vụ Thi Công Sơn Đá Hoa Cương (Granite) Cao Cấp Tại TP.HCM",
     answer:
       "Sơn giả đá hoa cương mô phỏng đốm hạt granite trên bề mặt liền mảng với độ chân thực cao. songiada.com thi công chuyên nghiệp tại TP.HCM cho nhà phố, biệt thự và cột, giá tham khảo 450.000 đến 550.000 đ/m². Chốt màu hạt, độ lì và cỡ joint trên mẫu thật tại công trình trước khi phun. Cam kết đúng mẫu đã duyệt.",
     hero: IMG.nhaPho,
@@ -91,10 +91,10 @@ export const SUB_PAGES: Record<SiloPath, SubPage> = {
   "/son-cot-gia-da": {
     path: "/son-cot-gia-da",
     crumb: "Sơn cột giả đá",
-    title: "Sơn cột giả đá tròn, vuông và trụ cổng tại TP.HCM | songiada.com",
+    title: "Thi Công Sơn Cột Giả Đá Tròn Vuông TPHCM | Không Mí Nối",
     description:
-      "Thi công sơn cột giả đá cho cột tròn, cột vuông, đầu cột và trụ cổng. Báo theo mét dài hoặc trọn gói đầu cột, bảo hành 3 năm bằng hợp đồng.",
-    h1: "Sơn cột giả đá",
+      "Đơn vị chuyên sơn cột giả đá tròn, cột vuông, trụ cổng và phào chỉ tại TPHCM. Kỹ thuật xử lý vân liền mạch không lộ mí nối, phủ bóng kháng nước. Tư vấn & báo giá chi tiết.",
+    h1: "Thi Công Sơn Cột Giả Đá Tròn, Cột Vuông & Phào Chỉ Tại TP.HCM",
     answer:
       "Sơn cột giả đá tạo bề mặt đá liền trên cột tròn, cột vuông, đầu cột và trụ cổng mà không phải cắt ghép đá tấm. songiada.com đo chiều cao, chu vi và chi tiết đầu cột để báo theo mét dài hoặc trọn gói đầu cột. Mẫu được duyệt tại công trình, bảo hành 3 năm bằng hợp đồng.",
     hero: IMG.cong,
@@ -155,10 +155,10 @@ export const SUB_PAGES: Record<SiloPath, SubPage> = {
   "/son-gia-da-mat-tien": {
     path: "/son-gia-da-mat-tien",
     crumb: "Mặt tiền",
-    title: "Sơn giả đá mặt tiền nhà phố, biệt thự tại TP.HCM | songiada.com",
+    title: "Thi Công Sơn Giả Đá Mặt Tiền Nhà Phố TPHCM | Chống Thấm, Nhẹ An Toàn",
     description:
-      "Thi công sơn giả đá mặt tiền chuyên nghiệp tại TP.HCM, 400.000 đến 600.000 đ/m². Chịu nắng mưa, nhẹ, an toàn, bảo hành 3 năm bằng hợp đồng.",
-    h1: "Sơn giả đá mặt tiền nhà phố, biệt thự",
+      "Giải pháp sơn giả đá mặt tiền nhà phố thay thế đá ốp nặng tại TPHCM. An toàn cho nhà cao tầng, chống nứt chân chim, thi công gọn gàng cả trong hẻm. Nhận bảng giá mới nhất.",
+    h1: "Dịch Vụ Thi Công Sơn Giả Đá Mặt Tiền Nhà Phố & Shophouse Tại TP.HCM",
     answer:
       "Sơn giả đá mặt tiền là giải pháp hoàn thiện tường ngoài, cột và gờ chỉ cho nhà phố, biệt thự với vẻ đẹp như ốp đá khối nhưng nhẹ hơn 95%. Giá từ 400.000 đến 600.000 đ/m², không gia cố kết cấu, phù hợp cả nhà xây mới lẫn nhà cải tạo tại TP.HCM. Đã bàn giao 150+ công trình.",
     hero: IMG.nhaPho,
@@ -221,10 +221,10 @@ export const SUB_PAGES: Record<SiloPath, SubPage> = {
   "/son-gia-da-biet-thu": {
     path: "/son-gia-da-biet-thu",
     crumb: "Biệt thự",
-    title: "Sơn giả đá biệt thự tân cổ điển và hiện đại tại TP.HCM | songiada.com",
+    title: "Thi Công Sơn Giả Đá Biệt Thự Trọn Gói TPHCM | Phối Màu Kiến Trúc",
     description:
-      "Thầu trọn gói sơn giả đá biệt thự: chia joint theo kiến trúc, duyệt mẫu thật tại công trình, bảo hành 3 năm bằng hợp đồng. Giá 400.000 đến 600.000 đ/m².",
-    h1: "Sơn giả đá biệt thự tân cổ điển và hiện đại",
+      "Dịch vụ thi công sơn đá biệt thự trọn gói (mặt tiền, cột sảnh, tường rào) tại TPHCM. Làm việc trực tiếp với KTS, cung cấp bảng mẫu thực tế tại công trình, bảo hành 3 năm.",
+    h1: "Thi Công Sơn Đá & Sơn Giả Đá Biệt Thự Trọn Gói Chuyên Nghiệp",
     answer:
       "songiada.com nhận thầu trọn gói sơn giả đá biệt thự, có hợp đồng rõ ràng và bảo hành 3 năm. Sơn dùng cho tường bao, cột, phào chỉ, sảnh và cổng để toàn bộ ngôi nhà có chung một chất đá liền mạch từ cổng vào nhà. Giá thi công 400.000 đến 600.000 đ/m², mẫu được duyệt ngoài nắng trước khi làm đại trà, cam kết đúng mẫu đã duyệt.",
     hero: IMG.bietThu,
@@ -284,10 +284,10 @@ export const SUB_PAGES: Record<SiloPath, SubPage> = {
   "/son-gia-da-cam-thach": {
     path: "/son-gia-da-cam-thach",
     crumb: "Cẩm thạch",
-    title: "Sơn giả đá cẩm thạch vẽ vân tay | songiada.com",
+    title: "Thi Công Sơn Giả Đá Cẩm Thạch (Marble) Vân Mây TPHCM | Chuẩn Thẩm Mỹ",
     description:
-      "Sơn giả đá cẩm thạch: vân vẽ tay theo mẫu, đối xứng được, liền mảng lớn. Thi công tại TP.HCM, 500.000 đến 600.000 đ/m².",
-    h1: "Sơn giả đá cẩm thạch",
+      "Thi công sơn giả đá cẩm thạch Marble bóng/mờ mịn cho sảnh, vách tivi, trần vòm & biệt thự tân cổ điển tại TPHCM. Thợ tay nghề cao, vẽ vân thủ công sắc nét, bảo hành 3 năm.",
+    h1: "Dịch Vụ Thi Công Sơn Giả Đá Cẩm Thạch (Marble) Vân Mây Nghệ Thuật",
     answer:
       "Sơn giả đá cẩm thạch là kỹ thuật vẽ vân tay nhiều lớp rồi phủ bóng, tái hiện đá marble trên tường, cột, quầy lễ tân. Mảng lớn liền mạch, không chia tấm, giá 500.000 đến 600.000 đ/m² tùy độ phức tạp của vân.",
     hero: IMG.sanh,
@@ -337,10 +337,10 @@ export const SUB_PAGES: Record<SiloPath, SubPage> = {
   "/son-gia-da-hat": {
     path: "/son-gia-da-hat",
     crumb: "Đá hạt",
-    title: "Sơn giả đá hạt ngoại thất và nội thất | songiada.com",
+    title: "Thi Công Sơn Đá Hạt Tự Nhiên (Sơn Đá Gai) Ngoại Thất TPHCM",
     description:
-      "Sơn đá hạt phun cho tường, cột, cổng: bền màu, che khuyết điểm tốt. Thi công 400.000 đến 480.000 đ/m², bảo hành 3 năm.",
-    h1: "Sơn giả đá hạt",
+      "Nhận thi công sơn đá hạt tự nhiên (sơn giả đá hạt, đá gai sần) cho mảng tường lớn, hàng rào, chân tường tại TPHCM. Bền màu ngoài trời, tối ưu chi phí. Khảo sát miễn phí.",
+    h1: "Thi Công Sơn Đá Hạt Tự Nhiên Chống Thấm, Chống Rêu Mốc Tại TP.HCM",
     answer:
       "Sơn giả đá hạt là hỗn hợp hạt đá tự nhiên hoặc hạt màu trong nhựa acrylic, phun thành lớp sần nhìn như đá granite, sa thạch. Loại này che khuyết điểm tốt, bền ngoài trời, giá thi công 400.000 đến 480.000 đ/m².",
     hero: IMG.cong,

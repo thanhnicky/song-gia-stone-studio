@@ -139,6 +139,53 @@ export function SubServicePage({ path }: { path: SiloPath }) {
         </div>
       </section>
 
+      {(path === "/son-cot-gia-da" || path === "/son-gia-da-mat-tien" || path === "/son-gia-da-biet-thu") && (
+        <section className="border-t bg-secondary">
+          <div className="container-site section-space">
+            <h2>Các hệ sơn khuyên dùng</h2>
+            <p className="mt-4 text-muted-foreground">
+              {path === "/son-cot-gia-da" && "Chọn hệ sơn phù hợp với kiến trúc của ngôi nhà"}
+              {path === "/son-gia-da-mat-tien" && "Chọn hệ sôn chịu nắng tốt cho mặt tiền"}
+              {path === "/son-gia-da-biet-thu" && "Chọn hệ sơn theo phong cách kiến trúc"}
+            </p>
+            <ul className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {(path === "/son-cot-gia-da" || path === "/son-gia-da-biet-thu") && (
+                <li className="border-t pt-4">
+                  <Link to="/son-gia-da-cam-thach" className="group block">
+                    <h3 className="text-lg font-semibold group-hover:text-bronze-deep transition-colors">
+                      Sơn giả đá cẩm thạch (Marble)
+                    </h3>
+                    <p className="mt-2 text-sm text-muted-foreground">
+                      {path === "/son-cot-gia-da" ? "Cho biệt thự tân cổ điển, sảnh, vách điểm nhấn" : "Cho sảnh, vách điểm nhấn, trần vòm"}
+                    </p>
+                  </Link>
+                </li>
+              )}
+              <li className="border-t pt-4">
+                <Link to="/son-gia-da-hoa-cuong" className="group block">
+                  <h3 className="text-lg font-semibold group-hover:text-bronze-deep transition-colors">
+                    Sơn giả đá hoa cương (Granite)
+                  </h3>
+                  <p className="mt-2 text-sm text-muted-foreground">
+                    {path === "/son-cot-gia-da" ? "Cho nhà hiện đại, mặt tiền, tường rào" : "Chịu nắng tốt, độ chân thực cao"}
+                  </p>
+                </Link>
+              </li>
+              <li className="border-t pt-4">
+                <Link to="/son-gia-da-hat" className="group block">
+                  <h3 className="text-lg font-semibold group-hover:text-bronze-deep transition-colors">
+                    Sơn giả đá hạt tự nhiên
+                  </h3>
+                  <p className="mt-2 text-sm text-muted-foreground">
+                    {path === "/son-cot-gia-da" ? "Giá tiết kiệm, bền màu ngoài trời" : "Bền màu, tối ưu chi phí"}
+                  </p>
+                </Link>
+              </li>
+            </ul>
+          </div>
+        </section>
+      )}
+
       <section className="border-t">
         <div className="container-site section-space grid gap-10 lg:grid-cols-[minmax(0,4fr)_minmax(0,7fr)] lg:gap-20">
           <h2>Hỏi đáp</h2>
