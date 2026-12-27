@@ -8,12 +8,12 @@ export const SITE = {
   phoneE164: "+84939996687",
   zaloHref: "https://zalo.me/0939996687",
   /** null = chưa có dữ liệu thật, không đưa vào schema. */
-  address: "Hẻm 140 đường Tô Ký 6, xã Đông Thạnh, TP.HCM" as string | null,
+  address: "Tổ 140 đường Tô Ký 6, xã Đông Thạnh, TP.HCM" as string | null,
   email: null as string | null,
-  addressNote: "Hẻm 140 đường Tô Ký 6, xã Đông Thạnh, TP.HCM",
+  addressNote: "Tổ 140 đường Tô Ký 6, xã Đông Thạnh, TP.HCM",
   hoursNote: "Thứ Hai đến Thứ Bảy, 8:00 đến 17:30",
   area: "TP.HCM và các tỉnh lân cận",
-  mapSrc: `https://maps.google.com/maps?q=${encodeURIComponent("Hẻm 140 đường Tô Ký 6, xã Đông Thạnh, TP.HCM")}&hl=vi&z=15&output=embed`,
+  mapSrc: `https://maps.google.com/maps?q=${encodeURIComponent("Tổ 140 đường Tô Ký 6, xã Đông Thạnh, TP.HCM")}&hl=vi&z=15&output=embed`,
 } as const;
 
 export const STATS = [
