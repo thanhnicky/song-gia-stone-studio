@@ -15,8 +15,8 @@ export function Footer() {
         <div>
           <Logo dark className="w-[210px]" />
           <p className="mt-4 max-w-xs text-ink-foreground/70">
-            songiada.com nhận sơn giả đá cho biệt thự, nhà phố và công trình thương mại. Làm trực
-            tiếp, không qua trung gian.
+            songiada.com nhận sơn giả đá cho biệt thự, nhà phố và công trình thương mại với đội ngũ
+            chuyên nghiệp.
           </p>
           <address className="mt-5 space-y-1 not-italic">
             {SITE.address ? <p>{SITE.address}</p> : <p>Khu vực thi công: {SITE.area}</p>}

@@ -29,7 +29,7 @@ const CRITERIA = [
     "Báo giá tách lớp",
     "Có lót, nền, lớp đá, phủ, giàn giáo. Một con số trọn gói mơ hồ dễ phát sinh.",
   ],
-  ["Thợ của chính đơn vị", "Hỏi ai trực tiếp phun, vẽ vân, và ai chịu trách nhiệm tại công trình."],
+  ["Đội ngũ chuyên môn ổn định", "Đội ngũ làm nghề sơn giả đá chuyên nghiệp, am hiểu kỹ thuật và quy trình."],
   ["Bảo hành bằng văn bản", "Ghi rõ thời hạn, lỗi được bảo hành và thời gian có mặt xử lý."],
 ];
 
@@ -69,7 +69,7 @@ function About() {
 
       <section className="bg-secondary">
         <div className="container-site section-space grid gap-10 lg:grid-cols-12">
-          <h2 className="lg:col-span-4">Thi công trực tiếp, có người phụ trách</h2>
+          <h2 className="lg:col-span-4">Có người phụ trách tại công trình</h2>
           <p className="text-lg lg:col-span-7 lg:col-start-6">
             Công trình được khảo sát, phun mẫu và chốt phương án trước khi làm đại trà. Khi nghiệm
             thu, chủ nhà đối chiếu bề mặt với mẫu đã duyệt và nhận hợp đồng bảo hành 3 năm.

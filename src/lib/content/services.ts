@@ -129,7 +129,7 @@ export const SUB_PAGES: Record<SiloPath, SubPage> = {
       },
     ],
     priceNote:
-      "Cột tính theo mét dài hoặc trọn gói đầu cột sau khảo sát. Không áp trực tiếp giá tường theo m² cho mọi hình dáng cột.",
+      "Cột tính theo mét dài hoặc trọn gói đầu cột sau khảo sát. Không áp giá tường theo m² cho mọi hình dáng cột.",
     priceFactors: [
       "Chiều cao và chu vi cột",
       "Cột tròn, vuông và số lượng",
@@ -223,7 +223,7 @@ export const SUB_PAGES: Record<SiloPath, SubPage> = {
     crumb: "Biệt thự",
     title: "Thi Công Sơn Giả Đá Biệt Thự Trọn Gói TPHCM | Phối Màu Kiến Trúc",
     description:
-      "Dịch vụ thi công sơn đá biệt thự trọn gói (mặt tiền, cột sảnh, tường rào) tại TPHCM. Làm việc trực tiếp với KTS, cung cấp bảng mẫu thực tế tại công trình, bảo hành 3 năm.",
+      "Dịch vụ thi công sơn đá biệt thự trọn gói (mặt tiền, cột sảnh, tường rào) tại TPHCM. Làm việc với KTS, cung cấp bảng mẫu thực tế tại công trình, bảo hành 3 năm.",
     h1: "Thi Công Sơn Đá & Sơn Giả Đá Biệt Thự Trọn Gói Chuyên Nghiệp",
     answer:
       "songiada.com nhận thầu trọn gói sơn giả đá biệt thự, có hợp đồng rõ ràng và bảo hành 3 năm. Sơn dùng cho tường bao, cột, phào chỉ, sảnh và cổng để toàn bộ ngôi nhà có chung một chất đá liền mạch từ cổng vào nhà. Giá thi công 400.000 đến 600.000 đ/m², mẫu được duyệt ngoài nắng trước khi làm đại trà, cam kết đúng mẫu đã duyệt.",
