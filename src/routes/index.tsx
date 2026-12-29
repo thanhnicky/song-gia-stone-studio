@@ -129,7 +129,9 @@ function Home() {
                 size="lg"
                 className="bg-primary text-primary-foreground hover:bg-bronze-deep"
               >
-                <a href="#bao-gia-form">Nhận báo giá miễn phí</a>
+                <a href={SITE.zaloHref} target="_blank" rel="noreferrer">
+                  Nhận báo giá qua Zalo
+                </a>
               </Button>
               <Button asChild size="lg" variant="line-light">
                 <Link to="/cong-trinh">Xem 150+ công trình đã làm</Link>

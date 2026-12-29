@@ -1,35 +1,25 @@
 import { SITE } from "@/lib/site";
 
-import { QuoteForm } from "./QuoteForm";
-
-export function CtaBand({
-  title = "Báo giá trong 24 giờ",
-  full = false,
-}: {
-  title?: string;
-  full?: boolean;
-}) {
+export function CtaBand({ title }: { title?: string }) {
   return (
-    <section id="bao-gia-form" className="bg-ink text-ink-foreground">
-      <div className="container-site section-space grid gap-12 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-20">
-        <div>
-          <p className="eyebrow text-bronze-light">GỬI ẢNH, NHẬN BÁO GIÁ</p>
-          <h2 className="mt-4">{title}</h2>
-          <p className="mt-5 max-w-md text-ink-foreground/75">
-            Để lại tên, số điện thoại và loại công trình. Gửi kèm ảnh tường và kích thước qua Zalo
-            để nhận báo giá nhanh hơn.
-          </p>
-          <a
-            href={SITE.phoneHref}
-            className="mt-8 inline-block font-sans font-semibold text-4xl text-bronze-light hover:text-ink-foreground"
-          >
-            {SITE.phoneDisplay}
-          </a>
-          <p className="mt-2 text-sm text-ink-foreground/60">{SITE.hoursNote}</p>
-        </div>
-        <div className="[&_button[type=submit]]:bg-primary [&_button[type=submit]]:text-primary-foreground [&_button[type=submit]]:border [&_button[type=submit]]:border-ink-foreground/30 [&_button[type=submit]]:hover:bg-bronze">
-          <QuoteForm dark full={full} />
-        </div>
+    <section className="bg-ink text-ink-foreground">
+      <div className="container-site section-space text-center">
+        <p className="eyebrow text-bronze-light">GỬI ẢNH, NHẬN BÁO GIÁ</p>
+        <h2 className="mt-4">{title || "Nhận báo giá qua Zalo"}</h2>
+        <p className="mt-5 max-w-md mx-auto text-ink-foreground/75">
+          Gửi ảnh tường và kích thước qua Zalo để nhận báo giá nhanh và chính xác.
+        </p>
+        <a
+          href={SITE.zaloHref}
+          target="_blank"
+          rel="noreferrer"
+          className="mt-8 inline-block bg-primary text-primary-foreground hover:bg-bronze-deep px-8 py-3 rounded-md font-semibold"
+        >
+          Nhận báo giá qua Zalo
+        </a>
+        <p className="mt-4 text-sm text-ink-foreground/60">
+          Zalo {SITE.phoneDisplay} · {SITE.hoursNote}
+        </p>
       </div>
     </section>
   );

@@ -155,7 +155,7 @@ export function QuoteButtons({ light = false }: { light?: boolean }) {
   return (
     <>
       <Button asChild size="lg">
-        <a href="#bao-gia-form">Nhận báo giá</a>
+        <a href={SITE.zaloHref} target="_blank" rel="noreferrer">Nhận báo giá qua Zalo</a>
       </Button>
       <Button asChild size="lg" variant={light ? "line-light" : "line"}>
         <a href={SITE.phoneHref}>Gọi {SITE.phoneDisplay}</a>

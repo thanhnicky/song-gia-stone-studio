@@ -75,7 +75,7 @@ export function Header() {
             {SITE.phoneDisplay}
           </a>
           <Button asChild className="hidden h-12 px-5 sm:inline-flex">
-            <Link to="/lien-he">Nhận báo giá</Link>
+            <a href={SITE.zaloHref} target="_blank" rel="noreferrer">Nhận báo giá qua Zalo</a>
           </Button>
           <Sheet open={open} onOpenChange={setOpen}>
             <SheetTrigger asChild>
@@ -135,9 +135,9 @@ export function Header() {
               </nav>
               <div className="mt-auto grid gap-3 pt-6">
                 <Button asChild size="lg">
-                  <Link to="/lien-he" onClick={() => setOpen(false)}>
-                    Nhận báo giá
-                  </Link>
+                  <a href={SITE.zaloHref} target="_blank" rel="noreferrer" onClick={() => setOpen(false)}>
+                    Nhận báo giá qua Zalo
+                  </a>
                 </Button>
                 <Button asChild size="lg" variant="line">
                   <a href={SITE.phoneHref}>Gọi {SITE.phoneDisplay}</a>
