@@ -10,10 +10,9 @@ import {
 } from "@/components/site/blocks";
 import { StoneEvidence } from "@/components/site/StoneEvidence";
 import { CtaBand } from "@/components/site/CtaBand";
-import { Button } from "@/components/ui/button";
 import { HOME_FAQS } from "@/lib/content/faqs";
 import { PROJECTS } from "@/lib/content/projects";
-import { SERVICE_ITEMS, STONE_SAMPLES } from "@/lib/content/services";
+import { SERVICE_ITEMS } from "@/lib/content/services";
 import { IMG } from "@/lib/images";
 import { faqLd, localBusinessLd, pageHead, serviceLd } from "@/lib/seo";
 import { SITE, STATS } from "@/lib/site";
@@ -116,46 +115,13 @@ function Home() {
           />
         </picture>
         <div className="absolute inset-0 -z-10 bg-linear-to-t from-ink/90 via-ink/45 to-ink/15" />
-        <div className="container-site grid gap-10 pt-28 pb-24 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end lg:pb-20">
+        <div className="container-site pb-24 pt-28 lg:pb-20">
           <div className="max-w-3xl">
             <p className="eyebrow text-ink-foreground/85">Nhà thầu thi công sơn giả đá TP.HCM</p>
             <h1 className="mt-5 max-w-[760px]">Nhà thầu thi công sơn giả đá TP.HCM - Đơn vị thi công sơn đá chuyên nghiệp</h1>
             <p className="mt-6 max-w-xl text-lg text-ink-foreground/85">
               Duyệt mẫu thật tại công trình trước khi thi công • Giá 400.000 đến 600.000 đ/m² • Bảo hành 3 năm bằng hợp đồng • Đã bàn giao 150+ công trình tại TP.HCM.
             </p>
-            <div className="mt-9 flex flex-wrap gap-3">
-              <Button
-                asChild
-                size="lg"
-                className="bg-primary text-primary-foreground hover:bg-bronze-deep"
-              >
-                <a href={SITE.zaloHref} target="_blank" rel="noreferrer">
-                  Nhận báo giá qua Zalo
-                </a>
-              </Button>
-              <Button asChild size="lg" variant="line-light">
-                <Link to="/cong-trinh">Xem 150+ công trình đã làm</Link>
-              </Button>
-            </div>
-          </div>
-          <div className="hidden lg:block">
-            <p className="text-xs tracking-[0.15em] text-ink-foreground/70 uppercase">Bảng mẫu</p>
-            <ul className="mt-3 flex gap-2">
-              {STONE_SAMPLES.map((s) => (
-                <li key={s.name}>
-                  <Link to={s.to} className="group block w-20">
-                    <span className="block aspect-4/5 overflow-hidden rounded-none">
-                      <img
-                        src={s.img.src}
-                        alt=""
-                        className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
-                      />
-                    </span>
-                    <span className="mt-2 block text-xs leading-tight">{s.name}</span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
           </div>
         </div>
       </section>
