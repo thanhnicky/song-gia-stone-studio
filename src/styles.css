@@ -398,10 +398,10 @@ main a.group > span.underline::after {
   content: " ↗";
 }
 footer :is(p, address, nav a) {
-  color: var(--bronze-light);
+  color: var(--muted-foreground);
 }
 footer .eyebrow {
-  color: var(--ink-foreground);
+  color: var(--bronze-deep);
 }
 .site-header {
   transition:
@@ -417,7 +417,7 @@ footer .eyebrow {
   border-bottom-color: var(--primary);
 }
 .site-header[data-scrolled="true"] nav a[aria-current="page"] {
-  background: var(--background);
+  background: var(--secondary);
   border-radius: 6px;
   padding-inline: 8px;
 }

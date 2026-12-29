@@ -6,22 +6,22 @@ import { SILO_LINKS, SITE } from "@/lib/site";
 
 import { Logo } from "./Header";
 
-const linkClass = "text-ink-foreground/75 hover:text-ink-foreground";
+const linkClass = "text-foreground/75 hover:text-foreground";
 
 export function Footer() {
   return (
-    <footer className="border-t border-ink-foreground/10 bg-ink text-[0.95rem] text-ink-foreground">
+    <footer className="border-t border-border bg-secondary text-[0.95rem] text-foreground">
       <div className="container-site grid gap-12 pt-16 pb-10 md:grid-cols-2 lg:grid-cols-[4fr_3fr_3fr_4fr] lg:gap-10">
         <div>
-          <Logo dark className="w-[210px]" />
-          <p className="mt-4 max-w-xs text-ink-foreground/70">
+          <Logo className="w-[210px]" />
+          <p className="mt-4 max-w-xs text-foreground/70">
             songiada.com nhận sơn giả đá cho biệt thự, nhà phố và công trình thương mại với đội ngũ
             chuyên nghiệp.
           </p>
           <address className="mt-5 space-y-1 not-italic">
             {SITE.address ? <p>{SITE.address}</p> : <p>Khu vực thi công: {SITE.area}</p>}
             <p>
-              <a href={SITE.phoneHref} className="text-bronze-light">
+              <a href={SITE.phoneHref} className="text-bronze-deep">
                 {SITE.phoneDisplay}
               </a>
             </p>
@@ -35,7 +35,7 @@ export function Footer() {
           </address>
         </div>
         <nav aria-label="Dịch vụ sơn giả đá">
-          <p className="eyebrow text-bronze-light">Sơn giả đá</p>
+          <p className="eyebrow text-bronze-deep">Sơn giả đá</p>
           <ul className="mt-4 space-y-2.5">
             <li>
               <Link to="/thi-cong-son-gia-da" className={linkClass}>
@@ -52,7 +52,7 @@ export function Footer() {
           </ul>
         </nav>
         <nav aria-label="Kiến thức">
-          <p className="eyebrow text-bronze-light">Kiến thức</p>
+          <p className="eyebrow text-bronze-deep">Kiến thức</p>
           <ul className="mt-4 space-y-2.5">
             {ARTICLES.slice(0, 5).map((a) => (
               <li key={a.slug}>
@@ -69,7 +69,7 @@ export function Footer() {
           </ul>
         </nav>
         <div>
-          <p className="eyebrow text-bronze-light">Giờ làm việc</p>
+          <p className="eyebrow text-bronze-deep">Giờ làm việc</p>
           <p className="mt-4">{SITE.hoursNote}</p>
           <p className="mt-2">
             <a href={SITE.zaloHref} target="_blank" rel="noreferrer" className={linkClass}>
@@ -85,21 +85,21 @@ export function Footer() {
           />
         </div>
       </div>
-      <div className="container-site flex flex-wrap items-center justify-between gap-3 border-t border-ink-foreground/10 py-6 text-sm text-ink-foreground/60">
+      <div className="container-site flex flex-wrap items-center justify-between gap-3 border-t border-border py-6 text-sm text-foreground/60">
         <p>© {SITE.name}</p>
         <ul className="flex flex-wrap gap-5">
           <li>
-            <Link to="/chinh-sach-bao-mat" className="hover:text-ink-foreground">
+            <Link to="/chinh-sach-bao-mat" className="hover:text-foreground">
               Chính sách bảo mật
             </Link>
           </li>
           <li>
-            <Link to="/dieu-khoan" className="hover:text-ink-foreground">
+            <Link to="/dieu-khoan" className="hover:text-foreground">
               Điều khoản
             </Link>
           </li>
           <li>
-            <Link to="/so-do-trang" className="hover:text-ink-foreground">
+            <Link to="/so-do-trang" className="hover:text-foreground">
               Sơ đồ trang
             </Link>
           </li>

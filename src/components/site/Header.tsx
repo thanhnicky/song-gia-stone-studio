@@ -35,12 +35,12 @@ export function Header() {
       data-scrolled={scrolled}
       className={cn(
         "site-header sticky top-0 z-40 border-b",
-        scrolled ? "bg-ink text-ink-foreground" : "border-transparent bg-background",
+        scrolled ? "bg-background/95 text-foreground backdrop-blur-sm" : "border-transparent bg-background",
       )}
     >
       <div className="container-site flex h-18 max-w-[1280px] items-center justify-between gap-6">
         <Link to="/" aria-label="songiada.com, về trang chủ" className="shrink-0 py-3 pr-4">
-          <Logo dark={scrolled} />
+          <Logo />
         </Link>
         <nav aria-label="Menu chính" className="hidden xl:block">
           <ul className="flex gap-4 text-[0.92rem]">
@@ -51,9 +51,7 @@ export function Header() {
                   activeOptions={{ exact: item.to === "/" }}
                   className={cn(
                     "border-b border-transparent py-1 whitespace-nowrap",
-                    scrolled
-                      ? "text-ink-foreground/85 hover:text-ink-foreground"
-                      : "text-foreground/75 hover:text-foreground",
+                    "text-foreground/75 hover:text-foreground",
                   )}
                   activeProps={{ className: "!border-primary !text-primary" }}
                 >
@@ -66,10 +64,7 @@ export function Header() {
         <div className="flex items-center gap-3">
           <a
             href={SITE.phoneHref}
-            className={cn(
-              "hidden items-center gap-2 text-sm font-medium whitespace-nowrap md:flex xl:hidden 2xl:flex",
-              scrolled && "text-ink-foreground",
-            )}
+            className="hidden items-center gap-2 text-sm font-medium whitespace-nowrap text-foreground md:flex xl:hidden 2xl:flex"
           >
             <Phone aria-hidden="true" strokeWidth={1.25} className="size-4 text-bronze" />
             {SITE.phoneDisplay}
@@ -82,11 +77,7 @@ export function Header() {
               <Button
                 variant="ghost"
                 size="icon-lg"
-                className={cn(
-                  "xl:hidden",
-                  scrolled &&
-                    "text-ink-foreground hover:bg-ink-foreground/10 hover:text-ink-foreground",
-                )}
+                className="xl:hidden"
                 aria-label="Mở menu"
               >
                 <Menu strokeWidth={1.25} className="!size-6" />
