@@ -42,17 +42,20 @@ function Knowledge() {
             </div>
           </Link>
         ) : null}
-        <ul className="mt-16 border-t">
+        <ul className="mt-16 grid gap-x-6 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
           {rest.map((a) => (
-            <li key={a.slug} className="border-b">
+            <li key={a.slug}>
               <Link
                 to="/kien-thuc/$slug"
                 params={{ slug: a.slug }}
-                className="group grid gap-2 py-8 lg:grid-cols-12 lg:gap-8"
+                className="group block"
               >
-                <p className="eyebrow lg:col-span-2 lg:pt-2">{a.question}</p>
-                <h2 className="text-2xl group-hover:text-bronze-deep lg:col-span-5">{a.title}</h2>
-                <p className="text-base text-muted-foreground lg:col-span-5">{a.answer}</p>
+                <Frame img={a.image} className="aspect-3/2" />
+                <p className="eyebrow mt-4">{a.question}</p>
+                <h3 className="mt-2 line-clamp-2 text-xl group-hover:text-bronze-deep">
+                  {a.title}
+                </h3>
+                <p className="mt-2 line-clamp-3 text-sm text-muted-foreground">{a.answer}</p>
               </Link>
             </li>
           ))}
