@@ -185,7 +185,7 @@ function Home() {
       <section className="container-site section-space">
         <SectionHeading
           eyebrow="Dịch vụ"
-          title="Chuyên sâu sơn giả đá - Không làm mảng khác"
+          title="Chỉ chuyên một nghề: sơn giả đá"
           lead="Chỉ tập trung vào granite, đá hạt và cẩm thạch. Khảo sát tận nơi → Phun mẫu thực tế → Chỉ thi công khi bạn đã chốt mẫu ưng ý."
         />
         <div className="mt-14 grid gap-x-6 gap-y-14 lg:grid-cols-12">
