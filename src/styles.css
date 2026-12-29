@@ -94,19 +94,19 @@
   --brand-rose: oklch(0.6103325 0.0539801 42.0013);
   --caption: oklch(0.5132949 0.0497808 43.3764);
   /* Warm stone palette. Terracotta is reserved for brand accents and interaction. */
-  --background: oklch(0.9513174 0.0136252 78.2623);
+  --background: oklch(0.990 0.003 90);
   --foreground: oklch(0.2244236 0.0073872 67.437);
-  --card: oklch(0.9513174 0.0136252 78.2623);
+  --card: oklch(0.990 0.003 90);
   --card-foreground: oklch(0.2244236 0.0073872 67.437);
-  --popover: oklch(0.9513174 0.0136252 78.2623);
+  --popover: oklch(0.990 0.003 90);
   --popover-foreground: oklch(0.2244236 0.0073872 67.437);
   --primary: oklch(0.3811839 0.0997059 32.0166);
   --primary-foreground: oklch(1 0 89.8756);
-  --secondary: oklch(0.9221751 0.0211297 79.0904);
+  --secondary: oklch(0.955 0.006 90);
   --secondary-foreground: oklch(0.2244236 0.0073872 67.437);
-  --muted: oklch(0.9221751 0.0211297 79.0904);
+  --muted: oklch(0.955 0.006 90);
   --muted-foreground: oklch(0.5132949 0.0497808 43.3764);
-  --accent: oklch(0.9221751 0.0211297 79.0904);
+  --accent: oklch(0.955 0.006 90);
   --accent-foreground: oklch(0.2244236 0.0073872 67.437);
   --bronze: oklch(0.3811839 0.0997059 32.0166);
   --bronze-deep: oklch(0.3257461 0.0829627 33.1909);
@@ -115,8 +115,8 @@
   --ink-foreground: oklch(1 0 89.8756);
   --destructive: oklch(0.55 0.19 27.3);
   --destructive-foreground: oklch(0.9843 0.004 106.5);
-  --border: oklch(0.8495208 0.0387097 77.5862);
-  --input: oklch(0.8495208 0.0387097 77.5862);
+  --border: oklch(0.880 0.010 90);
+  --input: oklch(0.880 0.010 90);
   --ring: oklch(0.3811839 0.0997059 32.0166);
 }
 
