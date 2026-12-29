@@ -31,7 +31,7 @@ function Services() {
       <PageHero
         crumbs={CRUMBS}
         eyebrow="Dịch vụ sơn giả đá"
-        title="Chỉ chuyên một nghề: sơn giả đá"
+        title="Sơn giả đá theo chuẩn nghề – đẹp, bền, đúng mẫu"
         answer="songiada.com là nhà thầu thi công sơn giả đá chuyên nghiệp tại TP.HCM và tỉnh lân cận với 5 năm kinh nghiệm, 150+ công trình đã bàn giao. Chọn mẫu hoa cương, đá hạt hay cẩm thạch, rồi chốt cách thi công cho mặt tiền, cột và biệt thự. Công trình nào cũng duyệt mẫu thật tại công trình trước khi làm đại trà - cam kết đúng mẫu đã duyệt."
       >
         <QuoteButtons />
