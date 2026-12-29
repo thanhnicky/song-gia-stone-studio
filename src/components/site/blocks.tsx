@@ -139,7 +139,7 @@ export function PageHero({
           </div>
           {img ? (
             <figure>
-              <div className="aspect-4/5 overflow-hidden rounded-[2px] sm:aspect-3/2 lg:aspect-4/5">
+              <div className="aspect-4/5 overflow-hidden rounded-none sm:aspect-3/2 lg:aspect-4/5">
                 <Picture img={img} priority />
               </div>
               <figcaption className="mt-2 text-xs text-muted-foreground">Công trình thực tế</figcaption>

@@ -13,7 +13,7 @@ export function CtaBand({ title }: { title?: string }) {
           href={SITE.zaloHref}
           target="_blank"
           rel="noreferrer"
-          className="mt-8 inline-block bg-primary text-primary-foreground hover:bg-bronze-deep px-8 py-3 rounded-md font-semibold"
+          className="mt-8 inline-block bg-primary text-primary-foreground hover:bg-bronze-deep px-8 py-3 font-semibold"
         >
           Nhận báo giá qua Zalo
         </a>

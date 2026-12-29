@@ -249,7 +249,7 @@
   justify-content: center;
   gap: 8px;
   min-height: 48px;
-  border-radius: 8px;
+  border-radius: 0;
   @media (width >= 1024px) {
     min-height: 44px;
   }
@@ -270,7 +270,7 @@
 
 @utility quote-surface {
   border: 1px solid var(--border);
-  border-radius: 8px;
+  border-radius: 0;
   padding: clamp(1.25rem, 3vw, 2rem);
   box-shadow: var(--shadow-quote);
 }
@@ -334,7 +334,7 @@
 /* Presentation-only refinements; existing section structure and grids stay intact. */
 main [class*="aspect-"]:has(> img),
 main [class*="aspect-"]:has(> picture) {
-  border-radius: 12px;
+  border-radius: 0;
   box-shadow: var(--shadow-sm);
   transition:
     box-shadow 280ms ease,
@@ -357,7 +357,7 @@ main > section:first-child.bg-ink img {
 }
 main > section:first-child.bg-ink ul span[class*="aspect-"] {
   border: 1px solid var(--bronze-light);
-  border-radius: 8px;
+  border-radius: 0;
 }
 main [aria-label="Năng lực thi công"] dd {
   font-family: var(--font-display);
@@ -418,7 +418,7 @@ footer .eyebrow {
 }
 .site-header[data-scrolled="true"] nav a[aria-current="page"] {
   background: var(--secondary);
-  border-radius: 6px;
+  border-radius: 0;
   padding-inline: 8px;
 }
 @media (width < 640px) {
@@ -465,7 +465,4 @@ footer .eyebrow {
     top: -18px;
     left: 0;
   }
-}
-main div.rounded-\[2px\].bg-secondary {
-  border-radius: 12px;
 }

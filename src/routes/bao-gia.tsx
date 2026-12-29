@@ -38,7 +38,7 @@ function Calculator() {
   const result = estimateCost(parse(length), parse(height));
 
   return (
-    <div className="grid gap-8 rounded-[2px] bg-secondary p-6 sm:p-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-16">
+    <div className="grid gap-8 rounded-none bg-secondary p-6 sm:p-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-16">
       <div>
         <h2>Tính nhanh theo m²</h2>
         <div className="mt-8 grid grid-cols-2 gap-4">
@@ -50,7 +50,7 @@ function Calculator() {
               value={length}
               onChange={(e) => setLength(e.target.value)}
               placeholder="Ví dụ 8"
-              className="mt-2 h-12 rounded-[2px] bg-background"
+              className="mt-2 h-12 rounded-none bg-background"
             />
           </div>
           <div>
@@ -61,7 +61,7 @@ function Calculator() {
               value={height}
               onChange={(e) => setHeight(e.target.value)}
               placeholder="Ví dụ 3,5"
-              className="mt-2 h-12 rounded-[2px] bg-background"
+              className="mt-2 h-12 rounded-none bg-background"
             />
           </div>
         </div>

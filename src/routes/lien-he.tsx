@@ -34,13 +34,13 @@ function Contact() {
             href={SITE.zaloHref}
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center gap-2 bg-primary text-primary-foreground hover:bg-bronze-deep px-6 py-3 rounded-md font-semibold"
+            className="inline-flex items-center gap-2 bg-primary text-primary-foreground hover:bg-bronze-deep px-6 py-3 font-semibold"
           >
             Nhắn Zalo ngay
           </a>
           <a
             href={SITE.phoneHref}
-            className="inline-flex items-center gap-2 border border-ink-foreground/30 hover:bg-secondary px-6 py-3 rounded-md font-semibold"
+            className="inline-flex items-center gap-2 border border-ink-foreground/30 hover:bg-secondary px-6 py-3 font-semibold"
           >
             Gọi {SITE.phoneDisplay}
           </a>
@@ -67,7 +67,7 @@ function Contact() {
         src={SITE.mapSrc}
         loading="lazy"
         referrerPolicy="no-referrer-when-downgrade"
-        className="mt-16 h-96 w-full rounded-[2px] border"
+        className="mt-16 h-96 w-full rounded-none border"
       />
     </div>
   );

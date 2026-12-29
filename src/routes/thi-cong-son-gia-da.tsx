@@ -114,7 +114,7 @@ function MoneyPage() {
       >
         <div className="grid gap-10 lg:grid-cols-12">
           <figure className="lg:col-span-8">
-            <div className="aspect-3/2 overflow-hidden rounded-[2px]">
+            <div className="aspect-3/2 overflow-hidden rounded-none">
               <img
                 src={IMG.soSanh.src}
                 alt={IMG.soSanh.alt}
@@ -294,7 +294,7 @@ function MoneyPage() {
           src={SITE.mapSrc}
           loading="lazy"
           referrerPolicy="no-referrer-when-downgrade"
-          className="h-80 w-full rounded-[2px] border lg:col-span-7"
+          className="h-80 w-full rounded-none border lg:col-span-7"
         />
       </section>
 

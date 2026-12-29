@@ -144,7 +144,7 @@ function Home() {
               {STONE_SAMPLES.map((s) => (
                 <li key={s.name}>
                   <Link to={s.to} className="group block w-20">
-                    <span className="block aspect-4/5 overflow-hidden rounded-[2px]">
+                    <span className="block aspect-4/5 overflow-hidden rounded-none">
                       <img
                         src={s.img.src}
                         alt=""
@@ -207,7 +207,7 @@ function Home() {
       <section className="bg-secondary">
         <div className="container-site section-space grid gap-14 lg:grid-cols-12">
           <figure className="reveal lg:col-span-5">
-            <div className="aspect-4/5 overflow-hidden rounded-[2px]">
+            <div className="aspect-4/5 overflow-hidden rounded-none">
               <img
                 src={IMG.tho.src}
                 alt={IMG.tho.alt}
