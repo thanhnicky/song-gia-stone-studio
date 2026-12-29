@@ -498,7 +498,7 @@ export const SERVICE_ITEMS = [
   {
     to: "/son-gia-da-hat",
     title: "Sơn giả đá hạt",
-    line: "Làm ngoài trời được, có xử lý chống thấm. Chi phí thấp hơn ốp đá tự nhiên.",
+    line: "Chịu nắng mưa tốt, có xử lý chống thấm. Chi phí thấp hơn ốp đá tự nhiên.",
     img: IMG.cong,
   },
   {

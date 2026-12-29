@@ -86,8 +86,8 @@ const REASONS = [
   },
   {
     icon: ShieldCheck,
-    name: "Bảo hành 3 năm - Hợp đồng rõ ràng",
-    text: "Bảo hành bằng văn bản cho mọi lỗi bong tróc, phồng rộp do thi công. Hỗ trợ trọn đời.",
+    name: "Bảo hành 3 năm bằng hợp đồng",
+    text: "Bảo hành rõ ràng mọi lỗi bong tróc, phồng rộp do thi công. Hỗ trợ trọn đời.",
   },
 ];
 
@@ -121,7 +121,7 @@ function Home() {
             <p className="eyebrow text-ink-foreground/85">Nhà thầu thi công sơn giả đá TP.HCM</p>
             <h1 className="mt-5 max-w-[760px]">Nhà thầu thi công sơn giả đá TP.HCM - Đơn vị thi công sơn đá chuyên nghiệp</h1>
             <p className="mt-6 max-w-xl text-lg text-ink-foreground/85">
-              Duyệt mẫu thật tại công trình trước khi thi công. Giá 400.000 đến 600.000 đ/m², bảo hành 3 năm bằng hợp đồng. Đã bàn giao 150+ công trình tại TP.HCM.
+              Duyệt mẫu thật tại công trình trước khi thi công • Giá 400.000 đến 600.000 đ/m² • Bảo hành 3 năm bằng hợp đồng • Đã bàn giao 150+ công trình tại TP.HCM.
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
               <Button
@@ -186,7 +186,7 @@ function Home() {
         <SectionHeading
           eyebrow="Dịch vụ"
           title="Chuyên sâu sơn giả đá - Không làm mảng khác"
-          lead="Granite, đá hạt hay cẩm thạch đều thi công đúng quy trình chuyên nghiệp. Khảo sát tận nơi, phun mẫu thực tế và chỉ triển khai khi khách hàng đã chốt mẫu ưng ý."
+          lead="Chỉ tập trung vào granite, đá hạt và cẩm thạch. Khảo sát tận nơi → Phun mẫu thực tế → Chỉ thi công khi bạn đã chốt mẫu ưng ý."
         />
         <div className="mt-14 grid gap-x-6 gap-y-14 lg:grid-cols-12">
           {SERVICES.map((s) => (

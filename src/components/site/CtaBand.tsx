@@ -13,10 +13,12 @@ export function CtaBand({ title }: { title?: string; full?: boolean }) {
         <div className="grid border border-border lg:grid-cols-2">
           <div className="flex flex-col justify-center p-8 lg:p-12">
             <p className="eyebrow text-bronze-deep">LIÊN HỆ TƯ VẤN</p>
-            <h2 className="mt-4">{title || "Gửi ảnh công trình, nhận báo giá nhanh"}</h2>
+            <h2 className="mt-4">
+              {title || "Gửi ảnh công trình – Nhận tư vấn & báo giá chi tiết"}
+            </h2>
             <p className="mt-5 max-w-md text-foreground/75">
-              Chụp ảnh bề mặt cần thi công và ghi kích thước, gửi qua Zalo — đội ngũ sẽ tư vấn
-              hệ sơn phù hợp và báo giá chi tiết cho bạn.
+              Chỉ cần chụp ảnh bề mặt cần thi công + ghi kích thước, gửi qua Zalo. Đội ngũ sẽ tư
+              vấn hệ sơn phù hợp và gửi báo giá chi tiết cho bạn.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a

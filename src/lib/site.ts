@@ -17,7 +17,7 @@ export const SITE = {
 } as const;
 
 export const STATS = [
-  { value: "5", unit: "năm", label: "làm nghề sơn giả đá" },
+  { value: "5", unit: "năm", label: "chuyên sâu sơn giả đá" },
   { value: "10.000+", unit: "m²", label: "bề mặt đã thi công" },
   { value: "150+", unit: "", label: "công trình đã bàn giao" },
   { value: "3", unit: "năm", label: "bảo hành sau nghiệm thu" },
