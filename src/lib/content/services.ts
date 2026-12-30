@@ -16,6 +16,7 @@ export type SubPage = {
   priceNote: string;
   priceFactors: string[];
   notes: string[];
+  specs?: { name: string; value: string }[];
   faqs: Faq[];
   related: SiloPath[];
 };
@@ -86,6 +87,13 @@ export const SUB_PAGES: Record<SiloPath, SubPage> = {
         a: "Giá tham khảo 450.000 đến 550.000 đ/m². Giá cuối cùng phụ thuộc hiện trạng nền, giàn giáo và chi tiết joint, chốt sau khảo sát.",
       },
     ],
+    specs: [
+      { name: "Nền tương thích", value: "Tường bê tông, xây tô đủ khô (tối thiểu 28 ngày), bả đã lót kháng kiềm" },
+      { name: "Cấu tạo lớp", value: "Lót kháng kiềm → sơn nền cùng tông → lớp hạt granite → phủ bảo vệ ngoại thất" },
+      { name: "Xử lý joint", value: "Kẻ ô 60-90cm mô phỏng đá khối, mép joint căn theo cửa và ban công" },
+      { name: "Lỗi thường gặp", value: "Màu loang do mật độ hạt không đều, joint lệch nhịp, phồng khi nền ẩm" },
+      { name: "Ứng dụng chính", value: "Mặt tiền nhà phố, biệt thự, tường rào, cột vuông hoặc tròn" },
+    ],
     related: ["/son-gia-da-hat", "/son-gia-da-mat-tien", "/son-cot-gia-da"],
   },
   "/son-cot-gia-da": {
@@ -149,6 +157,13 @@ export const SUB_PAGES: Record<SiloPath, SubPage> = {
         q: "Cột tròn có tạo vân cẩm thạch được không?",
         a: "Được. Thợ chốt hướng vân và độ bóng trên mẫu trước, rồi nối nhịp vân quanh cột để bề mặt liền mạch.",
       },
+    ],
+    specs: [
+      { name: "Nền tương thích", value: "Cột bê tông, trụ cổng, cột tròn hoặc vuông; chân cột ngoài trời cần xử lý nguồn thấm trước" },
+      { name: "Cấu tạo lớp", value: "Lót kháng kiềm → sơn nền → tạo đá ôm theo đường cong → phủ bóng kháng nước" },
+      { name: "Xử lý vân", value: "Cột tròn vân liền mạch không mí nối; cột vuông lấy dấu mép trước khi kẻ joint" },
+      { name: "Lỗi thường gặp", value: "Mí nối vân gãy ở cung tròn, đổ khối trên đầu cột, lệch joint ở góc cột vuông" },
+      { name: "Cách tính giá", value: "Báo theo mét dài hoặc trọn gói đầu cột sau khi đo chu vi và chiều cao" },
     ],
     related: ["/son-gia-da-hoa-cuong", "/son-gia-da-cam-thach", "/son-gia-da-biet-thu"],
   },
@@ -216,6 +231,13 @@ export const SUB_PAGES: Record<SiloPath, SubPage> = {
         a: "Được. Công việc chủ yếu ngoài nhà. Chúng tôi che kín cửa, hẹn giờ phun, dùng sơn gốc nước nên mùi nhẹ.",
       },
     ],
+    specs: [
+      { name: "Nền tương thích", value: "Tường ngoại thất nhà phố; kiểm tra ẩm, nứt, giàn giáo và hướng nắng trước khi làm" },
+      { name: "Cấu tạo lớp", value: "Xử lý nền/chống thấm → lót kháng kiềm → tạo đá → phủ ngoại thất chống UV" },
+      { name: "Xử lý joint", value: "Chia ô theo nhịp cửa và ban công, cỡ 30-60cm tùy tỷ lệ mặt tiền" },
+      { name: "Lỗi thường gặp", value: "Cháy màu mặt hướng Tây, joint rối trên mặt hẹp, bụi đường bám trên màu sáng" },
+      { name: "Ứng dụng chính", value: "Mặt tiền nhà phố, shophouse, mảng tường trong hẻm" },
+    ],
     related: ["/son-gia-da-biet-thu", "/son-gia-da-hat"],
   },
   "/son-gia-da-biet-thu": {
@@ -279,6 +301,13 @@ export const SUB_PAGES: Record<SiloPath, SubPage> = {
         a: "Được. Sơn giả đá làm nền trung tính, gỗ và lam tạo điểm ấm. Nên chốt ranh vật liệu bằng rãnh bóng để mép gọn.",
       },
     ],
+    specs: [
+      { name: "Nền tương thích", value: "Nhiều bề mặt trong cùng công trình — mặt tiền, cột sảnh, tường rào, nội thất" },
+      { name: "Cấu tạo lớp", value: "Phối nhiều hệ sơn theo từng hạng mục, giữ cùng lô vật tư cho mỗi mảng" },
+      { name: "Xử lý joint", value: "Phối tông màu và cỡ joint thống nhất giữa các hạng mục theo bản vẽ kiến trúc" },
+      { name: "Lỗi thường gặp", value: "Lệch tông giữa các hạng mục thi công khác ngày, vân không đồng nhất" },
+      { name: "Làm việc", value: "Bảng mẫu thực tế tại công trình, phối màu trực tiếp với chủ nhà hoặc KTS" },
+    ],
     related: ["/son-gia-da-mat-tien", "/son-gia-da-cam-thach"],
   },
   "/son-gia-da-cam-thach": {
@@ -332,6 +361,13 @@ export const SUB_PAGES: Record<SiloPath, SubPage> = {
         a: "Được với tấm chống ẩm đã xử lý mối nối. Tấm co ngót dễ nứt chân chim tại khe, nên cần băng lưới và bả nối trước.",
       },
     ],
+    specs: [
+      { name: "Nền tương thích", value: "Nội thất phẳng — vách sảnh, tivi, trần vòm; nền bả phải phủ mịn trước khi vẽ vân" },
+      { name: "Cấu tạo lớp", value: "Bả phẳng → lót → sơn nền trắng → vẽ vân tay nhiều lớp → phủ bóng hoặc lụa" },
+      { name: "Xử lý vân", value: "Không kẻ joint — vân chạy liền mạch; hỗ trợ đối xứng bookmatch theo yêu cầu" },
+      { name: "Lỗi thường gặp", value: "Vân gãy tại góc, vân rối do phối màu sai tỷ lệ, lộ nếp bả khi nền không phẳng" },
+      { name: "Ứng dụng chính", value: "Sảnh, vách tivi, trần vòm, biệt thự tân cổ điển" },
+    ],
     related: ["/son-gia-da-quan-cafe-showroom", "/son-gia-da-biet-thu"],
   },
   "/son-gia-da-hat": {
@@ -375,6 +411,13 @@ export const SUB_PAGES: Record<SiloPath, SubPage> = {
         q: "Đá hạt khác giả granite ở đâu?",
         a: "Giả granite là một kiểu đá hạt dùng hạt nhiều màu có đốm đen, trắng mô phỏng mica và thạch anh, thường kẻ joint khổ lớn.",
       },
+    ],
+    specs: [
+      { name: "Nền tương thích", value: "Tường ngoại thất, tường rào, chân tường; bắt buộc chống thấm vị trí sát đất" },
+      { name: "Cấu tạo lớp", value: "Chống thấm/lót kháng kiềm → sơn nền → phun hạt đá tự nhiên → phủ chống UV" },
+      { name: "Xử lý joint", value: "Thường để liền mảng hoặc kẻ ô lớn; cỡ hạt mịn đến vừa tùy diện tích" },
+      { name: "Lỗi thường gặp", value: "Bạc màu khi dùng phủ nội thất ngoài trời, rơi hạt do keo không đủ, rêu chân tường ngấm" },
+      { name: "Ứng dụng chính", value: "Tường rào, trụ cổng, mảng tường lớn ngoài trời, chân tường" },
     ],
     related: ["/son-gia-da-mat-tien", "/son-gia-da-va-op-da-tu-nhien"],
   },

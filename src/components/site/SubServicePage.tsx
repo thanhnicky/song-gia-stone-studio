@@ -56,6 +56,25 @@ export function SubServicePage({ path }: { path: SiloPath }) {
         </ul>
       </section>
 
+      {p.specs ? (
+        <section className="border-t">
+          <div className="container-site section-space grid gap-10 lg:grid-cols-12">
+            <h2 className="lg:col-span-4">Thông số kỹ thuật</h2>
+            <dl className="lg:col-span-7 lg:col-start-6">
+              {p.specs.map((s) => (
+                <div
+                  key={s.name}
+                  className="border-t py-5 sm:grid sm:grid-cols-[12rem_1fr] sm:gap-6"
+                >
+                  <dt className="font-sans font-semibold text-xl">{s.name}</dt>
+                  <dd className="mt-1 text-muted-foreground sm:mt-0">{s.value}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </section>
+      ) : null}
+
       <section className="bg-secondary">
         <div className="container-site section-space">
           <h2>Quy trình riêng</h2>
