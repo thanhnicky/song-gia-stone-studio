@@ -37,7 +37,7 @@ export function CtaBand({
                 data-cta="cta_band_zalo"
                 className="inline-block bg-primary px-8 py-3 font-semibold text-primary-foreground hover:bg-bronze-deep"
               >
-                Nhắn Zalo {SITE.phoneDisplay}
+                Nhắn Zalo
               </a>
               <a
                 href={SITE.phoneHref}
