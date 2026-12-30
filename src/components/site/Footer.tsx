@@ -72,7 +72,7 @@ export function Footer() {
           <p className="eyebrow text-bronze-deep">Giờ làm việc</p>
           <p className="mt-4">{SITE.hoursNote}</p>
           <p className="mt-2">
-            <a href={SITE.zaloHref} target="_blank" rel="noreferrer" className={linkClass}>
+            <a href={SITE.zaloHref} target="_blank" rel="noreferrer" data-cta="footer_zalo" className={linkClass}>
               Zalo {SITE.phoneDisplay}
             </a>
           </p>
@@ -117,6 +117,7 @@ export function FloatingContact() {
         target="_blank"
         rel="noreferrer"
         aria-label="Zalo"
+        data-cta="floating_zalo"
         className="contact-control border border-border bg-background text-sm font-medium text-foreground hover:bg-secondary"
       >
         <MessageCircle aria-hidden="true" strokeWidth={1.25} className="size-5" />
@@ -125,6 +126,7 @@ export function FloatingContact() {
       <a
         href={SITE.phoneHref}
         aria-label={`Gọi hotline ${SITE.phoneDisplay}`}
+        data-cta="floating_call"
         className="contact-control bg-primary text-sm font-medium text-primary-foreground hover:bg-bronze-deep"
       >
         <Phone aria-hidden="true" strokeWidth={1.25} className="size-5" />

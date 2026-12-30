@@ -64,13 +64,14 @@ export function Header() {
         <div className="flex items-center gap-3">
           <a
             href={SITE.phoneHref}
+            data-cta="header_call"
             className="hidden items-center gap-2 text-sm font-medium whitespace-nowrap text-foreground md:flex xl:hidden 2xl:flex"
           >
             <Phone aria-hidden="true" strokeWidth={1.25} className="size-4 text-bronze" />
             {SITE.phoneDisplay}
           </a>
           <Button asChild className="hidden h-12 px-5 sm:inline-flex">
-            <a href={SITE.zaloHref} target="_blank" rel="noreferrer">Nhận báo giá qua Zalo</a>
+            <a href={SITE.zaloHref} target="_blank" rel="noreferrer" data-cta="header_zalo">Nhận báo giá qua Zalo</a>
           </Button>
           <Sheet open={open} onOpenChange={setOpen}>
             <SheetTrigger asChild>
@@ -126,12 +127,12 @@ export function Header() {
               </nav>
               <div className="mt-auto grid gap-3 pt-6">
                 <Button asChild size="lg">
-                  <a href={SITE.zaloHref} target="_blank" rel="noreferrer" onClick={() => setOpen(false)}>
+                  <a href={SITE.zaloHref} target="_blank" rel="noreferrer" data-cta="header_mobile_zalo" onClick={() => setOpen(false)}>
                     Nhận báo giá qua Zalo
                   </a>
                 </Button>
                 <Button asChild size="lg" variant="line">
-                  <a href={SITE.phoneHref}>Gọi {SITE.phoneDisplay}</a>
+                  <a href={SITE.phoneHref} data-cta="header_mobile_call">Gọi {SITE.phoneDisplay}</a>
                 </Button>
               </div>
             </SheetContent>

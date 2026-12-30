@@ -34,12 +34,14 @@ function Contact() {
             href={SITE.zaloHref}
             target="_blank"
             rel="noreferrer"
+            data-cta="contact_page_zalo"
             className="inline-flex items-center gap-2 bg-primary text-primary-foreground hover:bg-bronze-deep px-6 py-3 font-semibold"
           >
             Nhắn Zalo ngay
           </a>
           <a
             href={SITE.phoneHref}
+            data-cta="contact_page_call"
             className="inline-flex items-center gap-2 border border-ink-foreground/30 hover:bg-secondary px-6 py-3 font-semibold"
           >
             Gọi {SITE.phoneDisplay}

@@ -122,6 +122,25 @@ function RootShell({ children }: { children: ReactNode }) {
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
 
+  useEffect(() => {
+    const onClick = (e: MouseEvent) => {
+      const target = e.target as HTMLElement | null;
+      const a = target?.closest?.("a");
+      const href = a?.getAttribute("href") ?? "";
+      if (!href.includes("zalo.me") && !href.startsWith("tel:")) return;
+      const w = window as Window & { dataLayer?: Record<string, unknown>[] };
+      w.dataLayer = w.dataLayer || [];
+      w.dataLayer.push({
+        event: "cta_click",
+        cta_type: href.includes("zalo.me") ? "zalo" : "call",
+        cta_location: a?.getAttribute("data-cta") ?? "unknown",
+        page_location: window.location.pathname,
+      });
+    };
+    document.addEventListener("click", onClick);
+    return () => document.removeEventListener("click", onClick);
+  }, []);
+
   return (
     <QueryClientProvider client={queryClient}>
       <Header />

@@ -1,12 +1,21 @@
 import { SITE } from "@/lib/site";
 
+import { ZaloTemplate } from "./ZaloTemplate";
+
 const STEPS = [
   "Gửi ảnh bề mặt cần thi công và kích thước qua Zalo",
   "Nhận tư vấn hệ sơn phù hợp và báo giá chi tiết",
   "Khảo sát, thi công và bàn giao kèm bảo hành 3 năm",
 ] as const;
 
-export function CtaBand({ title }: { title?: string; full?: boolean }) {
+export function CtaBand({
+  title,
+  service = "sơn giả đá",
+}: {
+  title?: string;
+  full?: boolean;
+  service?: string;
+}) {
   return (
     <section className="bg-background">
       <div className="container-site section-space">
@@ -25,18 +34,21 @@ export function CtaBand({ title }: { title?: string; full?: boolean }) {
                 href={SITE.zaloHref}
                 target="_blank"
                 rel="noreferrer"
+                data-cta="cta_band_zalo"
                 className="inline-block bg-primary px-8 py-3 font-semibold text-primary-foreground hover:bg-bronze-deep"
               >
                 Nhắn Zalo {SITE.phoneDisplay}
               </a>
               <a
                 href={SITE.phoneHref}
+                data-cta="cta_band_call"
                 className="inline-block border border-foreground/25 px-8 py-3 font-semibold text-foreground hover:bg-secondary"
               >
                 Gọi {SITE.phoneDisplay}
               </a>
             </div>
             <p className="mt-5 text-sm text-foreground/60">{SITE.hoursNote}</p>
+            <ZaloTemplate service={service} />
           </div>
           <div className="flex flex-col justify-center bg-primary p-8 text-primary-foreground lg:p-12">
             <p className="text-xs font-semibold uppercase tracking-widest text-primary-foreground/70">

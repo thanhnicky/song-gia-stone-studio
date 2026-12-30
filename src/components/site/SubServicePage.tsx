@@ -204,7 +204,7 @@ export function SubServicePage({ path }: { path: SiloPath }) {
         </div>
       </nav>
 
-      <CtaBand />
+      <CtaBand service={`sơn giả đá ${p.crumb.toLowerCase()}`} />
     </>
   );
 }

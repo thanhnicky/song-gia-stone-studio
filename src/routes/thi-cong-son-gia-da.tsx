@@ -281,7 +281,7 @@ function MoneyPage() {
             <p>{SITE.addressNote}</p>
             <p>
               Điện thoại, Zalo:{" "}
-              <a href={SITE.phoneHref} className="underline">
+              <a href={SITE.phoneHref} data-cta="inline_phone" className="underline">
                 {SITE.phoneDisplay}
               </a>
             </p>
