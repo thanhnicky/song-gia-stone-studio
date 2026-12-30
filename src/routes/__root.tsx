@@ -87,7 +87,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     ],
     scripts: [
       {
-        src: "https://www.googletagmanager.com/gtm.js?id=GTM-MKXK45QV",
+        src: "https://www.googletagmanager.com/gtag/js?id=G-LER794SQY5",
         async: true,
       },
       {
@@ -95,6 +95,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
+          gtag('config', 'G-LER794SQY5');
         `,
       },
     ],
@@ -128,10 +129,10 @@ function RootComponent() {
       const a = target?.closest?.("a");
       const href = a?.getAttribute("href") ?? "";
       if (!href.includes("zalo.me") && !href.startsWith("tel:")) return;
-      const w = window as Window & { dataLayer?: Record<string, unknown>[] };
-      w.dataLayer = w.dataLayer || [];
-      w.dataLayer.push({
-        event: "cta_click",
+      const w = window as Window & {
+        gtag?: (...args: unknown[]) => void;
+      };
+      w.gtag?.("event", "cta_click", {
         cta_type: href.includes("zalo.me") ? "zalo" : "call",
         cta_location: a?.getAttribute("data-cta") ?? "unknown",
         page_location: window.location.pathname,
