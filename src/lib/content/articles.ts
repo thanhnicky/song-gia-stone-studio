@@ -403,4 +403,203 @@ export const ARTICLES: Article[] = [
       },
     ],
   },
+  {
+    slug: "quy-trinh-thi-cong-son-gia-da-tung-lop",
+    title: "Quy trình thi công sơn giả đá chuẩn kỹ thuật - Từng lớp một",
+    question: "Quy trình thi công chuẩn",
+    answer:
+      "Hệ sơn giả đá đúng chuẩn gồm 4-5 lớp: xử lý nền và chống thấm, lót kháng kiềm, sơn nền màu, phun lớp tạo đá và phủ bảo vệ. Mỗi lớp có định mức vật liệu và thời gian khô riêng — bớt một lớp hay rút ngắn thời gian khô đều làm giảm tuổi thọ công trình.",
+    image: IMG.tho,
+    related: "/son-gia-da-mat-tien",
+    intent: "mofu",
+    sections: [
+      {
+        heading: "Vì sao phải hiểu quy trình trước khi chọn thầu",
+        body: [
+          "Sơn giả đá không phải một lớp sơn mà là một hệ nhiều lớp xếp chồng. Lớp nào thiếu hoặc thi công ẩu cũng tạo lỗi chỉ lộ ra sau vài tháng đến vài năm — lúc đó người thi công đã thu tiền xong từ lâu.",
+          "Khách hàng không cần biết phun sơn, nhưng nên biết quy trình chuẩn để đối chiếu với báo giá và giám sát tiến độ. Đây là kiến thức giúp bạn phân biệt đơn vị làm đúng và đơn vị bớt công đoạn.",
+        ],
+      },
+      {
+        heading: "Bước 0: Kiểm tra và xử lý nền",
+        body: [
+          "Trước khi mở thùng sơn, nền tường phải đạt ba điều kiện: độ ẩm dưới 18%, pH dưới 10 và vữa mới tô đã khô tối thiểu 28 ngày. Đơn vị chuyên nghiệp sẽ đo ẩm bằng máy tại nhiều vị trí chứ không chỉ nhìn bằng mắt.",
+          "Tường cũ cần cạo hết sơn và bột bả mủn, cạo rêu mốc và dầu mỡ, trám vết nứt lớn bằng vữa hoặc vật liệu đàn hồi. Vị trí có dấu hiệu thấm phải tìm và xử lý nguồn nước trước — sơn giả đá che được mặt nhưng không chặn được nước đi từ bên trong ra.",
+        ],
+      },
+      {
+        heading: "Lớp 1: Lót kháng kiềm",
+        body: [
+          "Xi măng và vữa tô có tính kiềm cao. Nếu sơn đá phủ trực tiếp, kiềm sẽ ăn mòn liên kết sơn từ bên dưới — đây là nguyên nhân phổ biến của bong tróc không rõ lý do. Lớp lót kháng kiềm là 'lá chắn' ngăn quá trình đó và tạo bề mặt bám dính đồng nhất.",
+          "Lót thường thi công bằng cọ, rulô hoặc súng phun, định mức khoảng 0,1 lít/m² mỗi lượt, cần khô tối thiểu 2 giờ trước lớp kế tiếp. Nhiều hệ ngoại thất dùng hai loại lót: lót trong tăng bám dính và lót màu tạo nền đồng nhất cho lớp đá.",
+        ],
+      },
+      {
+        heading: "Lớp 2: Sơn nền màu",
+        body: [
+          "Lớp nền màu quyết định 'chiều sâu' của lớp đá phía trên. Với granite và đá hạt, nền thường là màu tối hơn màu đá chủ đạo để khe joint và điểm hở hạt không lộ màu vữa. Với cẩm thạch, nền phải láng mịn bằng bả hoặc mastic dẻo chuyên dụng vì vân vẽ sẽ lộ hết nếp bả xấu.",
+          "Lớp nền cần khô 4 giờ trở lên trước khi tạo đá. Thi công vội trên nền chưa khô khiến màu loang và độ bám giảm.",
+        ],
+      },
+      {
+        heading: "Lớp 3: Tạo đá - lớp kỹ thuật nhất",
+        body: [
+          "Đá hạt và granite được phun bằng súng chuyên dụng gắn máy nén khí, béc phun thường 4-6mm. Cỡ vân, độ dày hạt phụ thuộc ba yếu tố: đường kính béc, áp lực hơi và khoảng cách súng tới tường — vì vậy cùng một mã màu, hai đội thợ có thể ra hai bề mặt khác nhau nếu kỹ thuật khác nhau.",
+          "Định mức chuẩn cho lớp tạo đá khoảng 1,5-2 kg/m², tạo màng khô 0,4-0,7mm mỗi lớp. Phun quá mỏng để tiết kiệm vật liệu là lý do nhiều công trình nhìn 'lỏng' hạt, thiếu chiều sâu và nhanh xuống màu. Vân cẩm thạch thì vẽ tay trên nền bả — yêu cầu thợ có tay nghề phác vân liền mạch qua mạch joint.",
+          "Kẻ joint (đường ron giả đá khối) được dán băng keo trước khi phun và gỡ ra ngay sau khi phun xong từng mảng. Joint thẳng, kích thước ô hợp lý với nhịp kiến trúc là 50% thẩm mỹ của công trình hoa cương.",
+        ],
+      },
+      {
+        heading: "Lớp 4: Phủ bảo vệ",
+        body: [
+          "Lớp phủ trong suốt gốc acrylic-silicone là 'áo giáp' chống UV, chống thấm bề mặt và giúp rửa bụi dễ dàng. Thiếu lớp này, mặt hướng Tây có thể cháy màu chỉ sau 1-2 năm nắng gắt.",
+          "Lớp phủ thi công khi lớp đá đã khô tối thiểu 4 giờ, định mức khoảng 0,1 lít/m². Độ bóng nên chọn vừa phải cho mặt tiền ngoài trời — bóng quá cao gây chói và lộ vết bẩn, quá mờ thì bụi dễ bám lại.",
+        ],
+      },
+      {
+        heading: "Thời gian và điều kiện thời tiết",
+        body: [
+          "Tổng chu kỳ chuẩn cho một mặt tường gồm: chờ khô giữa các lớp (lót 2 giờ, nền 4 giờ, đá 4-6 giờ, phủ 3-4 giờ mỗi lượt) cộng thời gian thi công thực tế. Một hạng mục 30-50m² thường cần 3-5 ngày nắng tốt; mùa mưa kéo dài hơn vì phải chờ thời tiết.",
+          "Không thi công khi độ ẩm không khí trên 85%, khi dự báo mưa trong ngày hoặc nắng gắt buổi trưa làm sơn khô bề mặt quá nhanh gây nứt chân chim. Bề mặt hoàn thiện cần tránh nước hoàn toàn trong 8 giờ đầu và đạt cứng thực sau vài ngày — đây là lý do đội thi công có trách nhiệm luôn theo dõi dự báo thời tiết trước khi xếp lịch.",
+        ],
+      },
+      {
+        heading: "Cách nhận biết thi công bớt lớp",
+        body: [
+          "Ba dấu hiệu dễ nhận thấy: báo giá không tách từng lớp vật tư mà chỉ ghi một dòng 'sơn giả đá trọn gói'; tiến độ hứa nhanh bất thường (xong vài chục m² trong 1-2 ngày kể cả xử lý nền); và thợ không mang theo máy đo ẩm hay thiết bị phun chuyên dụng.",
+          "Báo giá của songiada.com luôn tách rõ từng lớp vật tư, định mức và thời gian chờ khô — khách hàng có thể đối chiếu trực tiếp khi giám sát. Đây cũng là căn cứ cho bảo hành 3 năm sau nghiệm thu.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "tuong-cu-tuong-am-co-son-gia-da-duoc-khong",
+    title: "Tường cũ, tường ẩm có thi công sơn giả đá được không?",
+    question: "Tường cũ và tường ẩm",
+    answer:
+      "Được trong đa số trường hợp, miễn là nền được đánh giá và xử lý đúng. Tường cũ cần cạo phần mủn về vữa chắc, tường ẩm cần xử lý nguồn nước và đạt độ ẩm dưới 18% trước khi lót. Bỏ qua các bước này là nguyên nhân chính của bong phồng sau mùa mưa.",
+    image: IMG.cong,
+    related: "/son-gia-da-hat",
+    intent: "mofu",
+    sections: [
+      {
+        heading: "Câu trả lời nhanh",
+        body: [
+          "Khoảng một nửa công trình songiada.com nhận là tường cũ hoặc tường có vấn đề về ẩm, và phần lớn đều làm được. Câu hỏi đúng không phải 'có làm được không' mà là 'nền cần xử lý gì và tốn thêm bao nhiêu' trước khi lớp đá được phun lên.",
+          "Tường mới và tường cũ có chi phí xử lý nền rất khác nhau — đây là lý do không thể báo giá qua điện thoại mà không khảo sát.",
+        ],
+      },
+      {
+        heading: "Đánh giá hiện trạng nền thế nào",
+        body: [
+          "Ba kiểm tra cơ bản: đo độ ẩm bằng máy ở nhiều vị trí (chuẩn cho phép dưới 18%), đo pH bề mặt (dưới 10 là đạt) và kiểm tra độ bám của lớp hoàn thiện cũ bằng cách cào thử hoặc dán kéo băng.",
+          "Tường sơn cũ còn bám chắc, không phấn hóa thì chỉ cần chà nhám, vệ sinh rồi lót trực tiếp. Tường có bột bả mủn, sơn bong từng mảng hoặc phấn trắng khi quệt tay thì buộc cạo về lớp vữa — sơn lên lớp mủn giống như dán băng keo lên bụi.",
+        ],
+      },
+      {
+        heading: "Tường ẩm - tìm nguồn trước khi xử lý",
+        body: [
+          "Ẩm tường luôn có nguồn: nước mưa thấm qua khe cửa hoặc nứt ngoài nhà; nước ngầm ngấm ngược ở chân tường, tường rào; hoặc nước từ mái, máng xối đổ xuống. Mỗi nguồn một cách xử lý — trám nứt, chống thấm chân tường, sửa máng, hoặc tạo khe thoát.",
+          "Xử lý xong nguồn nước, tường cần thời gian khô lại trước khi đo ẩm lần hai. Với nền mới tô, tối thiểu 28 ngày là chuẩn chung của các hãng vật liệu lớn. Lót kháng kiềm lên nền còn ẩm là 'niêm phong' hơi nước bên trong — lớp đá sẽ phồng đúng vào mùa mưa sau.",
+        ],
+      },
+      {
+        heading: "Các trường hợp nền khó và cách xử lý",
+        body: [
+          "Tường rào và chân tường sát đất: nước ngầm theo mao quản đi lên không có điểm dừng. Cần lớp chống thấm chân tường riêng và nên kết thúc lớp đá cách mặt đất một khoảng, không nên phun sát đất.",
+          "Tường chung với nhà hàng xóm bị thấm từ phía họ: nước đến từ bên kia tường thì xử lý phía mình chỉ giảm chứ không triệt. Trường hợp này nên tư vấn kỹ kỳ vọng trước khi làm.",
+          "Tường thạch cao, tấm xi măng, ván: sơn giả đá bám được nhưng cần lót chuyên dụng cho nền không phải xi măng và kiểm tra độ rung của tấm — tấm chuyển vị nhiều sẽ làm joint nứt theo mạch ghép.",
+        ],
+      },
+      {
+        heading: "Chi phí xử lý nền tính thế nào",
+        body: [
+          "Xử lý nền là hạng mục riêng, tách khỏi đơn giá sơn giả đá 400.000-600.000 đ/m². Cạo sơn cũ, trám nứt, chống thấm cục bộ hay bả lại toàn bộ đều có đơn giá khác nhau — báo giá đúng phải liệt kê từng hạng mục kèm diện tích dự kiến.",
+          "Cảnh giác với báo giá 'trọn gói' thấp bất thường cho tường cũ: hoặc họ chưa nhìn kỹ nền, hoặc định không xử lý. Cả hai trường hợp đều dẫn tới phát sinh giữa chừng hoặc lỗi sau bàn giao.",
+        ],
+      },
+      {
+        heading: "Khi nào nên hoãn hoặc không nên làm",
+        body: [
+          "Tường đang thấm ròng ròng, nguồn nước chưa chặn được — làm ngay là bỏ tiền. Tường kết cấu yếu, vữa bóp rỗ khi ấn tay — cần gia cố trước. Tường sắp bị che kín bởi hạng mục khác (mái che, lam trang trí) — nên hoàn thiện hạng mục đó trước.",
+          "songiada.com khảo sát và đo ẩm miễn phí trước khi báo giá. Nếu nền chưa đạt, chúng tôi sẽ nói rõ cần xử lý gì, tốn bao lâu — thà mất một công trình vì nói thật còn hơn nhận một công trình chắc chắn hỏng.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "dau-hieu-nha-thau-son-gia-da-kem",
+    title: "7 dấu hiệu nhận biết đơn vị thi công sơn giả đá kém chuyên nghiệp",
+    question: "Chọn đúng nhà thầu",
+    answer:
+      "Bảy dấu hiệu cần cảnh giác: không khảo sát thực tế, không đo ẩm nền, không phun mẫu duyệt trước, báo giá một dòng trọn gói, không nêu được hệ vật liệu và định mức, hứa bảo hành mơ hồ, và không có công trình thật cho khách xem.",
+    image: IMG.soSanh,
+    related: "/son-gia-da-biet-thu",
+    intent: "bofu",
+    sections: [
+      {
+        heading: "Vì sao cần checklist trước khi ký hợp đồng",
+        body: [
+          "Sơn giả đá là vật liệu 'chậm nói thật': lỗi thi công hiếm khi lộ ngay mà thường xuất hiện sau một mùa mưa. Khi đó tranh chấp rất khó vì hầu hết hợp đồng dân dụng không ghi rõ quy trình và điều kiện bảo hành.",
+          "Bảy dấu hiệu dưới đây được rút ra từ thực tế tiếp nhận và sửa chữa nhiều công trình do đơn vị khác làm hỏng. Đơn vị nào vi phạm một- hai dấu hiệu cần hỏi thêm; vi phạm từ ba trở lên nên tìm đơn vị khác.",
+        ],
+      },
+      {
+        heading: "1. Báo giá qua điện thoại, không khảo sát",
+        body: [
+          "Không ai biết nền tường của bạn thế nào nếu chưa đến tận nơi: ẩm hay khô, phẳng hay lồi lõm, bả mủn hay còn chắc. Báo giá chỉ qua ảnh gửi Zalo nghĩa là họ đang báo giá cho 'tường lý tưởng' — và sẽ phát sinh khi thấy tường thật.",
+          "Đơn vị nghiêm túc luôn đến khảo sát: đo diện tích, đo ẩm nền, xem hướng nắng và lịch sử thấm trước khi lên báo giá.",
+        ],
+      },
+      {
+        heading: "2. Không phun mẫu duyệt trước khi làm đại trà",
+        body: [
+          "Màu trên catalogue và màu trên tường vài chục m² khác nhau rất xa — hạt, vân, độ bóng đều thay đổi theo ánh sáng thật. Đơn vị chỉ gửi ảnh mẫu rồi hẹn ngày làm là đang đẩy rủi ro về phía bạn.",
+          "Quy trình đúng: phun tấm mẫu hoặc một ô thử trên tường thật, khách xem dưới nắng ở nhiều thời điểm trong ngày, duyệt xong mới thi công. Mẫu đã duyệt là chuẩn nghiệm thu.",
+        ],
+      },
+      {
+        heading: "3. Báo giá một dòng 'trọn gói'",
+        body: [
+          "Báo giá đúng phải tách riêng: xử lý nền, lót kháng kiềm, sơn nền, lớp tạo đá, lớp phủ, giàn giáo. Một dòng duy nhất 'thi công sơn giả đá trọn gói X đ/m²' không cho bạn cách nào kiểm tra họ định dùng vật tư gì, bao nhiêu lớp.",
+          "Khi hai đơn vị chênh nhau 30-50% đơn giá, điểm khác thường nằm ở số lớp và định mức vật liệu chứ không phải tay nghề. Hỏi thẳng: lớp tạo đá định mức bao nhiêu kg/m²? Câu trả lời đúng quanh 1,5-2 kg/m²; đơn vị không trả lời được con số này là dấu hiệu xấu.",
+        ],
+      },
+      {
+        heading: "4. Không nêu được hệ vật liệu cụ thể",
+        body: [
+          "'Sơn giả đá loại tốt' không phải một hệ vật liệu. Hỏi tên hãng, mã sản phẩm từng lớp, và đối chiếu với tài liệu kỹ thuật của hãng — hãng lớn nào cũng công bố quy trình hệ thống từ lót đến phủ.",
+          "Đơn vị trộn nhiều hãng tùy tiện hoặc dùng 'sơn xịn nhưng lót rẻ' là cách tiết kiệm ngầm phổ biến: lớp lót kém là điểm đầu tiên mất bám khi nền kiềm tính ăn ngược lên.",
+        ],
+      },
+      {
+        heading: "5. Hứa bảo hành mơ hồ hoặc quá dài",
+        body: [
+          "'Bảo hành 10 năm' nghe hay nhưng thường không có điều khoản — hỏi thì họ nói 'bảo hành mọi lỗi'. Bảo hành nghiêm túc phải ghi rõ: bao lâu, lỗi nào được bảo hành (bong phồng do thi công), lỗi nào loại trừ (nứt kết cấu, nguồn nước mới, va đập).",
+          "Bảo hành 3 năm có điều khoản rõ ràng đáng tin hơn bảo hành 10 năm miệng. Kiểm tra thêm: đơn vị có địa chỉ, có số điện thoại cố định để liên hệ sau này không.",
+        ],
+      },
+      {
+        heading: "6. Sẵn sàng thi công bất chấp thời tiết",
+        body: [
+          "Sơn nước không thể làm tốt khi độ ẩm không khí trên 85%, trước đợt mưa hoặc trên nền chưa khô. Đơn vị hứa 'làm cả mùa mưa, mưa cũng làm' đang đánh đổi chất lượng lấy tiến độ — lớp đá phun lên nền ẩm sẽ phồng.",
+          "Đơn vị chuyên nghiệp sẵn sàng hoãn ngày khi thời tiết xấu và ghi điều này trong lịch thi công. Trễ vài ngày vì mưa rẻ hơn nhiều so với làm lại cả mảng tường.",
+        ],
+      },
+      {
+        heading: "7. Không có công trình thật để xem",
+        body: [
+          "Ảnh render, ảnh lấy trên mạng hay video không rõ nguồn không chứng minh được tay nghề. Đơn vị có 5-10 năm kinh nghiệm luôn có vài công trình đã bàn giao cho bạn đến xem trực tiếp — nhìn joint có thẳng không, màu có đều không, góc cạnh có sạch không.",
+          "songiada.com có 150+ công trình đã bàn giao tại TP.HCM và lân cận, luôn sẵn sàng dẫn khách xem công trình cùng loại hình trước khi ký hợp đồng. Đây là cách kiểm chứng trực tiếp nhất cho mọi lời cam kết trên giấy.",
+        ],
+      },
+      {
+        heading: "Checklist hỏi trước khi ký",
+        body: [
+          "Tóm tắt nhanh năm câu hỏi gửi qua Zalo trước khi hẹn khảo sát: có khảo sát và đo ẩm tại công trình không; có phun mẫu duyệt trước không; báo giá có tách từng lớp vật tư không; hệ vật liệu dùng là hãng nào, định mức lớp đá bao nhiêu kg/m²; bảo hành bao lâu và lỗi nào được bảo hành.",
+          "Đơn vị trả lời rõ ràng, nhanh và có văn bản cho từng câu là đơn vị đáng cho khảo sát. Đơn vị lảng tránh hoặc chỉ nhấn mạnh 'giá rẻ nhất' nên loại ngay từ vòng này.",
+        ],
+      },
+    ],
+  },
 ];
