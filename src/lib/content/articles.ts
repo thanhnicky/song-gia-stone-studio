@@ -41,8 +41,9 @@ export const ARTICLES: Article[] = [
       {
         heading: "Xử lý nền quyết định phần lớn độ bền",
         body: [
-          "Một công trình bền bắt đầu từ khâu khảo sát: đo độ ẩm tường, kiểm tra vết nứt, hỏi lịch sử thấm. Tường ẩm vượt chuẩn phải được xử lý chống thấm và chờ khô lại trước khi lót — bỏ qua bước này thì dù dùng vật tư cao cấp đến đâu, lớp đá vẫn sẽ phồng.",
+          "Một công trình bền bắt đầu từ khâu khảo sát: đo độ ẩm tường, kiểm tra vết nứt, hỏi lịch sử thấm. Theo chuẩn kỹ thuật của các hãng vật liệu lớn, nền chỉ đạt khi độ ẩm dưới 18%, pH dưới 10 và vữa mới đã khô tối thiểu 28 ngày. Tường chưa đạt phải xử lý chống thấm và chờ khô lại — bỏ qua bước này thì dù dùng vật tư cao cấp đến đâu, lớp đá vẫn sẽ phồng.",
           "Lớp lót kháng kiềm là lớp 'lá chắn' giữa nền xi măng kiềm tính và lớp sơn đá. Xi măng có pH cao, nếu sơn phủ trực tiếp lên sẽ bị ăn mòn từ bên dưới trong vài năm. Lót đủ lượt đúng tỷ lệ giúp lớp hoàn thiện bám chắc và không bị kiềm hóa.",
+          "Điều kiện thi công cũng là một phần của 'nền': không phun khi độ ẩm không khí trên 85%, không làm trước đợt mưa dự báo, và bề mặt hoàn thiện phải tránh nước trong 8 giờ đầu. Nhiều lỗi 'không hiểu sao hỏng' thực ra bắt nguồn từ việc phun lên nền đúng chuẩn nhưng vào ngày thời tiết sai.",
         ],
       },
       {
@@ -96,6 +97,7 @@ export const ARTICLES: Article[] = [
         heading: "Vật liệu và số lớp hoàn thiện",
         body: [
           "Hệ sơn giả đá gồm nhiều lớp: lót kháng kiềm, sơn nền màu, lớp tạo đá (hạt + keo dính) và lớp phủ bảo vệ. Số lớp phủ và chất lượng lớp phủ quyết định khả năng chống UV, chống nước và độ bóng giữ được bao lâu. Thi công đủ lớp đúng tỷ lệ giúp lớp đá 'thở' tốt, ít phồng hơn.",
+          "Theo tài liệu kỹ thuật của các hãng vật liệu lớn, định mức chuẩn cho lớp tạo đá khoảng 1,5-2 kg/m², màng sơn khô mỗi lớp chỉ dày 0,4-0,7mm. Tuổi thọ thiết kế được các hãng công bố thường ở mức 10-15 năm cho ngoại thất và cao hơn cho nội thất — với điều kiện nền đạt chuẩn và được bảo trì đúng. Đây là con số tham chiếu vật liệu, khác với thời hạn bảo hành thi công của nhà thầu.",
           "Đá hạt chịu va quệt nhẹ tốt hơn vân cẩm thạch vẽ tay vì bề mặt hạt có độ nhám tự nhiên. Ngược lại, vân vẽ tay mịn đẹp nhưng dễ lộ vết trầy nếu bị cọ mạnh — phù hợp vị trí ít tiếp xúc.",
         ],
       },
@@ -203,6 +205,7 @@ export const ARTICLES: Article[] = [
         body: [
           "Cuối mùa mưa (khoảng tháng 11-12): đi một vòng kiểm tra chân tường, khe tiếp giáp cửa, nóc tường rào — tìm vết ố, phồng nhẹ, rêu mốc. Đây là thời điểm nước ngầm hoạt động mạnh nhất nên dễ phát hiện vấn đề.",
           "Trước Tết hoặc đầu mùa nắng: rửa mặt tiền một lần để đón năm mới và loại bỏ bụi tích lũy mùa mưa. Mảng trong nhà lau bụi định kỳ 1-2 tháng một lần.",
+          "Sau vài năm sử dụng, nếu bề mặt bớt bóng hoặc hơi xỉn màu nhẹ (không phải lỗi bám dính), có thể phủ lại một lớp keo bảo vệ để làm mới — đây là cách 'trẻ hóa' bề mặt rẻ hơn nhiều so với phun lại lớp đá, và là lý do nên giữ lại thông tin vật tư đã dùng.",
         ],
       },
       {
@@ -301,7 +304,7 @@ export const ARTICLES: Article[] = [
       {
         heading: "Đơn giá 400.000-600.000 đ/m² gồm những gì",
         body: [
-          "Khoảng giá này đã bao gồm vật tư (lót, sơn nền, lớp tạo đá, lớp phủ), nhân công thi công, che chắn và giàn giáo cơ bản. Giá cụ thể trong khoảng này phụ thuộc loại đá, hiện trạng tường, chiều cao công trình và diện tích.",
+          "Khoảng giá này đã bao gồm vật tư (lót, sơn nền, lớp tạo đá, lớp phủ), nhân công thi công, che chắn và giàn giáo cơ bản. Lớp tạo đá dùng định mức chuẩn khoảng 1,5-2 kg vật liệu cho mỗi m² — đây là lý do báo giá 'rẻ bất thường' thường đồng nghĩa với phun mỏng hoặc bớt lớp. Giá cụ thể trong khoảng trên phụ thuộc loại đá, hiện trạng tường, chiều cao công trình và diện tích.",
           "Giá không bao gồm: xử lý thấm nặng phải làm trước, gia cố kết cấu nếu cần, sơn lại các mảng khác ngoài phạm vi thỏa thuận, và chi phí đi lại cho công trình xa.",
         ],
       },
@@ -354,7 +357,7 @@ export const ARTICLES: Article[] = [
       {
         heading: "Bài học 1: Xử lý nền quan trọng hơn vẻ đẹp",
         body: [
-          "80% vấn đề bong tróc, phồng rộp đến từ nền tường chứ không phải lớp sơn bên ngoài. Tường mới tô chưa đủ 28 ngày, tường cũ thấm, chân tường ngấm ngược đều là nguồn nước đẩy lớp đá phồng sau mùa mưa.",
+          "Trên 150+ công trình đã qua tay, phần lớn vấn đề bong tróc, phồng rộp đến từ nền tường chứ không phải lớp sơn bên ngoài. Chuẩn kỹ thuật của các hãng vật liệu cũng chỉ rõ: nền phải đạt độ ẩm dưới 18%, pH dưới 10 và vữa mới tô đủ 28 ngày. Tường cũ thấm, chân tường ngấm ngược đều là nguồn nước đẩy lớp đá phồng sau mùa mưa.",
           "songiada.com luôn đo ẩm trước khi báo giá. Nếu tường ẩm, phải xử lý chống thấm và chờ khô đủ thời gian. Chi phí xử lý nền có thể cao hơn dự kiến, nhưng không xử lý thì lớp đá sẽ không bền dù dùng vật tư đắt tiền.",
           "Một công trình ở Hóc Môn năm 2022: chủ nhà muốn tiết kiệm, bỏ qua chống thấm chân tường. Kết quả sau 6 tháng, vạch chân tường ố đen, lớp đá phồng lên 30cm. Phải cạo làm lại, chi phí gấp đôi lần đầu.",
         ],

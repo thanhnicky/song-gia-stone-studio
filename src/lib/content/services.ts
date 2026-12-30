@@ -175,7 +175,7 @@ export const SUB_PAGES: Record<SiloPath, SubPage> = {
       "Giải pháp sơn giả đá mặt tiền nhà phố thay thế đá ốp nặng tại TPHCM. An toàn cho nhà cao tầng, chống nứt chân chim, thi công gọn gàng cả trong hẻm. Nhận bảng giá mới nhất.",
     h1: "Dịch Vụ Thi Công Sơn Giả Đá Mặt Tiền Nhà Phố & Shophouse Tại TP.HCM",
     answer:
-      "Sơn giả đá mặt tiền là giải pháp hoàn thiện tường ngoài, cột và gờ chỉ cho nhà phố, biệt thự với vẻ đẹp như ốp đá khối nhưng nhẹ hơn 95%. Giá từ 400.000 đến 600.000 đ/m², không gia cố kết cấu, phù hợp cả nhà xây mới lẫn nhà cải tạo tại TP.HCM. Đã bàn giao 150+ công trình.",
+      "Sơn giả đá mặt tiền là giải pháp hoàn thiện tường ngoài, cột và gờ chỉ cho nhà phố, biệt thự với vẻ đẹp như ốp đá khối nhưng nhẹ hơn khoảng 95% theo trọng lượng ốp cùng diện tích. Giá từ 400.000 đến 600.000 đ/m², không gia cố kết cấu, phù hợp cả nhà xây mới lẫn nhà cải tạo tại TP.HCM. Đã bàn giao 150+ công trình.",
     hero: IMG.nhaPho,
     gallery: [IMG.nhaPho, IMG.cong, IMG.bietThu],
     traits: [
@@ -594,7 +594,7 @@ export const STONE_SAMPLES = [
 export const PROCESS_STEPS = [
   {
     name: "Khảo sát",
-    text: "Đo đạc, kiểm tra độ ẩm, vết nứt và hướng nắng trực tiếp tại công trình.",
+    text: "Đo đạc, đo độ ẩm và pH nền tường, kiểm tra vết nứt và hướng nắng trực tiếp tại công trình.",
   },
   {
     name: "Tư vấn và duyệt mẫu",
@@ -603,7 +603,7 @@ export const PROCESS_STEPS = [
   { name: "Báo giá", text: "Báo giá tách riêng vật tư, nhân công, giàn giáo, kèm lịch thi công." },
   {
     name: "Thi công",
-    text: "Che chắn, xử lý nền, lót, tạo đá rồi phủ. Tiến độ được cập nhật bằng hình ảnh qua Zalo.",
+    text: "Che chắn, xử lý nền, lót kháng kiềm, phun lớp đá bằng máy nén khí và súng chuyên dụng rồi phủ bảo vệ - mỗi lớp cách nhau đủ thời gian khô. Tiến độ được cập nhật bằng hình ảnh qua Zalo.",
   },
   {
     name: "Nghiệm thu, bảo hành",
