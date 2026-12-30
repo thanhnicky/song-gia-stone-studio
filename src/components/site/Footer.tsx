@@ -81,7 +81,7 @@ export function Footer() {
             src={SITE.mapSrc}
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
-            className="mt-5 h-40 w-full rounded-none border-0 grayscale"
+            className="mt-5 h-40 w-full rounded-none border-0"
           />
         </div>
       </div>
