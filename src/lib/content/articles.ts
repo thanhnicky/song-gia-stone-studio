@@ -22,17 +22,46 @@ export const ARTICLES: Article[] = [
     related: "/son-gia-da-hat",
     sections: [
       {
-        heading: "Cái gì làm lớp đá hỏng",
+        heading: "Nắng và mưa tác động lên lớp đá giả như thế nào",
         body: [
-          "Ba nguyên nhân hay gặp: tường mới tô chưa đủ khô, chân tường ngấm ngược và mái, máng xối đổ nước thẳng lên mặt tường. Lớp đá kín hơn sơn thường nên hơi ẩm bị giữ lại sẽ đẩy phồng.",
-          "Trước khi báo giá, thợ nên đo ẩm và hỏi lịch sử thấm. Một công trình bỏ qua bước này có thể đẹp lúc bàn giao rồi phồng ngay mùa mưa đầu.",
+          "Nắng gắt ở TP.HCM chủ yếu tấn công lớp liên kết và màu sắc. Tia UV làm nhựa acrylic trong lớp tạo đá xuống cấp dần, màu phai hoặc ngả vàng sau nhiều năm nếu dùng hệ sơn nội thất. Mưa thì ít gây hại trực tiếp — vấn đề nằm ở chỗ nước len vào khe hở, chân tường rồi bị giữ lại bên trong lớp hoàn thiện.",
+          "Sơn giả đá ngoại thất đúng chuẩn được thiết kế để thoát hơi nước ở mức nhất định. Nhưng nếu phía sau lớp sơn là tường ẩm hoặc có nguồn nước ngấm liên tục, hơi ẩm đó không thoát được và sẽ đẩy lớp đá phồng lên từ bên trong. Đây là cơ chế hỏng phổ biến nhất mà khách hàng thường hiểu nhầm là 'sơn không chịu nắng mưa'.",
         ],
       },
       {
-        heading: "Làm sao để bền hơn",
+        heading: "Ba nguyên nhân làm lớp đá hỏng sớm",
         body: [
-          "Chờ tường khô, lót kháng kiềm đủ lượt, dùng phủ ngoại thất có chống UV. Gờ cửa sổ, nóc tường rào cần có độ dốc thoát nước.",
-          "Sau mỗi mùa mưa, đi một vòng kiểm tra chân tường và khe tiếp giáp cửa. Sửa nhỏ sớm rẻ hơn nhiều so với cạo cả mảng.",
+          "Thứ nhất, tường mới tô chưa đủ khô. Vữa xi măng cần tối thiểu 28 ngày để đạt độ ẩm cho phép; thi công sớm trên nền ẩm là đặt nền móng cho lỗi phồng sau này.",
+          "Thứ hai, chân tường và tường rào ngấm nước ngược từ đất hoặc sân. Nước ngầm đi lên theo mao quản của vữa, mang theo muối và làm lớp lót mất bám.",
+          "Thứ ba, nước từ mái, máng xối hoặc lan can đổ thẳng lên mặt tường. Vị trí tiếp giáp này cần có độ dốc thoát nước và lớp chặn nước riêng, không thể xử lý chung với mặt tường.",
+        ],
+      },
+      {
+        heading: "Xử lý nền quyết định phần lớn độ bền",
+        body: [
+          "Một công trình bền bắt đầu từ khâu khảo sát: đo độ ẩm tường, kiểm tra vết nứt, hỏi lịch sử thấm. Tường ẩm vượt chuẩn phải được xử lý chống thấm và chờ khô lại trước khi lót — bỏ qua bước này thì dù dùng vật tư cao cấp đến đâu, lớp đá vẫn sẽ phồng.",
+          "Lớp lót kháng kiềm là lớp 'lá chắn' giữa nền xi măng kiềm tính và lớp sơn đá. Xi măng có pH cao, nếu sơn phủ trực tiếp lên sẽ bị ăn mòn từ bên dưới trong vài năm. Lót đủ lượt đúng tỷ lệ giúp lớp hoàn thiện bám chắc và không bị kiềm hóa.",
+        ],
+      },
+      {
+        heading: "Lớp phủ ngoài trời cần những gì",
+        body: [
+          "Phủ ngoại thất phải có chống UV, chống kiềm và khả năng chịu được chu kỳ nóng ẩm của khí hậu Việt Nam. Độ bóng cũng quan trọng: mặt tiền hướng Tây nắng gắt nên chọn độ bóng vừa phải, tránh bóng quá cao gây chói và lộ rõ vết bẩn.",
+          "Với tường rào, chân tường sân vườn tiếp xúc đất ẩm thường xuyên, nên kết thúc lớp đá cách mặt đất một khoảng nhất định và có chân tường chống thấm riêng phía dưới.",
+        ],
+      },
+      {
+        heading: "Dấu hiệu cần xử lý sớm",
+        body: [
+          "Đi kiểm tra mỗi cuối mùa mưa: mảng đá phồng nhẹ gần chân tường, vệt ố đen lan dọc gờ cửa sổ, rêu mốc xuất hiện ở mặt hướng Bắc. Phát hiện sớm chỉ cần dặm vá cục bộ; để lâu sẽ phải cạo cả mảng làm lại.",
+          "Nếu lớp đá đã phồng thành túi khí lớn hoặc bong từng mảng, cần cạo bỏ phần hỏng, xử lý lại nền tại chỗ rồi phun dặm cùng lô vật tư. Vì vậy sau thi công nên giữ lại một ít vật tư cùng mã màu để dặm khi cần.",
+        ],
+      },
+      {
+        heading: "Bảo hành áp dụng cho lỗi thi công",
+        body: [
+          "Bảo hành 3 năm của songiada.com áp dụng cho lỗi do thi công như bong tróc, phồng rộp khi nền đã được xử lý đúng quy trình. Hư hại do nứt kết cấu, nguồn nước mới phát sinh hoặc va đập được xem xét riêng theo từng trường hợp.",
+          "Đây là lý do bước khảo sát ban đầu quan trọng: hai công trình nhìn giống nhau bên ngoài nhưng một cái nền khô một cái nền ẩm sẽ có tuổi thọ rất khác nhau.",
         ],
       },
     ],
@@ -47,15 +76,44 @@ export const ARTICLES: Article[] = [
     related: "/son-gia-da-biet-thu",
     sections: [
       {
-        heading: "Vị trí quyết định nhiều",
+        heading: "Tuổi thọ không có con số cố định",
         body: [
-          "Tường trong nhà ít chịu nước và nắng nên bền lâu nhất. Mặt hướng Tây, tường sát đường, chân tường sân vườn chịu khắc nghiệt hơn.",
+          "Câu hỏi 'sơn giả đá dùng được bao lâu' không có một đáp án duy nhất vì tuổi thọ là tích của nhiều yếu tố: chất lượng vật tư, kỹ thuật xử lý nền, vị trí công trình, hướng nắng và tần suất bảo dưỡng. Hai công trình cùng diện tích, cùng loại đá nhưng ở hai vị trí khác nhau có thể chênh nhau nhiều năm sử dụng.",
+          "Thay vì hỏi con số tuyệt đối, nên hỏi: hệ vật liệu dùng là gì, nền được xử lý thế nào, và sau bàn giao có được bảo dưỡng không. Ba yếu tố này quyết định trực tiếp tuổi thọ thực tế.",
         ],
       },
       {
-        heading: "Bảo hành gồm gì",
+        heading: "Vị trí công trình ảnh hưởng lớn nhất",
         body: [
-          "Bảo hành 3 năm áp dụng cho lỗi thi công như bong tróc, phồng rộp do lớp hoàn thiện. Hư hại do nứt kết cấu, ngập thấm từ bên ngoài hoặc va đập được xem xét riêng.",
+          "Tường trong nhà ít chịu nước và nắng trực tiếp nên là vị trí 'dễ' nhất — lớp đá có thể giữ đẹp rất lâu. Ngược lại, mặt tiền hướng Tây nắng gắt, tường rào sát đất ẩm, chân tường sân vườn là những vị trí khắc nghiệt cần vật tư ngoại thất và xử lý nền kỹ hơn.",
+          "Khu vực sát đường lớn còn chịu thêm bụi, khói xe và đôi khi va quệt nhẹ. Những mặt này nên chọn tông màu trung tính, hạt đá cỡ vừa để bụi bẩn ít lộ và dễ rửa.",
+        ],
+      },
+      {
+        heading: "Vật liệu và số lớp hoàn thiện",
+        body: [
+          "Hệ sơn giả đá gồm nhiều lớp: lót kháng kiềm, sơn nền màu, lớp tạo đá (hạt + keo dính) và lớp phủ bảo vệ. Số lớp phủ và chất lượng lớp phủ quyết định khả năng chống UV, chống nước và độ bóng giữ được bao lâu. Thi công đủ lớp đúng tỷ lệ giúp lớp đá 'thở' tốt, ít phồng hơn.",
+          "Đá hạt chịu va quệt nhẹ tốt hơn vân cẩm thạch vẽ tay vì bề mặt hạt có độ nhám tự nhiên. Ngược lại, vân vẽ tay mịn đẹp nhưng dễ lộ vết trầy nếu bị cọ mạnh — phù hợp vị trí ít tiếp xúc.",
+        ],
+      },
+      {
+        heading: "Bảo dưỡng định kỳ kéo dài tuổi thọ",
+        body: [
+          "Lớp đá ngoại thất cần được rửa định kỳ để bụi bẩn không bám lâu thành mảng ố. Cuối mỗi mùa mưa nên đi một vòng kiểm tra chân tường, khe cửa và nóc tường rào. Những vết trầy nhỏ nên dặm sớm bằng vật tư cùng lô thay vì để bẩn tích lũy.",
+          "Một công trình được rửa và kiểm tra đều đặn thường giữ màu đẹp lâu hơn đáng kể so với công trình 'mặc kệ'. Đây là chi phí nhỏ so với chi phí làm lại.",
+        ],
+      },
+      {
+        heading: "Bảo hành 3 năm nghĩa là gì",
+        body: [
+          "Bảo hành 3 năm sau nghiệm thu áp dụng cho các lỗi do thi công: bong tróc, phồng rộp khi nền đã xử lý đúng quy trình. Nó không có nghĩa lớp đá 'được bảo đảm đẹp 3 năm trong mọi điều kiện' — nước ngầm mới, nứt kết cấu hay va đập mạnh nằm ngoài phạm vi.",
+          "Điều khoản này cần được hiểu đúng khi ký hợp đồng: bảo hành là cam kết về chất lượng thi công, còn tuổi thọ tổng thể còn phụ thuộc điều kiện sử dụng và bảo trì của chủ nhà.",
+        ],
+      },
+      {
+        heading: "Khi nào nên làm lại",
+        body: [
+          "Nếu lớp đá đã phồng thành túi khí diện rộng, bong từng mảng lớn hoặc bạc màu toàn bộ do dùng nhầm sơn nội thất — đó là lúc cần khảo sát lại và xử lý theo từng vùng, không nên vá chắp. Một số trường hợp chỉ cần cạo phần hỏng, xử lý nền cục bộ rồi phun dặm cùng tông màu.",
         ],
       },
     ],
@@ -70,15 +128,44 @@ export const ARTICLES: Article[] = [
     related: "/son-gia-da-mat-tien",
     sections: [
       {
-        heading: "Đi từ vật liệu đã có",
+        heading: "Bắt đầu từ vật liệu đã có trên nhà",
         body: [
-          "Mái ngói nâu đỏ hợp be, kem ấm. Cửa nhôm đen, mái bằng hợp xám đá, ghi trung tính. Gỗ và cây xanh nổi nhất trên nền đá hạt màu cát.",
+          "Mặt tiền đẹp là mặt tiền hài hòa với mái, cửa, ban công và sơn tường hiện có — không phải mặt tiền 'đẹp nhất' theo ý thích cá nhân. Mái ngói nâu đỏ hợp các tông be, kem ấm; cửa nhôm đen và mái bằng thường đi với xám đá, ghi trung tính; tường gỗ và nhiều cây xanh nổi bật nhất trên nền đá hạt màu cát.",
+          "Nếu nhà có nhiều vật liệu khác nhau (gạch, đá chân tường, kim loại), nên chọn tông đá trung tính làm nền để các vật liệu kia làm điểm nhấn thay vì cạnh tranh nhau.",
         ],
       },
       {
-        heading: "Mẫu khổ lớn",
+        heading: "Hướng nắng làm màu thay đổi",
         body: [
-          "Đặt tấm mẫu đứng tại vị trí thật, xem lúc sáng sớm và giữa trưa, nhìn từ cổng chứ đừng chỉ nhìn sát mặt. Màu đậm hơn một tông thường giữ được dáng khối dưới nắng gắt.",
+          "Cùng một mã màu, mặt hướng Đông sáng sớm sẽ trông sáng và mát hơn, mặt hướng Tây nắng chiều sẽ ngả vàng và đậm hơn. Mặt hướng Bắc ít nắng nên màu có xu hướng xám và lạnh hơn.",
+          "Quy tắc thực tế: tông màu đậm hơn khoảng một nấc so với mẫu nhìn trong catalogue sẽ giữ được dáng khối đẹp dưới nắng gắt TP.HCM. Màu quá nhạt trên diện tích lớn dễ bị 'cháy' và nhìn nhạt nhòa.",
+        ],
+      },
+      {
+        heading: "Mẫu khổ lớn tại công trình là bắt buộc",
+        body: [
+          "Màu trên catalogue hoặc trên tấm mẫu nhỏ luôn khác màu trên mảng tường thực tế vài chục mét vuông. Hạt đá cũng khác: nhìn trong hình không giống nhìn dưới nắng thật, và mỗi góc nhìn cho cảm giác cỡ hạt khác nhau.",
+          "Cách duyệt mẫu đúng: phun tấm mẫu tối thiểu 60x60cm đặt tại vị trí thật (hoặc sát vị trí), xem lúc sáng sớm, giữa trưa và chiều tối, và nhìn từ khoảng cách của người đi đường chứ không chỉ nhìn sát mặt. Chỉ chốt mẫu khi đã xem dưới ánh sáng thật.",
+        ],
+      },
+      {
+        heading: "Cỡ hạt và vân ảnh hưởng cảm giác diện tích",
+        body: [
+          "Hạt cỡ nhỏ, vân mịn làm mảng tường trông rộng và sang hơn — phù hợp biệt thự, nhà phố hiện đại. Hạt cỡ lớn, vân đậm tạo cảm giác khối và thô ráp — hợp tường rào, chân tường, phong cách công nghiệp hoặc biệt thự vườn.",
+          "Mặt tiền hẹp nên tránh hạt quá to vì mắt bị rối; mặt tiền rộng và cao có thể chịu được hạt lớn tạo điểm nhấn.",
+        ],
+      },
+      {
+        heading: "Phối nhiều loại đá trong một công trình",
+        body: [
+          "Nhiều công trình đẹp dùng 2-3 loại đá khác nhau cho các vai trò khác nhau: đá hạt cho mảng tường lớn chịu nắng, cẩm thạch cho sảnh và vách điểm nhấn, hoa cương cho chân đế hoặc trụ cổng. Điều kiện là các tông màu phải cùng 'họ' — cùng nền be-xám-nâu hoặc cùng nền trắng-xám.",
+          "Tránh phối hai loại đá có tông quá khác nhau trên cùng một mặt phẳng, ví dụ đá hạt nâu đậm cạnh cẩm thạch trắng tinh — sẽ rối và thiếu chuyên nghiệp.",
+        ],
+      },
+      {
+        heading: "Những lỗi chọn màu thường gặp",
+        body: [
+          "Chọn theo ảnh đẹp trên mạng mà không xem mẫu thực tế; chọn màu quá nhạt cho mặt hướng Tây; phối quá nhiều loại đá trong một mặt tiền; và quan trọng nhất — chốt màu qua điện thoại mà không duyệt mẫu tại công trình. Cả bốn đều dẫn đến kết quả 'không như mong đợi' sau khi thi công xong.",
         ],
       },
     ],
@@ -93,15 +180,45 @@ export const ARTICLES: Article[] = [
     related: "/son-gia-da-hat",
     sections: [
       {
-        heading: "Lịch chăm sóc gợi ý",
+        heading: "Vì sao cần bảo dưỡng định kỳ",
         body: [
-          "Cuối mùa mưa: kiểm tra chân tường, khe cửa, nóc tường rào. Trước Tết: xịt rửa mặt tiền, lau mảng trong nhà bằng khăn ẩm.",
+          "Lớp đá giả không 'một lần là xong mãi mãi' — bụi, khói xe, nước mưa và rêu mốc tích lũy theo năm sẽ làm màu tối đi và bề mặt mất độ bóng. Bảo dưỡng đúng cách không phải để lớp đá 'mới lại' mà để giữ được màu và độ bền đã đầu tư ban đầu.",
+          "Ngược lại, dùng sai hóa chất tẩy rửa có thể phá hỏng lớp phủ nhanh hơn cả không vệ sinh — vì vậy biết cách rửa đúng quan trọng không kém biết khi nào cần rửa.",
         ],
       },
       {
-        heading: "Khi bị trầy, mẻ",
+        heading: "Cách rửa bề mặt an toàn",
         body: [
-          "Gọi thợ dặm bằng vật liệu cùng lô. Nên giữ lại một hộp nhỏ sau thi công, đậy kín, ghi rõ mã màu.",
+          "Dùng vòi xịt áp lực vừa phải từ trên xuống, khoảng cách 30-50cm. Chổi lông mềm hoặc chổi nylon cho vết bẩn bám; xà phòng trung tính pha loãng cho vết dầu mỡ. Tránh tuyệt đối: axit tẩy, dung môi mạnh (acetone, thinner), bàn chải sắt và vòi áp lực quá gần — tất cả đều làm hỏng lớp phủ bảo vệ.",
+          "Với mảng trong nhà như sảnh, vách tivi: khăn ẩm hoặc khăn microfiber là đủ. Không cần hóa chất, chỉ cần lau bụi định kỳ.",
+        ],
+      },
+      {
+        heading: "Lịch chăm sóc theo mùa",
+        body: [
+          "Cuối mùa mưa (khoảng tháng 11-12): đi một vòng kiểm tra chân tường, khe tiếp giáp cửa, nóc tường rào — tìm vết ố, phồng nhẹ, rêu mốc. Đây là thời điểm nước ngầm hoạt động mạnh nhất nên dễ phát hiện vấn đề.",
+          "Trước Tết hoặc đầu mùa nắng: rửa mặt tiền một lần để đón năm mới và loại bỏ bụi tích lũy mùa mưa. Mảng trong nhà lau bụi định kỳ 1-2 tháng một lần.",
+        ],
+      },
+      {
+        heading: "Xử lý rêu mốc và vết bẩn cứng đầu",
+        body: [
+          "Rêu mốc thường xuất hiện ở mặt hướng Bắc, chân tường hoặc vị trí ít nắng. Có thể dùng dung dịch nước javel loãng (1 phần javel 10 phần nước) xịt lên, để 10 phút rồi rửa lại bằng nước sạch. Không dùng javel nguyên chất vì sẽ ăn mòn lớp phủ.",
+          "Vết dầu mỡ, vết bút dạ hoặc vết ố lâu năm: thử xà phòng trước, nếu không hết mới dùng dung dịch chuyên dụng cho sơn nước. Khi không chắc, nên hỏi đơn vị thi công ban đầu — họ biết loại vật tư đã dùng và sẽ tư vấn đúng.",
+        ],
+      },
+      {
+        heading: "Khi bị trầy, mẻ hoặc phồng nhẹ",
+        body: [
+          "Vết trầy nhỏ do va quệt: có thể dặm bằng vật tư cùng lô nếu đã giữ lại mẫu. Vết phồng nhỏ vài chục cm: cạo bỏ phần phồng, xử lý nền cục bộ, phun dặm tông màu gần nhất.",
+          "Vết phồng diện rộng hoặc bong từng mảng lớn: cần khảo sát lại — có thể do nguồn nước mới phát sinh hoặc lỗi thi công cần xử lý triệt để. Tự ý vá nhiều lần sẽ tốn kém hơn xử lý đúng ngay từ đầu.",
+        ],
+      },
+      {
+        heading: "Những việc không nên tự làm",
+        body: [
+          "Không tự cạo lớp đá để 'làm lại cho sạch' nếu chưa xác định nguyên nhân — lớp dưới có thể vẫn tốt, cạo thừa sẽ tốn kém gấp đôi. Không sơn phủ thêm lớp mới lên lớp cũ vì độ bám kém và màu sẽ không đều. Không dùng hóa chất mạnh 'cho nhanh' — hậu quả phải làm lại toàn bộ mảng.",
+          "Nguyên tắc: sửa nhỏ sớm và đúng kỹ thuật rẻ hơn nhiều so với sửa lớn sau. Khi nghi ngờ, nên gọi đơn vị thi công khảo sát trước khi tự xử lý.",
         ],
       },
     ],
@@ -116,15 +233,44 @@ export const ARTICLES: Article[] = [
     related: "/son-gia-da-va-op-da-tu-nhien",
     sections: [
       {
-        heading: "Nhìn từ xa và nhìn gần",
+        heading: "So sánh nhanh các tiêu chí chính",
         body: [
-          "Từ vỉa hè, mảng đá hạt kẻ joint đúng tỷ lệ rất giống đá ốp. Chạm tay sẽ thấy đá thật mát và đặc hơn.",
+          "Về trọng lượng: sơn giả đá chỉ là lớp sơn trên tường, nặng vài kg/m² — không cần gia cố móng hay kết cấu. Đá ốp thật nặng 40-60kg/m² tùy loại, đòi hỏi khung chịu lực và gia cố riêng.",
+          "Về chi phí: sơn giả đá khoảng 400.000-600.000 đ/m² đã gồm vật tư và thi công. Đá ốp tự nhiên dao động 1-3 triệu/m² tùy loại đá, chưa kể chi phí gia cố, vận chuyển và thi công ốp — tổng chi phí thường gấp 2-4 lần.",
+          "Về thi công: sơn giả đá thi công nhanh, ít bụi, không cần cẩu hay thiết bị nặng. Đá ốp cần khung, keo, cắt đá tại công trình — chậm và phức tạp hơn nhiều.",
         ],
       },
       {
-        heading: "Phối hai vật liệu",
+        heading: "Điểm sơn giả đá vượt trội",
         body: [
-          "Nhiều công trình dùng đá thật cho tam cấp, chân tường và sơn giả đá cùng tông cho phần trên, vừa bền vừa hợp ngân sách.",
+          "Nhẹ — không ảnh hưởng kết cấu, đặc biệt quan trọng với nhà cao tầng, nhà cũ không chịu được tải trọng thêm. Ít mối nối — đá ốp luôn có khe giữa các viên, sơn giả đá có thể kẻ joint theo ý muốn hoặc không kẻ.",
+          "Chi phí thấp hơn nhiều, thi công nhanh, dễ sửa chữa cục bộ. Vân và màu đa dạng vì vẽ tay/phun được mọi kiểu, trong khi đá thật bị giới hạn theo loại đá có sẵn.",
+        ],
+      },
+      {
+        heading: "Điểm đá thật vẫn tốt hơn",
+        body: [
+          "Độ bền va đập và mài mòn: đá granite, marble tự nhiên chịu va quệt, mài mòn tốt hơn hẳn lớp sơn — phù hợp sàn, bậc thang, mặt bàn, khu vực xe cộ ra vào.",
+          "Chiều sâu thẩm mỹ: vân đá tự nhiên có chiều sâu, mỗi tấm đá là duy nhất — sơn giả đá dù đạt 90-95% độ giống vẫn là lớp phủ bề mặt, không có 'ruột' như đá thật. Đây là lý do đá thật vẫn được ưa chuộng cho các công trình cao cấp cần sự độc bản.",
+        ],
+      },
+      {
+        heading: "Khi nào nên chọn sơn giả đá",
+        body: [
+          "Mặt tiền nhà phố, biệt thự cần thay đá ốp nhưng không muốn gia cố kết cấu. Tường rào, chân tường, cột trang trí — những vị trí ít chịu va đập. Công trình có ngân sách hạn chế nhưng vẫn muốn hiệu ứng đá. Và đặc biệt: khi cần hoàn thành nhanh mà không ảnh hưởng sinh hoạt.",
+        ],
+      },
+      {
+        heading: "Khi nào nên dùng đá thật",
+        body: [
+          "Sàn nhà, bậc thang, mặt bàn bếp, khu vực nhà xe — những bề mặt chịu va đập và mài mòn liên tục. Khu vực cần độ sâu thẩm mỹ tuyệt đối như mặt tiền biệt thự siêu sang. Và khi kết cấu đã được thiết kế để chịu tải trọng đá từ đầu.",
+        ],
+      },
+      {
+        heading: "Phối hợp hai vật liệu là xu hướng",
+        body: [
+          "Nhiều công trình hiện đại dùng đá thật cho các vị trí 'chịu lực' (tam cấp, chân tường, bậc thang) và sơn giả đá cùng tông cho phần 'trang trí' phía trên. Vừa đảm bảo độ bền chỗ cần thiết, vừa tối ưu chi phí và thẩm mỹ tổng thể.",
+          "Điều kiện là phải phối màu và cỡ hạt sao cho hai vật liệu 'nói cùng một ngôn ngữ' — đá hạt màu be cạnh cẩm thạch trắng sẽ rối, nhưng đá hạt xám cạnh marble xám vân nhẹ sẽ rất hài hòa.",
         ],
       },
     ],
@@ -139,15 +285,44 @@ export const ARTICLES: Article[] = [
     related: "/son-gia-da-mat-tien",
     sections: [
       {
-        heading: "Đo đúng để không lệch dự toán",
+        heading: "Cách tính diện tích bề mặt",
         body: [
-          "Đo chiều rộng nhân chiều cao từng mảng, trừ cửa lớn. Cột tròn, gờ phào cộng thêm phần mặt bên. Thợ khảo sát sẽ đo lại và chốt khối lượng trong hợp đồng.",
+          "Đo chiều rộng nhân chiều cao từng mảng tường riêng biệt, rồi cộng lại. Trừ đi các cửa kính lớn không sơn — thường trừ từ 50% diện tích cửa trở lên tùy thỏa thuận. Cột tròn tính theo chu vi nhân chiều cao; phào chỉ, gờ trang trí tính theo diện tích triển khai (mặt trước + mặt bên).",
+          "Với tường rào: đo chiều dài nhân chiều cao, trừ cổng nếu có. Với mặt tiền có nhiều mảng lõm, lồi: mỗi mặt phẳng tính riêng vì giàn giáo và che chắn mỗi mặt tốn công khác nhau.",
         ],
       },
       {
-        heading: "Đọc báo giá",
+        heading: "Đơn giá 400.000-600.000 đ/m² gồm những gì",
         body: [
-          "Một báo giá rõ cần ghi: hãng vật tư, số lớp, diện tích, giàn giáo, thời gian và điều kiện bảo hành. Giá quá rẻ thường bỏ bớt lớp lót.",
+          "Khoảng giá này đã bao gồm vật tư (lót, sơn nền, lớp tạo đá, lớp phủ), nhân công thi công, che chắn và giàn giáo cơ bản. Giá cụ thể trong khoảng này phụ thuộc loại đá, hiện trạng tường, chiều cao công trình và diện tích.",
+          "Giá không bao gồm: xử lý thấm nặng phải làm trước, gia cố kết cấu nếu cần, sơn lại các mảng khác ngoài phạm vi thỏa thuận, và chi phí đi lại cho công trình xa.",
+        ],
+      },
+      {
+        heading: "Yếu tố đẩy giá lên hoặc xuống",
+        body: [
+          "Đẩy giá lên: tường cũ nhiều lỗi phải xử lý nhiều; mặt tiền cao cần giàn giáo phức tạp; nhiều chỉ joint phải dán băng kẻ thẳng; vân cẩm thạch vẽ tay cần thợ tay nghề cao; diện tích nhỏ dưới vài chục m² vì chi phí cố định (che chắn, pha mẫu, di chuyển) không giảm tương ứng.",
+          "Đẩy giá xuống: diện tích lớn liền mảng, tường mới phẳng đẹp, ít chỉ joint, loại đá hạt đơn giản. Cùng một loại sơn, hai công trình có thể chênh nhau 30-50% đơn giá chỉ vì hiện trạng nền khác nhau.",
+        ],
+      },
+      {
+        heading: "Cột và phào chỉ tính giá riêng",
+        body: [
+          "Cột tròn, cột vuông thường báo theo mét dài hoặc theo đầu cột tùy đơn vị — vì diện tích triển khai của cột tròn khó đo chính xác theo m². Phào chỉ, đầu cột trang trí tính theo mét dài hoặc theo chi tiết vì khối lượng nhỏ nhưng đòi hỏi tay nghề vẽ vân liền mạch.",
+          "Khi nhận báo giá, nên hỏi rõ đơn vị tính (m², mét dài hay đầu cột) để so sánh giữa các nhà thầu cho công bằng.",
+        ],
+      },
+      {
+        heading: "Đọc báo giá cho đúng",
+        body: [
+          "Một báo giá rõ ràng cần ghi: hãng vật tư sử dụng, số lớp hoàn thiện, diện tích từng hạng mục, chi phí giàn giáo và che chắn, thời gian thi công dự kiến, và điều kiện bảo hành. Nếu báo giá chỉ ghi 'sơn giả đá X đ/m²' mà không tách lớp — cần hỏi thêm.",
+          "Báo giá quá rẻ (dưới 300.000 đ/m²) thường đã bỏ bớt lớp lót hoặc dùng sơn nội thất cho ngoại thất — nhìn đẹp lúc bàn giao nhưng xuống cấp nhanh. Chênh lệch 100-200k/m² cho chất lượng vật tư và số lớp khác nhau là hợp lý.",
+        ],
+      },
+      {
+        heading: "Quy trình báo giá minh bạch",
+        body: [
+          "Tại songiada.com: khách gửi ảnh và kích thước qua Zalo → được tư vấn sơ bộ → khảo sát tận nơi đo thực tế → phun mẫu duyệt → báo giá chi tiết tách từng hạng mục (vật tư, nhân công, giàn giáo, lịch thi công). Báo giá chính thức chỉ chốt sau khảo sát vì không thể báo giá chính xác qua điện thoại cho công trình thực tế.",
         ],
       },
     ],
@@ -161,6 +336,13 @@ export const ARTICLES: Article[] = [
     image: IMG.bietThu,
     related: "/son-gia-da-biet-thu",
     sections: [
+      {
+        heading: "Bối cảnh: 5 năm, 150+ công trình, 10.000+ m²",
+        body: [
+          "Trong 5 năm làm nghề sơn giả đá, songiada.com đã thi công hơn 150 công trình với tổng diện tích bề mặt hơn 10.000 m² — từ biệt thự, nhà phố tại TP.HCM đến quán cafe, showroom ở các tỉnh lân cận. Mỗi công trình là một bài học: có công trình đẹp như mong đợi, có công trình phải làm lại vì sai lầm ở khâu chuẩn bị.",
+          "Bài viết này tổng hợp 5 bài học quan trọng nhất mà chúng tôi rút ra — không phải từ sách vở mà từ chính những công trình thực tế đã thi công.",
+        ],
+      },
       {
         heading: "Bài học 1: Xử lý nền quan trọng hơn vẻ đẹp",
         body: [
@@ -199,6 +381,13 @@ export const ARTICLES: Article[] = [
           "Nhiều nhà thầu bàn giao xong là hết trách nhiệm. Nhưng sơn giả đá cần chăm sóc để bền lâu. Rửa mặt tiền mỗi năm, kiểm tra chân tường sau mùa mưa, dặm nhỏ khi bị trầy va giúp lớp đá dùng lâu hơn thời hạn bảo hành.",
           "songiada.com hướng dẫn khách hàng cách bảo dưỡng sau bàn giao. Chúng tôi giữ lại một ít vật tư cùng lô để dặm vá khi cần. Chúng tôi cũng gọi điện kiểm tra sau 6 tháng và 1 năm.",
           "Công trình quán cafe ở Quận 12 năm 2022: sau bàn giao, quán không rửa mặt tiền trong 2 năm, bụi bẩn bám khiến màu đá tối đi. Chúng tôi đến tư vấn rửa, mặt tiền sáng lại như mới. Bài học: hướng dẫn bảo trì là trách nhiệm của nhà thầu.",
+        ],
+      },
+      {
+        heading: "Checklist trước khi ký hợp đồng",
+        body: [
+          "Từ 5 bài học trên, đây là những điểm khách hàng nên kiểm tra trước khi chọn đơn vị thi công: đơn vị có khảo sát thực tế không hay chỉ báo giá qua điện thoại; có phun mẫu tại công trình không hay chỉ gửi ảnh catalogue; báo giá có tách rõ vật tư, nhân công, giàn giáo không; có hợp đồng bảo hành rõ ràng không; và quan trọng nhất — đơn vị có sẵn công trình tương tự để xem thực tế không.",
+          "Một nhà thầu tốt không sợ cho khách xem công trình cũ — họ tự tin vào chất lượng đã làm. Nếu đơn vị chỉ gửi ảnh render hoặc ảnh trên mạng mà không có công trình thực tế để tham quan, nên cân nhắc kỹ.",
         ],
       },
     ],
