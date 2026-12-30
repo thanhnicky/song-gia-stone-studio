@@ -1,13 +1,13 @@
 import { useState } from "react";
 
 export function zaloMessage(service: string) {
-  return `Chào shop, tôi muốn báo giá sơn giả đá ${service} ạ.
+  return `Chào shop, tôi muốn báo giá sơn giả đá ${service}.
 - Vị trí: [mặt tiền / cột / nội thất / ...]
 - Diện tích: khoảng [X] m²
 - Tường: [mới tô / cũ, khô / có thấm]
 - Khu vực: [quận/huyện, TP.HCM]
 
-Tôi gửi ảnh hiện trạng đính kèm ạ. Cảm ơn shop!`;
+Tôi gửi ảnh hiện trạng đính kèm. Cảm ơn shop!`;
 }
 
 export function ZaloTemplate({ service }: { service: string }) {
