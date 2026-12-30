@@ -9,6 +9,7 @@ export type Article = {
   image: Img;
   sections: { heading: string; body: string[] }[];
   related: SiloPath;
+  intent: "tofu" | "mofu" | "bofu";
 };
 
 export const ARTICLES: Article[] = [
@@ -20,6 +21,7 @@ export const ARTICLES: Article[] = [
       "Có, khi nền tường khô, được chống thấm và lót kháng kiềm đúng cách. Phần lớn lỗi bong phồng đến từ nước phía sau lớp sơn chứ không phải do nắng mưa bên ngoài.",
     image: IMG.cong,
     related: "/son-gia-da-hat",
+    intent: "mofu",
     sections: [
       {
         heading: "Nắng và mưa tác động lên lớp đá giả như thế nào",
@@ -74,6 +76,7 @@ export const ARTICLES: Article[] = [
       "Tuổi thọ phụ thuộc hệ vật liệu, vị trí và cách xử lý nền. songiada.com bảo hành 3 năm sau nghiệm thu; lớp đá được chăm sóc đúng cách thường dùng lâu hơn thời hạn bảo hành.",
     image: IMG.bietThu,
     related: "/son-gia-da-biet-thu",
+    intent: "mofu",
     sections: [
       {
         heading: "Tuổi thọ không có con số cố định",
@@ -126,6 +129,7 @@ export const ARTICLES: Article[] = [
       "Chọn màu theo mái, cửa và hướng nắng, rồi duyệt mẫu khổ lớn ngoài trời. Màu trên catalogue nhỏ luôn khác màu trên mảng tường vài chục mét vuông.",
     image: IMG.nhaPho,
     related: "/son-gia-da-mat-tien",
+    intent: "tofu",
     sections: [
       {
         heading: "Bắt đầu từ vật liệu đã có trên nhà",
@@ -178,6 +182,7 @@ export const ARTICLES: Article[] = [
       "Rửa bằng nước áp lực vừa phải mỗi năm, dùng chổi mềm và xà phòng trung tính. Không dùng axit, dung môi mạnh hay bàn chải sắt trên lớp phủ.",
     image: IMG.tho,
     related: "/son-gia-da-hat",
+    intent: "mofu",
     sections: [
       {
         heading: "Vì sao cần bảo dưỡng định kỳ",
@@ -231,6 +236,7 @@ export const ARTICLES: Article[] = [
       "Sơn giả đá nhẹ, ít mối nối và rẻ hơn; đá thật chịu va đập, mài mòn tốt hơn và có độ sâu vân tự nhiên. Tường và cột hợp sơn giả đá, sàn và bậc thang hợp đá thật.",
     image: IMG.soSanh,
     related: "/son-gia-da-va-op-da-tu-nhien",
+    intent: "tofu",
     sections: [
       {
         heading: "So sánh nhanh các tiêu chí chính",
@@ -283,6 +289,7 @@ export const ARTICLES: Article[] = [
       "Lấy diện tích bề mặt thực cần sơn nhân đơn giá 400.000 đến 600.000 đ/m². Cửa kính lớn được trừ, phào chỉ và cột tính theo diện tích triển khai.",
     image: IMG.mauDaHat,
     related: "/son-gia-da-mat-tien",
+    intent: "mofu",
     sections: [
       {
         heading: "Cách tính diện tích bề mặt",
@@ -335,6 +342,7 @@ export const ARTICLES: Article[] = [
       "songiada.com đã thi công hơn 150 công trình với 10.000+ m² bề mặt trong 5 năm làm nghề. Từ các công trình biệt thự, nhà phố đến quán cafe, showroom, chúng tôi rút ra 5 bài học quan trọng giúp khách hàng tránh rủi ro và có kết quả tốt nhất.",
     image: IMG.bietThu,
     related: "/son-gia-da-biet-thu",
+    intent: "bofu",
     sections: [
       {
         heading: "Bối cảnh: 5 năm, 150+ công trình, 10.000+ m²",
