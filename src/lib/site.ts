@@ -8,9 +8,9 @@ export const SITE = {
   phoneE164: "+84939996687",
   zaloHref: "https://zalo.me/0939996687",
   /** null = chưa có dữ liệu thật, không đưa vào schema. */
-  address: "22 Tô Ký, Ấp Đông, Xã Đông Thạnh, TP.HCM" as string | null,
+  address: "Số 22 đường Tô Ký - Ấp Đông, Xã Đông Thạnh, TP.HCM" as string | null,
   email: null as string | null,
-  addressNote: "22 Tô Ký, Ấp Đông, Xã Đông Thạnh, TP.HCM",
+  addressNote: "Số 22 đường Tô Ký - Ấp Đông, Xã Đông Thạnh, TP.HCM",
   hoursNote: "Thứ Hai đến Thứ Bảy, 8:00 đến 17:30",
   area: "TP.HCM và các tỉnh lân cận",
   mapSrc: `https://maps.google.com/maps?q=${encodeURIComponent("22 Tô Ký, Ấp Đông, Xã Đông Thạnh, TP.HCM")}&hl=vi&z=15&output=embed`,
